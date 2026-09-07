@@ -1,6 +1,6 @@
 # America's Stores — stock carrying an expiry tag of September 2026 or earlier (7 September 2026)
 
-Loyverse categories hold expiry months. This is every item with positive stock whose tag is 2026/09 or earlier, oldest first. **Standing instruction from the owner (7 September 2026): expiry tags must be read and applied in every future purchasing session.** Verify each line on the shelf: if the tag is the true expiry date the stock is unsaleable and the reorder quantity rises; if a newer lot was received, correct the tag in Loyverse.
+Loyverse categories hold expiry months. This is every item with positive stock whose tag is 2026/09 or earlier, oldest first. **Standing instruction from the owner (7 September 2026): expiry tags must be read and applied in every future purchasing session.** Owner confirmation, 7 September 2026: the tags on Colgate MaxFresh 10043 (2026/08) and Colgate Anticavity 10005 (2026/06) are NOT real expiry dates; that stock is saleable. Every other line still needs verification. Verify each line on the shelf: if the tag is the true expiry date the stock is unsaleable and the reorder quantity rises; if a newer lot was received, correct the tag in Loyverse.
 
 107 lines, 8,372 units, 404,754 MRU at cost, 734,150 MRU at retail.
 
