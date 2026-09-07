@@ -1,0 +1,16 @@
+[
+ {
+  "id": "bdb122db-5d46-42ba-b530-74195d4f6b2b",
+  "name": "America's Stores متاجر امريكاس",
+  "address": "شارع محمد يحظيه ابريد الليل، تقاطع شارع المختار ولد داداه",
+  "city": "Nouakchott",
+  "region": null,
+  "postal_code": "4259+GHX",
+  "country_code": "mr",
+  "phone_number": "22232783232",
+  "description": "Store# 001 TVZ",
+  "created_at": "2024-07-25T21:35:32.000Z",
+  "updated_at": "2024-12-01T19:13:42.000Z",
+  "deleted_at": null
+ }
+]

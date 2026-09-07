@@ -1,0 +1,394 @@
+[
+ {
+  "id": "5b272639-8887-4fb4-88e2-5182ce9316ea",
+  "name": "9/2029",
+  "color": "GREY",
+  "created_at": "2024-11-28T20:47:15.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "0a30f0eb-16a8-4eee-8abc-3f0163f105d0",
+  "name": "11/25",
+  "color": "GREY",
+  "created_at": "2024-11-08T21:20:57.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "9b499868-3a8e-4af7-94c8-4d4f6b43cf1b",
+  "name": "2024/12",
+  "color": "GREY",
+  "created_at": "2024-10-15T10:19:17.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "71196d01-4843-45af-a03f-f90f1dbc3e55",
+  "name": "2024/11",
+  "color": "GREY",
+  "created_at": "2024-10-15T10:18:59.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "b3875d59-90f9-49ce-86d8-cdf75daf9176",
+  "name": "2028/07",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:18:49.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "03176416-ed63-47c6-ae8a-c13da40c62bc",
+  "name": "2028/12",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:16:52.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "a03c4859-57f9-4c27-810d-9b66e907e2ed",
+  "name": "2028/11",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:16:45.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "57db2887-3136-44f0-b289-0906e1e2d6b1",
+  "name": "2028/10",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:16:35.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "2ac84ba7-3174-4e82-91fb-8b01f4862b51",
+  "name": "2028/09",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:16:28.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "0918fe51-ee04-4b7e-b159-63b6fec967dd",
+  "name": "2028/08",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:16:21.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "4d7c3346-2f62-4b8a-9a33-ddb274e0f340",
+  "name": "2028/06",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:15:53.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "0d27f1ec-992a-4010-8544-8356f372798b",
+  "name": "2028/05",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:15:47.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "62508d24-2e52-4419-aad7-50f9523f9872",
+  "name": "2028/04",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:15:41.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "ea6efe42-f734-4589-a248-fc99ca2c2c89",
+  "name": "2028/03",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:15:34.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "51e6e7e1-bc9b-487f-a919-2c385f513c09",
+  "name": "2028/02",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:15:27.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "bad32f88-92e9-4b57-80ec-15171e048fd2",
+  "name": "2028/01",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:15:16.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "d79514a2-ea72-4dd6-9a57-790b2347976c",
+  "name": "2027/12",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:14:51.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "b556acac-c443-4199-bf3e-d8c1d81a1944",
+  "name": "2027/11",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:14:44.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "a22a133f-6030-4cae-a006-66414d36deab",
+  "name": "2027/10",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:14:36.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "03818493-e0ec-4718-83a7-7af7a13428fd",
+  "name": "2027/09",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:14:27.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "5993c55e-7fd3-401b-b06f-03c75b70afe5",
+  "name": "2027/08",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:14:19.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "6bb00f74-2c84-4808-a5a2-383ee90a2d78",
+  "name": "2027/07",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:14:12.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "8e1f1627-5385-4be7-b483-435ebcb12a46",
+  "name": "2027/06",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:14:01.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "e56f0fea-5446-4a3a-b4b0-fc4c71be5383",
+  "name": "2027/05",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:13:52.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "a46077e1-6634-4d50-a01d-1c1e7b4c64c1",
+  "name": "2027/04",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:13:39.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "f0e3c2ca-94ef-49a8-af50-b8768b8c2507",
+  "name": "2027/03",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:13:30.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "1a1921e9-3169-49bd-b067-2761b3728e2a",
+  "name": "2027/02",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:13:19.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "ef14bd03-6009-4e17-8622-a7b2df6626d2",
+  "name": "2027/01",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:10:20.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "f2a9ee94-57ad-4733-b797-6b9ee6bb17a6",
+  "name": "2026/12",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:08:45.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "1caf9b2c-143b-4951-9406-69e7f1ca63cb",
+  "name": "2026/11",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:08:29.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "92379b59-e4a7-4482-b195-80bc608e4887",
+  "name": "2026/10",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:08:21.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "f7cb291c-8636-4d0f-9b9c-bf191dc5d7fc",
+  "name": "2026/09",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:08:13.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "4653dc29-2b85-4d95-b085-b28562db32dd",
+  "name": "2026/08",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:07:53.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "9146317c-4fa9-4d58-9820-faa52ad47241",
+  "name": "2026/07",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:07:43.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "bfff78ee-7511-40ac-9415-79e883cca06a",
+  "name": "2026/06",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:07:34.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "940e40de-d465-445d-b0de-9eabc17a8c55",
+  "name": "2026/05",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:07:10.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "0c48f94b-6096-4010-9049-294f2197622c",
+  "name": "2026/04",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:06:55.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "3593c1b6-a6ac-4cc1-9c5c-fe4fb38718ee",
+  "name": "2026/03",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:06:44.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "9aedd57d-ecf3-4e06-a0fd-66f9dc813dca",
+  "name": "2026/02",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:06:34.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "cb79d6e4-bc66-42e8-8e08-ca9d2ee2549d",
+  "name": "2026/01",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:06:24.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "73c6589b-7e9d-478f-82ae-1cba2dfb93ee",
+  "name": "2025/12",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:06:10.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "be1f4fa0-1996-4d58-84d4-2278c36405fe",
+  "name": "2025/11",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:05:54.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "a32ea286-11c0-4a4c-88e3-9fe42339e594",
+  "name": "2025/10",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:05:45.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "80830b58-9821-4278-82ba-fccc2b5b2d11",
+  "name": "2025/09",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:05:29.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "1879deea-e0f7-4517-b854-32024de0179c",
+  "name": "2025/08",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:05:00.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "520ce87f-352b-4520-b49e-8e28235bf033",
+  "name": "2025/07",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:03:48.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "af8706a0-c727-4fd5-9394-917c411fcd37",
+  "name": "2025/06",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:03:35.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "75aec18a-65c2-4cd5-ad1c-d91e838fad8c",
+  "name": "2025/05",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:03:23.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "2fc518c9-4cd8-474e-80bd-d8e09c5b9806",
+  "name": "2025/04",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:03:14.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "67e56f38-e3bb-403a-8836-37d2479e4e62",
+  "name": "2025/03",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:03:04.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "1e6f7087-4796-4d43-816e-368627c8751c",
+  "name": "2025/02",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:02:52.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "f1c73efc-c7b4-4d02-9110-d029b8067d0d",
+  "name": "2025/01",
+  "color": "GREY",
+  "created_at": "2024-10-15T09:02:31.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "fcef6935-604a-44ff-814f-e9c1e54e3569",
+  "name": "Health",
+  "color": "GREY",
+  "created_at": "2024-09-16T22:27:34.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "36cbba41-c109-4142-bf1d-65f5fcd5028d",
+  "name": "Home",
+  "color": "GREY",
+  "created_at": "2024-09-14T21:11:56.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "d37d695d-3427-4dcb-b77f-eba2aefe48fa",
+  "name": "GROCERY",
+  "color": "GREEN",
+  "created_at": "2024-07-25T21:37:51.000Z",
+  "deleted_at": null
+ },
+ {
+  "id": "e5a3cfa3-8540-4d4b-99ff-6a11b9854ae2",
+  "name": "COSMETICS",
+  "color": "ORANGE",
+  "created_at": "2024-07-25T21:37:39.000Z",
+  "deleted_at": null
+ }
+]

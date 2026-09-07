@@ -1,0 +1,479 @@
+{
+ "priority": [
+  {
+   "label": "Quaker Old Fashioned Oats 10 lb",
+   "sku": "10046",
+   "name": "Quaker Old Fashioned Oats 4.52kg, 10LB,  (2.26kg X 2) (5LBX2)",
+   "stock": 0,
+   "u60": 0,
+   "uall": 0,
+   "qty": 4,
+   "usd_each": 9.97,
+   "usd": 39.88,
+   "cost_source": "Loyverse cost",
+   "note": "0 stock, no sales since May because never in stock; 600 MRU retail"
+  },
+  {
+   "label": "Secret Invisible Powder Fresh",
+   "sku": "10140",
+   "name": "Secret Invisible Antiperspirant and Deodorant Powder Fresh 2.6oz",
+   "stock": 1,
+   "u60": 14,
+   "uall": 70,
+   "qty": 0,
+   "usd_each": 3.38,
+   "usd": 0.0,
+   "cost_source": "Loyverse cost",
+   "note": "funded in the main list (see Top 100); cost corrected to 135 MRU"
+  },
+  {
+   "label": "Crest Pro-Health Advanced",
+   "sku": "10380",
+   "name": "Crest Pro health Advanced",
+   "stock": 0,
+   "u60": 0,
+   "uall": 0,
+   "qty": 12,
+   "usd_each": 4.0,
+   "usd": 48.0,
+   "cost_source": "Loyverse cost",
+   "note": "0 stock, no sales since May (never in stock)"
+  },
+  {
+   "label": "Crest + Scope Whitening toothpaste (picture 2)",
+   "sku": "(new)",
+   "name": "",
+   "stock": null,
+   "u60": null,
+   "uall": null,
+   "qty": 10,
+   "usd_each": 3.4,
+   "usd": 34.0,
+   "cost_source": "estimate: Sam's 5-pack ~17 USD",
+   "note": "new line; create SKU before receipt"
+  },
+  {
+   "label": "Excedrin Extra Strength",
+   "sku": "392408",
+   "name": "Excedrin Extra Strength Headache and Pain Reliever Caplets, 4-ct",
+   "stock": 0,
+   "u60": 0,
+   "uall": 3,
+   "qty": 12,
+   "usd_each": 1.57,
+   "usd": 18.84,
+   "cost_source": "Loyverse cost",
+   "note": "Dollar Tree 4-ct; 3 sold since May, stock 0 since 16 May"
+  },
+  {
+   "label": "Colgate Total Whitening 6 oz",
+   "sku": "10336",
+   "name": "Colgate total whitennig 6oz",
+   "stock": 0,
+   "u60": 12,
+   "uall": 31,
+   "qty": 0,
+   "usd_each": 4.0,
+   "usd": 0.0,
+   "cost_source": "Loyverse cost",
+   "note": "funded in the main list (9)"
+  },
+  {
+   "label": "Head & Shoulders 2-in-1",
+   "sku": "10053",
+   "name": "Head & Shoulders 2-in-1 Dry Scalp Care Shampoo and Conditioner,",
+   "stock": 0,
+   "u60": 1,
+   "uall": 1,
+   "qty": 3,
+   "usd_each": 16.23,
+   "usd": 48.69,
+   "cost_source": "Loyverse cost",
+   "note": "1 sold since May; 3 units of 10054 Scalp Restore still in stock"
+  },
+  {
+   "label": "Crest 3D White (picture 1)",
+   "sku": "10044",
+   "name": "Crest 3D White Ultra Whitening Toothpaste, Vivid Mint,",
+   "stock": 0,
+   "u60": 0,
+   "uall": 2,
+   "qty": 12,
+   "usd_each": 4.0,
+   "usd": 48.0,
+   "cost_source": "Loyverse cost",
+   "note": "2 sold since May, stock 0 since 6 Jul"
+  },
+  {
+   "label": "Magnesium glycinate",
+   "sku": "10133",
+   "name": "Magnesium Glycinate Plus L Theanine Tablets 180 ct",
+   "stock": 0,
+   "u60": 0,
+   "uall": 0,
+   "qty": 2,
+   "usd_each": 18.65,
+   "usd": 37.3,
+   "cost_source": "Loyverse cost",
+   "note": "0 sales; SKU 10099 carries a 9,894 MRU cost error"
+  },
+  {
+   "label": "Tums (bottle)",
+   "sku": "(new)",
+   "name": "",
+   "stock": null,
+   "u60": null,
+   "uall": null,
+   "qty": 2,
+   "usd_each": 14.0,
+   "usd": 28.0,
+   "cost_source": "estimate: Sam's Tums Ultra 3x160 ct",
+   "note": "only the Dollar Tree 2-ct chewy bites exist in Loyverse (10487)"
+  },
+  {
+   "label": "Creatine",
+   "sku": "10493",
+   "name": "Micronized creatine powder",
+   "stock": 0,
+   "u60": 0,
+   "uall": 0,
+   "qty": 1,
+   "usd_each": 25.0,
+   "usd": 25.0,
+   "cost_source": "estimate: Member's Mark creatine 1 kg",
+   "note": "no cost/price in Loyverse; 2,000+ MRU price point sells slowly (Orgain 1 sold)"
+  },
+  {
+   "label": "One A Day Women's",
+   "sku": "10293",
+   "name": "One A Day women's Multivitamin, Supplement Tablet 200",
+   "stock": 0,
+   "u60": 0,
+   "uall": 0,
+   "qty": 2,
+   "usd_each": 21.85,
+   "usd": 43.7,
+   "cost_source": "Loyverse cost",
+   "note": "0 sales; Men's (10174) sold 7 in Aug and is funded"
+  },
+  {
+   "label": "Medium toothbrush (multi-pack)",
+   "sku": "(new)",
+   "name": "",
+   "stock": null,
+   "u60": null,
+   "uall": null,
+   "qty": 6,
+   "usd_each": 6.0,
+   "usd": 36.0,
+   "cost_source": "estimate: Colgate Extra Clean 6-pack",
+   "note": "new line; sell singles at 50 MRU"
+  },
+  {
+   "label": "TRESemmé",
+   "sku": "10003",
+   "name": "TRESemmé Ultimate COMBO",
+   "stock": 0,
+   "u60": 0,
+   "uall": 0,
+   "qty": 2,
+   "usd_each": 14.65,
+   "usd": 29.3,
+   "cost_source": "Loyverse cost",
+   "note": "0 sales since May"
+  },
+  {
+   "label": "Zinc",
+   "sku": "(new)",
+   "name": "",
+   "stock": null,
+   "u60": null,
+   "uall": null,
+   "qty": 12,
+   "usd_each": 1.57,
+   "usd": 18.84,
+   "cost_source": "estimate: Dollar Tree People's Choice zinc",
+   "note": "Member's Mark C+zinc (10517) at 21 USD is too dear for the 100 MRU shelf"
+  },
+  {
+   "label": "Dove shampoo",
+   "sku": "10143",
+   "name": "Dove Nourish Restore 5 in 1 Shampoo 338 floz",
+   "stock": 0,
+   "u60": 0,
+   "uall": 0,
+   "qty": 2,
+   "usd_each": 12.47,
+   "usd": 24.94,
+   "cost_source": "Loyverse cost",
+   "note": "0 sales since May"
+  },
+  {
+   "label": "Whey protein",
+   "sku": "(new)",
+   "name": "",
+   "stock": null,
+   "u60": null,
+   "uall": null,
+   "qty": 1,
+   "usd_each": 30.0,
+   "usd": 30.0,
+   "cost_source": "estimate: 2 lb tub",
+   "note": "no history; test with one unit"
+  },
+  {
+   "label": "Vitamin D",
+   "sku": "843231",
+   "name": "Nature Made Vitamin D3 2000 IU (50 mcg) Bone & Immune Sup 220 CT",
+   "stock": 21,
+   "u60": 0,
+   "uall": 1,
+   "qty": 0,
+   "usd_each": 12.5,
+   "usd": 0.0,
+   "cost_source": "Loyverse cost",
+   "note": "DO NOT BUY: 21 Nature Made D3 in stock, 1 sold since May; 10 People's Choice D3 also in stock"
+  },
+  {
+   "label": "Cheez-It / Goldfish",
+   "sku": "10348",
+   "name": "Cheez-It Original Baked SnackCrackers 1.5 oz 42g",
+   "stock": 0,
+   "u60": 0,
+   "uall": 0,
+   "qty": 36,
+   "usd_each": 0.4,
+   "usd": 14.4,
+   "cost_source": "estimate: Sam's 45-ct variety",
+   "note": "Goldfish 36 ct already on SELETAR"
+  },
+  {
+   "label": "Trident",
+   "sku": "(new)",
+   "name": "",
+   "stock": null,
+   "u60": null,
+   "uall": null,
+   "qty": 28,
+   "usd_each": 0.86,
+   "usd": 24.08,
+   "cost_source": "estimate: Sam's 14-pack ~12 USD",
+   "note": "7 Trident SKUs exist with no cost and 0 stock"
+  },
+  {
+   "label": "Toilet odor eliminator",
+   "sku": "(new)",
+   "name": "",
+   "stock": null,
+   "u60": null,
+   "uall": null,
+   "qty": 2,
+   "usd_each": 15.0,
+   "usd": 30.0,
+   "cost_source": "estimate: Poo-Pourri 2-pack",
+   "note": "new line"
+  },
+  {
+   "label": "Vaseline 250 ml",
+   "sku": "10178",
+   "name": "Vaseline BlueSeal Nourishing Skin Jelly 1.7oz (50ml) Jar with Vi",
+   "stock": 58,
+   "u60": 0,
+   "uall": 3,
+   "qty": 0,
+   "usd_each": 1.8,
+   "usd": 0.0,
+   "cost_source": "Loyverse cost",
+   "note": "DO NOT BUY: 191 Vaseline jelly jars (10178/10179) in stock, 0 sold in 60 days"
+  },
+  {
+   "label": "Perfume",
+   "sku": "(new)",
+   "name": "",
+   "stock": null,
+   "u60": null,
+   "uall": null,
+   "qty": 1,
+   "usd_each": 25.0,
+   "usd": 25.0,
+   "cost_source": "estimate (Burlington/Ross)",
+   "note": "new category with no data; one unit to test, choose a known brand"
+  },
+  {
+   "label": "Dymatize Super Mass Gainer",
+   "sku": "(new)",
+   "name": "",
+   "stock": null,
+   "u60": null,
+   "uall": null,
+   "qty": 1,
+   "usd_each": 45.0,
+   "usd": 45.0,
+   "cost_source": "estimate: 6 lb",
+   "note": "no history; one unit"
+  }
+ ],
+ "pictures": [
+  [
+   1,
+   "Crest 3D White 3.3 oz",
+   "10044",
+   "priority list: 12 funded from the envelope"
+  ],
+  [
+   2,
+   "Crest + Scope Whitening",
+   null,
+   "priority list: 10 funded from the envelope (new SKU)"
+  ],
+  [
+   3,
+   "Colgate Optic White Stain Fighter 4.8 oz",
+   null,
+   "new line: 10 funded from the envelope (est. 3.50 USD)"
+  ],
+  [
+   4,
+   "Member's Mark Omega-3 900 mg + D3, 200 ct (900 MRU)",
+   "10131",
+   "1 in stock; 0 sold since May across three omega-3 SKUs: 1 unit only"
+  ],
+  [
+   5,
+   "Colgate Sparkling White Baking Soda 8 oz",
+   "10500",
+   "0 sales of the 8 oz; buy the Dollar Tree 5 oz (240096) instead: 24 funded in main list"
+  ],
+  [
+   6,
+   "Colgate Total Whitening 6 oz 5-pack",
+   "10336",
+   "main list"
+  ],
+  [
+   7,
+   "April Bath natural sponges (100 MRU)",
+   "207665",
+   "main list"
+  ],
+  [
+   8,
+   "AriZona Fruit Punch (50 MRU)",
+   "10071",
+   "on hold: 120 AriZona bottles on SELETAR, flavour unknown"
+  ],
+  [
+   9,
+   "AriZona Mucho Mango (50 MRU)",
+   "10007",
+   "on hold: as above"
+  ],
+  [
+   10,
+   "Coca-Cola 355 ml (40 MRU)",
+   "10240",
+   "175 cans on SELETAR; do not buy"
+  ],
+  [
+   11,
+   "Brush Buddies floss picks 80 ct (100 MRU)",
+   "10589",
+   "new in Loyverse, 0 sales: 12 from the envelope"
+  ],
+  [
+   12,
+   "Bebe 2-pc tongue scrapers (300 MRU)",
+   "10491",
+   "no cost, 0 sales: 12 from the envelope (est. 1.57 USD)"
+  ],
+  [
+   13,
+   "Crest Complete Scope Outlast Ultra 6.3 oz (150 MRU)",
+   "10157",
+   "main list"
+  ],
+  [
+   14,
+   "Member's Mark bath towels (200 MRU)",
+   "10029",
+   "main list"
+  ],
+  [
+   15,
+   "Colgate Zig Zag toothbrush (100 MRU)",
+   "10463",
+   "no cost, 0 sales; generic \"Colgate toothbrush\" 10189 sold 12 since May: 12 from the envelope (est. 1.25 USD)"
+  ],
+  [
+   16,
+   "Degree Men Cool Rush 2.7 oz (200 MRU)",
+   "10158",
+   "main list"
+  ]
+ ],
+ "picture_extra": [
+  {
+   "sku": "(new)",
+   "name": "",
+   "stock": null,
+   "u60": null,
+   "uall": null,
+   "qty": 10,
+   "usd_each": 3.5,
+   "usd": 35.0,
+   "cost_source": "estimate",
+   "note": "Colgate Optic White Stain Fighter (picture 3)"
+  },
+  {
+   "sku": "10131",
+   "name": "900 mg Omega 3 from Fish Oil/ 50 mcg Vitamin D3 Softgels 200 ct",
+   "stock": 1,
+   "u60": 0,
+   "uall": 0,
+   "qty": 1,
+   "usd_each": 18.73,
+   "usd": 18.73,
+   "cost_source": "Loyverse cost",
+   "note": "Omega-3 + D3 200 ct (picture 4)"
+  },
+  {
+   "sku": "10589",
+   "name": "Brush Buddies Floss Picks for Tight Teeth, 80ct",
+   "stock": 0,
+   "u60": 0,
+   "uall": 0,
+   "qty": 12,
+   "usd_each": 1.57,
+   "usd": 18.84,
+   "cost_source": "Loyverse cost (Dollar Tree item)",
+   "note": "Brush Buddies floss picks (picture 11)"
+  },
+  {
+   "sku": "10491",
+   "name": "Bebe 2PC Tongue Scrapers",
+   "stock": 0,
+   "u60": 0,
+   "uall": 0,
+   "qty": 12,
+   "usd_each": 1.57,
+   "usd": 18.84,
+   "cost_source": "estimate: Dollar Tree",
+   "note": "Bebe tongue scrapers (picture 12)"
+  },
+  {
+   "sku": "10463",
+   "name": "Colgate ZIG Zag deep clean between trrth",
+   "stock": 0,
+   "u60": 0,
+   "uall": 0,
+   "qty": 12,
+   "usd_each": 1.25,
+   "usd": 15.0,
+   "cost_source": "estimate",
+   "note": "Colgate Zig Zag toothbrush (picture 15)"
+  }
+ ],
+ "env_priority": 648.97,
+ "env_pictures": 106.41,
+ "env_total": 755.38
+}

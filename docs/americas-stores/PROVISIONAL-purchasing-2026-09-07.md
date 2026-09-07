@@ -1,5 +1,7 @@
 # America's Stores — Provisional Purchasing Analysis (7 September 2026)
 
+**Superseded on 7 September 2026 by `purchasing-report-2026-09-07.md`, built from live Loyverse and WooCommerce data. Kept for the record.**
+
 **Status: PROVISIONAL. Not the final Top 100.** Live Loyverse and WooCommerce data could not be read from this session (network policy blocks api.loyverse.com and americasstores.com). Everything below is built from (a) the 22 June 2026 Loyverse-based reorder export found in Google Drive, (b) the purchase orders and shipments documented in Box and Gmail, (c) the owner's priority list and the 16 pictures supplied on 7 September. Every stock figure is a projection and must be checked against Loyverse before a purchase is placed.
 
 ## 1. Decision inputs confirmed by the owner

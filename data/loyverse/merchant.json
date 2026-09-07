@@ -1,0 +1,11 @@
+{
+ "id": "471ccc9a-1141-4edd-b092-ecd4c0370d0f",
+ "business_name": "America's Stores",
+ "email": "lemounek@hotmail.com",
+ "country": "mr",
+ "currency": {
+  "code": "MRU",
+  "decimal_places": 0
+ },
+ "created_at": "2024-07-25T21:35:31.000Z"
+}
