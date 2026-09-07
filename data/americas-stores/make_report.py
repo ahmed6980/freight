@@ -101,7 +101,7 @@ w("## 3. Data integrity\n")
 w("The inventory is far cleaner than the June export suggested: only three lines are negative (against 41 in June) and the website stock flags agree with Loyverse on every one of the 929 products. The remaining problems are in master data, not in counts.\n")
 w(tbl(['#', 'Finding', 'Evidence', 'Consequence'], [
     ['1', 'Loyverse categories are used as expiry dates', f"52 of 56 categories are dates (2024/11 … 9/2029); 570 items carry one, 302 carry none, and only 74 sit in Health, Home, GROCERY or COSMETICS", 'Category reporting inside Loyverse is impossible; this report uses the website categories instead'],
-    ['2', 'Stock tagged with a past expiry month', f"{len(expired)} in-stock lines carry a tag of 2026/09 or earlier, including Colgate MaxFresh 10043 (343 units, tag 2026/08), Colgate Anticavity 10005 (126, tag 2026/06), Brush Buddies toothbrush 344227 (105, 2025/11), Paper towels (860, 2026/03)", 'Either the tag is stale after a newer lot was received, or expired goods are on the shelf. Check the two Colgate lines physically before selling another unit'],
+    ['2', 'Expiry tags not maintained', f"{len(expired)} in-stock lines carry a tag of 2026/09 or earlier", 'Set aside at the owner\'s instruction (7 September): the tags are treated as unmaintained and are not used anywhere in this report'],
     ['3', 'Generic "Article" sales', '194 units / 39,500 MRU in the 60-day window (5.7 percent of revenue), 481 units since May, at prices from 30 to 2,400 MRU', 'Those sales belong to real products whose stock is not being decremented; cashiers must scan or search, never ring "Article"'],
     ['4', 'SKU numbers reused for different products', 'seven June SKUs now name other products: ' + '; '.join(f"{a} ({b} → {c})" for a, b, c in reused), 'History attached to those SKUs is polluted; the Dollar Tree lines now carry their DT item codes, which is the right fix. Never reuse a SKU'],
     ['5', 'Missing costs', f"{len([x for x in F if not x['cost_mru']])} items have no cost; {len(nocost)} of them have stock or recent sales, including Kirkland minoxidil (top revenue line, 88,500 MRU in 60 days), Equal 500-ct (35,800 MRU), Dr Pepper, Alkaline water, Pepto Bismol", 'Margin unknown on the top revenue line; these lines cannot be budgeted'],
@@ -289,15 +289,14 @@ w("8. **Selling online.** With three web orders in four months, the site's job i
 w("## 19. Verification checklist and next steps\n")
 w("Before the purchase is placed:\n")
 w("1. Confirm the PITTSBURGH cargo cut-off (the Box folder suggests 8 September) and whether the 3,000 USD excludes freight and duty. If cut-off is 8 September, the Sam's Club and Dollar Tree lists in section 13 are the same-day purchase; Burlington and the envelope can follow on the next sailing.")
-w("2. Physically check the two Colgate lines (10043: 343 units tagged 2026/08; 10005: 126 units tagged 2026/06) and the 105 Brush Buddies toothbrushes tagged 2025/11. If the tags are true expiry dates, the stock is unsaleable and the MaxFresh quantity must rise from 91 to about 500.")
-w("3. Confirm the AriZona flavours in the 5 Sam's cases on SELETAR; if none is Mucho Mango, add 35 Mucho Mango (about 27 USD) to the Sam's list.")
-w("4. Enter costs for minoxidil, Equal 500-ct, Dr Pepper, Alkaline water, Pepto Bismol, the Trident SKUs and the creatine; correct the per-case costs in section 3 item 6; correct the Secret cost to the Sam's price.")
-w("5. Create Loyverse SKUs for the SELETAR beverages (Pepsi, Poppi, Dr Pepper 35-pack, Goldfish, Dole, Takis, Skittles) and for the four new envelope lines (Crest + Scope, Optic White Stain Fighter, medium toothbrush multipack, odor eliminator) so nothing is received or sold as \"Article\".")
-w("6. Photograph the Burlington and Amazon lots on SELETAR against a list before they are unpacked, and receive them in Loyverse by purchase order.\n")
+w("2. Confirm the AriZona flavours in the 5 Sam's cases on SELETAR; if none is Mucho Mango, add 35 Mucho Mango (about 27 USD) to the Sam's list.")
+w("3. Enter costs for minoxidil, Equal 500-ct, Dr Pepper, Alkaline water, Pepto Bismol, the Trident SKUs and the creatine; correct the per-case costs in section 3 item 6; correct the Secret cost to the Sam's price.")
+w("4. Create Loyverse SKUs for the SELETAR beverages (Pepsi, Poppi, Dr Pepper 35-pack, Goldfish, Dole, Takis, Skittles) and for the four new envelope lines (Crest + Scope, Optic White Stain Fighter, medium toothbrush multipack, odor eliminator) so nothing is received or sold as \"Article\".")
+w("5. Photograph the Burlington and Amazon lots on SELETAR against a list before they are unpacked, and receive them in Loyverse by purchase order.\n")
 w("After the purchase:\n")
-w("7. Reprice MaxFresh to 200 MRU, Anticavity to 150 MRU, Dove Men antiperspirant to 300 MRU, Dove body wash to 500 MRU, Hershey's miniatures to 15 MRU, and fix the 57 website price mismatches.")
-w("8. Retire the \"Article\" button on the register; require a search or scan.")
-w("9. Re-run `build_master.py`, `forecast.py` and `make_report.py` in the first week of October with receipts from 7 September, to size the purchase that lands on the sailing after PITTSBURGH. The scripts take a read-only Loyverse token from the environment and write nothing to Loyverse or WooCommerce.\n")
+w("6. Reprice MaxFresh to 200 MRU, Anticavity to 150 MRU, Dove Men antiperspirant to 300 MRU, Dove body wash to 500 MRU, Hershey's miniatures to 15 MRU, and fix the 57 website price mismatches.")
+w("7. Retire the \"Article\" button on the register; require a search or scan.")
+w("8. Re-run `build_master.py`, `forecast.py` and `make_report.py` in the first week of October with receipts from 7 September, to size the purchase that lands on the sailing after PITTSBURGH. The scripts take a read-only Loyverse token from the environment and write nothing to Loyverse or WooCommerce.\n")
 w("---\n")
 w(f"Generated {dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%d %H:%M UTC')} from {len(rec)} receipts, {len(M)} Loyverse items and {len(P)} website products. Model files: `data/americas-stores/forecast.csv` (all lines), `envelope.json` (priority list and pictures), `master.csv` (raw join).")
 open(OUT, 'w').write('\n'.join(L) + '\n')

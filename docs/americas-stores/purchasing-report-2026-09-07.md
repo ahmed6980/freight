@@ -49,7 +49,7 @@ The inventory is far cleaner than the June export suggested: only three lines ar
 | # | Finding | Evidence | Consequence |
 |---|---|---|---|
 | 1 | Loyverse categories are used as expiry dates | 52 of 56 categories are dates (2024/11 … 9/2029); 570 items carry one, 302 carry none, and only 74 sit in Health, Home, GROCERY or COSMETICS | Category reporting inside Loyverse is impossible; this report uses the website categories instead |
-| 2 | Stock tagged with a past expiry month | 107 in-stock lines carry a tag of 2026/09 or earlier, including Colgate MaxFresh 10043 (343 units, tag 2026/08), Colgate Anticavity 10005 (126, tag 2026/06), Brush Buddies toothbrush 344227 (105, 2025/11), Paper towels (860, 2026/03) | Either the tag is stale after a newer lot was received, or expired goods are on the shelf. Check the two Colgate lines physically before selling another unit |
+| 2 | Expiry tags not maintained | 107 in-stock lines carry a tag of 2026/09 or earlier | Set aside at the owner's instruction (7 September): the tags are treated as unmaintained and are not used anywhere in this report |
 | 3 | Generic "Article" sales | 194 units / 39,500 MRU in the 60-day window (5.7 percent of revenue), 481 units since May, at prices from 30 to 2,400 MRU | Those sales belong to real products whose stock is not being decremented; cashiers must scan or search, never ring "Article" |
 | 4 | SKU numbers reused for different products | seven June SKUs now name other products: 10592 (Assured 5-blade razors → Hair Chemist Batana trio); 10657 (Excedrin Extra Strength 4 ct → Great Value decaf black tea); 10607 (Power Stick Intensity → Goya Sazón); 10666 (Thera pain relief cream → Great Value French Vanilla cappuccino); 10662 (E-Circuit AAA batteries → Great Value decaf iced tea); 10196 (Halls → Great Value classic roast instant coffee); 10660 (Quality Plus anti-diarrheal → Great Value cold brew iced tea) | History attached to those SKUs is polluted; the Dollar Tree lines now carry their DT item codes, which is the right fix. Never reuse a SKU |
 | 5 | Missing costs | 185 items have no cost; 81 of them have stock or recent sales, including Kirkland minoxidil (top revenue line, 88,500 MRU in 60 days), Equal 500-ct (35,800 MRU), Dr Pepper, Alkaline water, Pepto Bismol | Margin unknown on the top revenue line; these lines cannot be budgeted |
@@ -881,18 +881,17 @@ The site carries 929 products in 9 categories and 41 subcategories, every one wi
 Before the purchase is placed:
 
 1. Confirm the PITTSBURGH cargo cut-off (the Box folder suggests 8 September) and whether the 3,000 USD excludes freight and duty. If cut-off is 8 September, the Sam's Club and Dollar Tree lists in section 13 are the same-day purchase; Burlington and the envelope can follow on the next sailing.
-2. Physically check the two Colgate lines (10043: 343 units tagged 2026/08; 10005: 126 units tagged 2026/06) and the 105 Brush Buddies toothbrushes tagged 2025/11. If the tags are true expiry dates, the stock is unsaleable and the MaxFresh quantity must rise from 91 to about 500.
-3. Confirm the AriZona flavours in the 5 Sam's cases on SELETAR; if none is Mucho Mango, add 35 Mucho Mango (about 27 USD) to the Sam's list.
-4. Enter costs for minoxidil, Equal 500-ct, Dr Pepper, Alkaline water, Pepto Bismol, the Trident SKUs and the creatine; correct the per-case costs in section 3 item 6; correct the Secret cost to the Sam's price.
-5. Create Loyverse SKUs for the SELETAR beverages (Pepsi, Poppi, Dr Pepper 35-pack, Goldfish, Dole, Takis, Skittles) and for the four new envelope lines (Crest + Scope, Optic White Stain Fighter, medium toothbrush multipack, odor eliminator) so nothing is received or sold as "Article".
-6. Photograph the Burlington and Amazon lots on SELETAR against a list before they are unpacked, and receive them in Loyverse by purchase order.
+2. Confirm the AriZona flavours in the 5 Sam's cases on SELETAR; if none is Mucho Mango, add 35 Mucho Mango (about 27 USD) to the Sam's list.
+3. Enter costs for minoxidil, Equal 500-ct, Dr Pepper, Alkaline water, Pepto Bismol, the Trident SKUs and the creatine; correct the per-case costs in section 3 item 6; correct the Secret cost to the Sam's price.
+4. Create Loyverse SKUs for the SELETAR beverages (Pepsi, Poppi, Dr Pepper 35-pack, Goldfish, Dole, Takis, Skittles) and for the four new envelope lines (Crest + Scope, Optic White Stain Fighter, medium toothbrush multipack, odor eliminator) so nothing is received or sold as "Article".
+5. Photograph the Burlington and Amazon lots on SELETAR against a list before they are unpacked, and receive them in Loyverse by purchase order.
 
 After the purchase:
 
-7. Reprice MaxFresh to 200 MRU, Anticavity to 150 MRU, Dove Men antiperspirant to 300 MRU, Dove body wash to 500 MRU, Hershey's miniatures to 15 MRU, and fix the 57 website price mismatches.
-8. Retire the "Article" button on the register; require a search or scan.
-9. Re-run `build_master.py`, `forecast.py` and `make_report.py` in the first week of October with receipts from 7 September, to size the purchase that lands on the sailing after PITTSBURGH. The scripts take a read-only Loyverse token from the environment and write nothing to Loyverse or WooCommerce.
+6. Reprice MaxFresh to 200 MRU, Anticavity to 150 MRU, Dove Men antiperspirant to 300 MRU, Dove body wash to 500 MRU, Hershey's miniatures to 15 MRU, and fix the 57 website price mismatches.
+7. Retire the "Article" button on the register; require a search or scan.
+8. Re-run `build_master.py`, `forecast.py` and `make_report.py` in the first week of October with receipts from 7 September, to size the purchase that lands on the sailing after PITTSBURGH. The scripts take a read-only Loyverse token from the environment and write nothing to Loyverse or WooCommerce.
 
 ---
 
-Generated 2026-09-07 08:23 UTC from 1466 receipts, 946 Loyverse items and 929 website products. Model files: `data/americas-stores/forecast.csv` (all lines), `envelope.json` (priority list and pictures), `master.csv` (raw join).
+Generated 2026-09-07 08:27 UTC from 1466 receipts, 946 Loyverse items and 929 website products. Model files: `data/americas-stores/forecast.csv` (all lines), `envelope.json` (priority list and pictures), `master.csv` (raw join).
