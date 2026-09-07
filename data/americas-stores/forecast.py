@@ -115,9 +115,35 @@ PIC_EXTRA = [est(None, 10, 3.50, 'estimate', 'Colgate Optic White Stain Fighter 
              est('10589', 12, src='Loyverse cost (Dollar Tree item)', note='Brush Buddies floss picks (picture 11)'),
              est('10491', 12, 1.57, 'estimate: Dollar Tree', 'Bebe tongue scrapers (picture 12)'),
              est('10463', 12, 1.25, 'estimate', 'Colgate Zig Zag toothbrush (picture 15)')]
-env_priority = round(sum(e['usd'] for _, e in PRIORITY), 2); env_pictures = round(sum(e['usd'] for e in PIC_EXTRA), 2)
+# second set of 16 screenshots received on 7 September (website listings marked with red crosses; the owner states every one is urgent and the marks carry no meaning)
+PICTURES_B = [
+    (1, 'Head & Shoulders Anti-Dandruff Shampoo Scalp Restore 1.15 L (800 MRU); partial "CONDITIONER 1,500 MRU" above it', '10054', 'matched by name and size', '3 in stock, 0 sold since May: 3 from the envelope. The conditioner at 1,500 MRU is cut off: SCREENSHOT PRODUCT — MATCH NOT CONFIRMED'),
+    (2, 'Pantene Pro-V Ultimate Care 3-in-1 Shampoo 1.13 L (600 MRU)', '10056', 'matched by name and size', '7 in stock, 3 sold in 60 days (about 5 months of cover): not funded'),
+    (3, 'Shea Moisture Coconut & Hibiscus Curl Defining Trio (1,800 MRU)', '10129', 'matched by name; Loyverse price 1,550 vs website 1,800; Loyverse cost 130 MRU is a keying error', '1 in stock, 1 sold since May: 2 from the envelope at an estimated 25 USD'),
+    (4, 'Shea Moisture Coconut & Hibiscus Curl Enhancing Smoothie 20 oz (1,000 MRU)', '10256', 'matched by name and price; duplicate of 10127 (600 g, cost 799)', '7 in stock, 0 sold since May: not funded; merge 10256 and 10127'),
+    (5, 'Colgate Sparkling White Baking Soda Mint Zing 8 oz / 226 g', '10500', 'matched by name and size', '0 in stock, 0 sales ever recorded: 12 from the envelope (5.75 USD)'),
+    (6, 'Colgate Sparkling White (same image repeated)', '10500', 'duplicate of image 5', 'as image 5'),
+    (7, 'Colgate Total Whitening 5-pack', '10336', 'matched by name', 'main list: 9 funded'),
+    (8, 'Colgate Optic White Stain Fighter gel', None, 'SCREENSHOT PRODUCT — MATCH NOT CONFIRMED (no Loyverse SKU; 10335 "Optic White Platinum" is a different product)', 'new line: 10 from the envelope (est. 3.50 USD)'),
+    (9, 'Crest + Scope Whitening, Minty Fresh Striped', None, 'SCREENSHOT PRODUCT — MATCH NOT CONFIRMED (no Loyverse SKU)', 'new line: 10 from the envelope (est. 3.40 USD); on the priority list'),
+    (10, 'Crest 3D White 93 g', '10044', 'matched by name', 'priority list: 12 from the envelope'),
+    (11, 'Vehicle management screen: 2016 Toyota RAV4, VIN JTMRJREVXGD025715, lot 61744836, Savannah GA, Afimex Logistics', None, 'not a store product', 'Afimex Logistics vehicle record; excluded from the purchasing analysis'),
+    (12, 'Dove Men+Care 2-in-1 Shampoo & Conditioner Fresh Clean 1.18 L (600 MRU)', '10058', 'matched by name and size', '0 in stock, 1 sold since May, 8 percent margin at 600: 3 from the envelope; reprice to 700'),
+    (13, 'Dove Body Wash Refresh, cucumber & green tea (400 MRU)', '10534', 'matched by name; duplicate of 10019 "Dove Body Wash Refreshing 905 ml"', '0 in stock, 16 percent margin: 4 from the envelope; merge with 10019'),
+    (14, "Member's Mark Disinfecting Wipes 4 × 312 (600 MRU)", None, 'SCREENSHOT PRODUCT — MATCH NOT CONFIRMED (Loyverse has single 78-ct canisters 10076/10077/10031 at 200 MRU; no 4-pack SKU)', '2 packs from the envelope (est. 16 USD each). At 600 MRU the 4-pack sells below its 640 MRU cost: sell as four singles at 250 or reprice to 900'),
+    (15, 'Degree Men Dry Protection Cool Rush 2.7 oz (200 MRU)', '10158', 'matched by name and size', 'main list: 9 funded'),
+    (16, 'Crest Scope One 4-pack Peppermint breath mist (400 MRU) and Crest Pro-Health One 3-pack Clean Mint (400 MRU)', '10595', 'both matched by name (10595, 10715)', 'Scope One Peppermint: 7 funded in the main list. Pro-Health One 10715: 0 in stock, 11 sold since May: 4 from the envelope'),
+]
+PIC_EXTRA_B = [est('10054', 3, note='Head & Shoulders Scalp Restore 1.15 L (set B image 1)'),
+               est('10129', 2, 25.00, 'estimate: Sam\'s Club trio', 'Shea Moisture Curl Defining Trio (set B image 3); Loyverse cost 130 is wrong'),
+               est('10500', 12, note='Colgate Sparkling White 8 oz (set B images 5-6)'),
+               est('10058', 3, note='Dove Men+Care 2-in-1 1.18 L (set B image 12)'),
+               est('10534', 4, note='Dove Body Wash Refresh (set B image 13)'),
+               est(None, 2, 16.00, 'estimate: Sam\'s Club 4 x 312', "Member's Mark Disinfecting Wipes 4-pack (set B image 14)"),
+               est('10715', 4, note='Crest Pro-Health One 3-pack (set B image 16)')]
+env_priority = round(sum(e['usd'] for _, e in PRIORITY), 2); env_pictures = round(sum(e['usd'] for e in PIC_EXTRA + PIC_EXTRA_B), 2)
 NEW_ENV = env_priority + env_pictures
-json.dump(dict(priority=[dict(label=l, **e) for l, e in PRIORITY], pictures=PICTURES, picture_extra=PIC_EXTRA, env_priority=env_priority, env_pictures=env_pictures, env_total=NEW_ENV),
+json.dump(dict(priority=[dict(label=l, **e) for l, e in PRIORITY], pictures=PICTURES, pictures_b=PICTURES_B, picture_extra=PIC_EXTRA + PIC_EXTRA_B, picture_extra_a=PIC_EXTRA, picture_extra_b=PIC_EXTRA_B, env_priority=env_priority, env_pictures=env_pictures, env_total=NEW_ENV),
           open(f'{D}/envelope.json', 'w'), indent=1, ensure_ascii=False)
 
 # ---- budget allocation across existing lines ----

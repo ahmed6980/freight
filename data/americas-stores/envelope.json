@@ -411,7 +411,267 @@
    "main list"
   ]
  ],
+ "pictures_b": [
+  [
+   1,
+   "Head & Shoulders Anti-Dandruff Shampoo Scalp Restore 1.15 L (800 MRU); partial \"CONDITIONER 1,500 MRU\" above it",
+   "10054",
+   "matched by name and size",
+   "3 in stock, 0 sold since May: 3 from the envelope. The conditioner at 1,500 MRU is cut off: SCREENSHOT PRODUCT — MATCH NOT CONFIRMED"
+  ],
+  [
+   2,
+   "Pantene Pro-V Ultimate Care 3-in-1 Shampoo 1.13 L (600 MRU)",
+   "10056",
+   "matched by name and size",
+   "7 in stock, 3 sold in 60 days (about 5 months of cover): not funded"
+  ],
+  [
+   3,
+   "Shea Moisture Coconut & Hibiscus Curl Defining Trio (1,800 MRU)",
+   "10129",
+   "matched by name; Loyverse price 1,550 vs website 1,800; Loyverse cost 130 MRU is a keying error",
+   "1 in stock, 1 sold since May: 2 from the envelope at an estimated 25 USD"
+  ],
+  [
+   4,
+   "Shea Moisture Coconut & Hibiscus Curl Enhancing Smoothie 20 oz (1,000 MRU)",
+   "10256",
+   "matched by name and price; duplicate of 10127 (600 g, cost 799)",
+   "7 in stock, 0 sold since May: not funded; merge 10256 and 10127"
+  ],
+  [
+   5,
+   "Colgate Sparkling White Baking Soda Mint Zing 8 oz / 226 g",
+   "10500",
+   "matched by name and size",
+   "0 in stock, 0 sales ever recorded: 12 from the envelope (5.75 USD)"
+  ],
+  [
+   6,
+   "Colgate Sparkling White (same image repeated)",
+   "10500",
+   "duplicate of image 5",
+   "as image 5"
+  ],
+  [
+   7,
+   "Colgate Total Whitening 5-pack",
+   "10336",
+   "matched by name",
+   "main list: 9 funded"
+  ],
+  [
+   8,
+   "Colgate Optic White Stain Fighter gel",
+   null,
+   "SCREENSHOT PRODUCT — MATCH NOT CONFIRMED (no Loyverse SKU; 10335 \"Optic White Platinum\" is a different product)",
+   "new line: 10 from the envelope (est. 3.50 USD)"
+  ],
+  [
+   9,
+   "Crest + Scope Whitening, Minty Fresh Striped",
+   null,
+   "SCREENSHOT PRODUCT — MATCH NOT CONFIRMED (no Loyverse SKU)",
+   "new line: 10 from the envelope (est. 3.40 USD); on the priority list"
+  ],
+  [
+   10,
+   "Crest 3D White 93 g",
+   "10044",
+   "matched by name",
+   "priority list: 12 from the envelope"
+  ],
+  [
+   11,
+   "Vehicle management screen: 2016 Toyota RAV4, VIN JTMRJREVXGD025715, lot 61744836, Savannah GA, Afimex Logistics",
+   null,
+   "not a store product",
+   "Afimex Logistics vehicle record; excluded from the purchasing analysis"
+  ],
+  [
+   12,
+   "Dove Men+Care 2-in-1 Shampoo & Conditioner Fresh Clean 1.18 L (600 MRU)",
+   "10058",
+   "matched by name and size",
+   "0 in stock, 1 sold since May, 8 percent margin at 600: 3 from the envelope; reprice to 700"
+  ],
+  [
+   13,
+   "Dove Body Wash Refresh, cucumber & green tea (400 MRU)",
+   "10534",
+   "matched by name; duplicate of 10019 \"Dove Body Wash Refreshing 905 ml\"",
+   "0 in stock, 16 percent margin: 4 from the envelope; merge with 10019"
+  ],
+  [
+   14,
+   "Member's Mark Disinfecting Wipes 4 × 312 (600 MRU)",
+   null,
+   "SCREENSHOT PRODUCT — MATCH NOT CONFIRMED (Loyverse has single 78-ct canisters 10076/10077/10031 at 200 MRU; no 4-pack SKU)",
+   "2 packs from the envelope (est. 16 USD each). At 600 MRU the 4-pack sells below its 640 MRU cost: sell as four singles at 250 or reprice to 900"
+  ],
+  [
+   15,
+   "Degree Men Dry Protection Cool Rush 2.7 oz (200 MRU)",
+   "10158",
+   "matched by name and size",
+   "main list: 9 funded"
+  ],
+  [
+   16,
+   "Crest Scope One 4-pack Peppermint breath mist (400 MRU) and Crest Pro-Health One 3-pack Clean Mint (400 MRU)",
+   "10595",
+   "both matched by name (10595, 10715)",
+   "Scope One Peppermint: 7 funded in the main list. Pro-Health One 10715: 0 in stock, 11 sold since May: 4 from the envelope"
+  ]
+ ],
  "picture_extra": [
+  {
+   "sku": "(new)",
+   "name": "",
+   "stock": null,
+   "u60": null,
+   "uall": null,
+   "qty": 10,
+   "usd_each": 3.5,
+   "usd": 35.0,
+   "cost_source": "estimate",
+   "note": "Colgate Optic White Stain Fighter (picture 3)"
+  },
+  {
+   "sku": "10131",
+   "name": "900 mg Omega 3 from Fish Oil/ 50 mcg Vitamin D3 Softgels 200 ct",
+   "stock": 1,
+   "u60": 0,
+   "uall": 0,
+   "qty": 1,
+   "usd_each": 18.73,
+   "usd": 18.73,
+   "cost_source": "Loyverse cost",
+   "note": "Omega-3 + D3 200 ct (picture 4)"
+  },
+  {
+   "sku": "10589",
+   "name": "Brush Buddies Floss Picks for Tight Teeth, 80ct",
+   "stock": 0,
+   "u60": 0,
+   "uall": 0,
+   "qty": 12,
+   "usd_each": 1.57,
+   "usd": 18.84,
+   "cost_source": "Loyverse cost (Dollar Tree item)",
+   "note": "Brush Buddies floss picks (picture 11)"
+  },
+  {
+   "sku": "10491",
+   "name": "Bebe 2PC Tongue Scrapers",
+   "stock": 0,
+   "u60": 0,
+   "uall": 0,
+   "qty": 12,
+   "usd_each": 1.57,
+   "usd": 18.84,
+   "cost_source": "estimate: Dollar Tree",
+   "note": "Bebe tongue scrapers (picture 12)"
+  },
+  {
+   "sku": "10463",
+   "name": "Colgate ZIG Zag deep clean between trrth",
+   "stock": 0,
+   "u60": 0,
+   "uall": 0,
+   "qty": 12,
+   "usd_each": 1.25,
+   "usd": 15.0,
+   "cost_source": "estimate",
+   "note": "Colgate Zig Zag toothbrush (picture 15)"
+  },
+  {
+   "sku": "10054",
+   "name": "Head & Shoulders Anti-Dandruff Shampoo, Scalp Restore 1.15L 38.8",
+   "stock": 3,
+   "u60": 0,
+   "uall": 0,
+   "qty": 3,
+   "usd_each": 17.48,
+   "usd": 52.44,
+   "cost_source": "Loyverse cost",
+   "note": "Head & Shoulders Scalp Restore 1.15 L (set B image 1)"
+  },
+  {
+   "sku": "10129",
+   "name": "Shea Moisture Coconut Hibiscus Curl Defining Trio",
+   "stock": 1,
+   "u60": 1,
+   "uall": 1,
+   "qty": 2,
+   "usd_each": 25.0,
+   "usd": 50.0,
+   "cost_source": "estimate: Sam's Club trio",
+   "note": "Shea Moisture Curl Defining Trio (set B image 3); Loyverse cost 130 is wrong"
+  },
+  {
+   "sku": "10500",
+   "name": "Colgate Baking Soda and Peroxide Whitening Toothpaste 8oz 226g",
+   "stock": 0,
+   "u60": 0,
+   "uall": 0,
+   "qty": 12,
+   "usd_each": 5.75,
+   "usd": 69.0,
+   "cost_source": "Loyverse cost",
+   "note": "Colgate Sparkling White 8 oz (set B images 5-6)"
+  },
+  {
+   "sku": "10058",
+   "name": "Dove Men Care 2 in 1 Shampoo Conditioner Fresh Clean 1.18 L",
+   "stock": 0,
+   "u60": 1,
+   "uall": 1,
+   "qty": 3,
+   "usd_each": 13.72,
+   "usd": 41.16,
+   "cost_source": "Loyverse cost",
+   "note": "Dove Men+Care 2-in-1 1.18 L (set B image 12)"
+  },
+  {
+   "sku": "10534",
+   "name": "Dove body wash refresh",
+   "stock": 0,
+   "u60": 0,
+   "uall": 0,
+   "qty": 4,
+   "usd_each": 8.43,
+   "usd": 33.72,
+   "cost_source": "Loyverse cost",
+   "note": "Dove Body Wash Refresh (set B image 13)"
+  },
+  {
+   "sku": "(new)",
+   "name": "",
+   "stock": null,
+   "u60": null,
+   "uall": null,
+   "qty": 2,
+   "usd_each": 16.0,
+   "usd": 32.0,
+   "cost_source": "estimate: Sam's Club 4 x 312",
+   "note": "Member's Mark Disinfecting Wipes 4-pack (set B image 14)"
+  },
+  {
+   "sku": "10715",
+   "name": "Crest PRO-HEALTH One 3-Pack of CLEAN MINT  GERM KILL Breath Mist",
+   "stock": 0,
+   "u60": 2,
+   "uall": 11,
+   "qty": 4,
+   "usd_each": 7.5,
+   "usd": 30.0,
+   "cost_source": "Loyverse cost",
+   "note": "Crest Pro-Health One 3-pack (set B image 16)"
+  }
+ ],
+ "picture_extra_a": [
   {
    "sku": "(new)",
    "name": "",
@@ -473,7 +733,93 @@
    "note": "Colgate Zig Zag toothbrush (picture 15)"
   }
  ],
+ "picture_extra_b": [
+  {
+   "sku": "10054",
+   "name": "Head & Shoulders Anti-Dandruff Shampoo, Scalp Restore 1.15L 38.8",
+   "stock": 3,
+   "u60": 0,
+   "uall": 0,
+   "qty": 3,
+   "usd_each": 17.48,
+   "usd": 52.44,
+   "cost_source": "Loyverse cost",
+   "note": "Head & Shoulders Scalp Restore 1.15 L (set B image 1)"
+  },
+  {
+   "sku": "10129",
+   "name": "Shea Moisture Coconut Hibiscus Curl Defining Trio",
+   "stock": 1,
+   "u60": 1,
+   "uall": 1,
+   "qty": 2,
+   "usd_each": 25.0,
+   "usd": 50.0,
+   "cost_source": "estimate: Sam's Club trio",
+   "note": "Shea Moisture Curl Defining Trio (set B image 3); Loyverse cost 130 is wrong"
+  },
+  {
+   "sku": "10500",
+   "name": "Colgate Baking Soda and Peroxide Whitening Toothpaste 8oz 226g",
+   "stock": 0,
+   "u60": 0,
+   "uall": 0,
+   "qty": 12,
+   "usd_each": 5.75,
+   "usd": 69.0,
+   "cost_source": "Loyverse cost",
+   "note": "Colgate Sparkling White 8 oz (set B images 5-6)"
+  },
+  {
+   "sku": "10058",
+   "name": "Dove Men Care 2 in 1 Shampoo Conditioner Fresh Clean 1.18 L",
+   "stock": 0,
+   "u60": 1,
+   "uall": 1,
+   "qty": 3,
+   "usd_each": 13.72,
+   "usd": 41.16,
+   "cost_source": "Loyverse cost",
+   "note": "Dove Men+Care 2-in-1 1.18 L (set B image 12)"
+  },
+  {
+   "sku": "10534",
+   "name": "Dove body wash refresh",
+   "stock": 0,
+   "u60": 0,
+   "uall": 0,
+   "qty": 4,
+   "usd_each": 8.43,
+   "usd": 33.72,
+   "cost_source": "Loyverse cost",
+   "note": "Dove Body Wash Refresh (set B image 13)"
+  },
+  {
+   "sku": "(new)",
+   "name": "",
+   "stock": null,
+   "u60": null,
+   "uall": null,
+   "qty": 2,
+   "usd_each": 16.0,
+   "usd": 32.0,
+   "cost_source": "estimate: Sam's Club 4 x 312",
+   "note": "Member's Mark Disinfecting Wipes 4-pack (set B image 14)"
+  },
+  {
+   "sku": "10715",
+   "name": "Crest PRO-HEALTH One 3-Pack of CLEAN MINT  GERM KILL Breath Mist",
+   "stock": 0,
+   "u60": 2,
+   "uall": 11,
+   "qty": 4,
+   "usd_each": 7.5,
+   "usd": 30.0,
+   "cost_source": "Loyverse cost",
+   "note": "Crest Pro-Health One 3-pack (set B image 16)"
+  }
+ ],
  "env_priority": 694.97,
- "env_pictures": 106.41,
- "env_total": 801.38
+ "env_pictures": 414.73,
+ "env_total": 1109.7
 }
