@@ -1405,11 +1405,11 @@
   "margin": 0.26,
   "gross_margin": 0.328,
   "wholesale": false,
-  "fund_qty": 6,
-  "fund_usd": 40.32,
+  "fund_qty": 12,
+  "fund_usd": 80.64,
   "note": "",
   "rank60": 60,
-  "remaining": 6
+  "remaining": 0
  },
  {
   "sku": "10775",
@@ -2943,11 +2943,11 @@
   "margin": 0.274,
   "gross_margin": 0.34,
   "wholesale": false,
-  "fund_qty": 0,
-  "fund_usd": 0.0,
+  "fund_qty": 2,
+  "fund_usd": 4.96,
   "note": "",
   "rank60": 99,
-  "remaining": 2
+  "remaining": 0
  },
  {
   "sku": "10755",
@@ -9305,11 +9305,11 @@
   "margin": 0.307,
   "gross_margin": 0.37,
   "wholesale": false,
-  "fund_qty": 0,
-  "fund_usd": 0.0,
+  "fund_qty": 12,
+  "fund_usd": 18.84,
   "note": "",
   "rank60": 45,
-  "remaining": 2
+  "remaining": -10
  },
  {
   "sku": "386044",
@@ -11676,11 +11676,11 @@
   "margin": 0.23,
   "gross_margin": 0.3,
   "wholesale": false,
-  "fund_qty": 0,
-  "fund_usd": 0.0,
+  "fund_qty": 31,
+  "fund_usd": 10.85,
   "note": "",
   "rank60": 17,
-  "remaining": 49
+  "remaining": 18
  },
  {
   "sku": "10684",
@@ -16103,11 +16103,11 @@
   "margin": 0.175,
   "gross_margin": 0.25,
   "wholesale": false,
-  "fund_qty": 7,
-  "fund_usd": 52.5,
+  "fund_qty": 14,
+  "fund_usd": 105.0,
   "note": "",
   "rank60": 72,
-  "remaining": 14
+  "remaining": 7
  },
  {
   "sku": "255644",
@@ -16553,11 +16553,11 @@
   "margin": 0.175,
   "gross_margin": 0.25,
   "wholesale": false,
-  "fund_qty": 7,
-  "fund_usd": 52.5,
+  "fund_qty": 14,
+  "fund_usd": 105.0,
   "note": "",
   "rank60": 73,
-  "remaining": 14
+  "remaining": 7
  },
  {
   "sku": "10594",
@@ -18222,10 +18222,10 @@
   "margin": 0.23,
   "gross_margin": 0.3,
   "wholesale": false,
-  "fund_qty": 6,
-  "fund_usd": 1.02,
+  "fund_qty": 8,
+  "fund_usd": 1.36,
   "note": "",
-  "remaining": 2
+  "remaining": 0
  },
  {
   "sku": "10025",
@@ -18800,11 +18800,11 @@
   "margin": 0.307,
   "gross_margin": 0.37,
   "wholesale": false,
-  "fund_qty": 60,
-  "fund_usd": 94.2,
+  "fund_qty": 120,
+  "fund_usd": 188.4,
   "note": "",
   "rank60": 4,
-  "remaining": 91
+  "remaining": 31
  },
  {
   "sku": "109361",
@@ -22140,11 +22140,11 @@
   "margin": 0.307,
   "gross_margin": 0.37,
   "wholesale": false,
-  "fund_qty": 36,
-  "fund_usd": 56.52,
+  "fund_qty": 72,
+  "fund_usd": 113.04,
   "note": "",
   "rank60": 11,
-  "remaining": 65
+  "remaining": 29
  },
  {
   "sku": "334116",
@@ -22334,11 +22334,11 @@
   "margin": 0.307,
   "gross_margin": 0.37,
   "wholesale": false,
-  "fund_qty": 36,
-  "fund_usd": 56.52,
+  "fund_qty": 72,
+  "fund_usd": 113.04,
   "note": "",
   "rank60": 16,
-  "remaining": 46
+  "remaining": 10
  },
  {
   "sku": "153411",
@@ -22657,11 +22657,11 @@
   "margin": 0.307,
   "gross_margin": 0.37,
   "wholesale": false,
-  "fund_qty": 0,
-  "fund_usd": 0.0,
+  "fund_qty": 12,
+  "fund_usd": 18.84,
   "note": "",
   "rank60": 65,
-  "remaining": 7
+  "remaining": -5
  },
  {
   "sku": "357955",
@@ -23494,11 +23494,11 @@
   "margin": 0.307,
   "gross_margin": 0.37,
   "wholesale": false,
-  "fund_qty": 0,
-  "fund_usd": 0.0,
+  "fund_qty": 12,
+  "fund_usd": 18.84,
   "note": "",
   "rank60": 76,
-  "remaining": 4
+  "remaining": -8
  },
  {
   "sku": "878602",
@@ -23624,11 +23624,11 @@
   "margin": 0.307,
   "gross_margin": 0.37,
   "wholesale": false,
-  "fund_qty": 0,
-  "fund_usd": 0.0,
+  "fund_qty": 34,
+  "fund_usd": 53.38,
   "note": "",
   "rank60": 18,
-  "remaining": 34
+  "remaining": 0
  },
  {
   "sku": "334107",
@@ -26577,11 +26577,11 @@
   "margin": 0.307,
   "gross_margin": 0.37,
   "wholesale": false,
-  "fund_qty": 0,
-  "fund_usd": 0.0,
+  "fund_qty": 36,
+  "fund_usd": 56.52,
   "note": "",
   "rank60": 9,
-  "remaining": 40
+  "remaining": 4
  },
  {
   "sku": "10554",
@@ -27091,11 +27091,11 @@
   "margin": 0.45,
   "gross_margin": 0.5,
   "wholesale": false,
-  "fund_qty": 107,
-  "fund_usd": 12.84,
+  "fund_qty": 214,
+  "fund_usd": 25.68,
   "note": "",
   "rank60": 3,
-  "remaining": 172
+  "remaining": 65
  },
  {
   "sku": "10545",
@@ -34073,11 +34073,11 @@
   "margin": 0.817,
   "gross_margin": 0.834,
   "wholesale": false,
-  "fund_qty": 45,
-  "fund_usd": 3.6,
+  "fund_qty": 54,
+  "fund_usd": 4.32,
   "note": "",
   "rank60": 5,
-  "remaining": 9
+  "remaining": 0
  },
  {
   "sku": "10011",
@@ -39776,11 +39776,11 @@
   "margin": 0.175,
   "gross_margin": 0.25,
   "wholesale": false,
-  "fund_qty": 9,
-  "fund_usd": 33.75,
+  "fund_qty": 18,
+  "fund_usd": 67.5,
   "note": "",
   "rank60": 38,
-  "remaining": 15
+  "remaining": 6
  },
  {
   "sku": "10348",
@@ -39906,10 +39906,10 @@
   "margin": 0.175,
   "gross_margin": 0.25,
   "wholesale": false,
-  "fund_qty": 0,
-  "fund_usd": 0.0,
+  "fund_qty": 12,
+  "fund_usd": 90.0,
   "note": "",
-  "remaining": 39
+  "remaining": 27
  },
  {
   "sku": "10346",
@@ -47030,10 +47030,10 @@
   "margin": 0.34,
   "gross_margin": 0.4,
   "wholesale": false,
-  "fund_qty": 6,
-  "fund_usd": 3.6,
+  "fund_qty": 3,
+  "fund_usd": 1.8,
   "note": "",
-  "remaining": 3
+  "remaining": 6
  },
  {
   "sku": "10246",
@@ -51462,11 +51462,11 @@
   "margin": 0.343,
   "gross_margin": 0.403,
   "wholesale": false,
-  "fund_qty": 5,
-  "fund_usd": 74.65,
+  "fund_qty": 10,
+  "fund_usd": 149.3,
   "note": "",
   "rank60": 85,
-  "remaining": 11
+  "remaining": 6
  },
  {
   "sku": "10173",
@@ -60320,11 +60320,11 @@
   "margin": 0.175,
   "gross_margin": 0.25,
   "wholesale": false,
-  "fund_qty": 113,
-  "fund_usd": 254.25,
+  "fund_qty": 226,
+  "fund_usd": 508.5,
   "note": "",
   "rank60": 2,
-  "remaining": 127
+  "remaining": 14
  },
  {
   "sku": "10004",

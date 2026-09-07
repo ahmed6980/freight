@@ -1,22 +1,22 @@
 rank60|sku|name|supplier|woo_parent|woo_sub|stock|incoming|u60|uall|rate_basis|weekly|days_cover|need|priority|cost_mru_used|cost_usd|landed_usd|sell_price|gross_margin|margin|fund_qty|fund_usd|note|expiry_tag|last_sale
 1|10043|Colgate MaxFresh Toothpaste Mini Breath Strips, Cool Mint, 206GR|SAMS CLUB|Oral Care|Toothpaste|343|0|396|943|396 in 61 days|45.4|53|248|HIGH|136|3.4|3.74|150.0|0.093|0.003|91|309.4|sold at cost at 150 MRU; buy ONLY if repriced to 200 MRU before ordering|2026/08|2026-09-05
-2|10005|COLGATE ANTICAVITY TOOTHPASTE 226 GR|SAMS CLUB|Oral Care|Toothpaste|126|0|245|523|245 in 61 days|28.1|31|240|URGENT|90|2.25|2.48|120.0|0.25|0.175|113|254.25||2026/06|2026-09-05
-3|10546|SOUR PATCH KIDS and SWEDISH FISH CANDY, FUN SIZE|SAMS CLUB|Food & Beverages|Snacks, Chocolate & Candy|66|0|231|616|231 in 61 days|26.5|17|279|URGENT|5|0.12|0.13|10.0|0.5|0.45|107|12.84|||2026-09-05
-4|203002|Colgate 2-in-1 Whitening Toothpaste Gel and Mouthwash, 4.6 oz.|DOLLAR TREE|Oral Care|Toothpaste|9|0|107|136|107 in 61 days|12.3|5|151|URGENT|63|1.57|1.73|100.0|0.37|0.307|60|94.2|||2026-09-03
-5|10431|Kool-Aid Jammers|SAMS CLUB|Food & Beverages|Beverages|91|0|97|196|97 in 61 days|11.1|57|54|HIGH|3.33|0.08|0.09|20.0|0.834|0.817|45|3.6|||2026-09-05
+2|10005|COLGATE ANTICAVITY TOOTHPASTE 226 GR|SAMS CLUB|Oral Care|Toothpaste|126|0|245|523|245 in 61 days|28.1|31|240|URGENT|90|2.25|2.48|120.0|0.25|0.175|226|508.5||2026/06|2026-09-05
+3|10546|SOUR PATCH KIDS and SWEDISH FISH CANDY, FUN SIZE|SAMS CLUB|Food & Beverages|Snacks, Chocolate & Candy|66|0|231|616|231 in 61 days|26.5|17|279|URGENT|5|0.12|0.13|10.0|0.5|0.45|214|25.68|||2026-09-05
+4|203002|Colgate 2-in-1 Whitening Toothpaste Gel and Mouthwash, 4.6 oz.|DOLLAR TREE|Oral Care|Toothpaste|9|0|107|136|107 in 61 days|12.3|5|151|URGENT|63|1.57|1.73|100.0|0.37|0.307|120|188.4|||2026-09-03
+5|10431|Kool-Aid Jammers|SAMS CLUB|Food & Beverages|Beverages|91|0|97|196|97 in 61 days|11.1|57|54|HIGH|3.33|0.08|0.09|20.0|0.834|0.817|54|4.32|||2026-09-05
 6|10686|FLA-VOR-ICE Assorted Fruity Flavors|SAMS CLUB|Food & Beverages|Snacks, Chocolate & Candy|784|0|95|216|95 in 61 days|10.9|503|0|OK|3|0.07|0.08|5.0|0.4|0.34|0|0.0||2028/02|2026-09-02
 7|10498|Equal 500 Packets||Food & Beverages|Breakfast & Pantry|56|0|93|101|93 in 61 days|10.7|37|83|URGENT|0|||400.0|||0|0.0|no cost in Loyverse: cannot budget||2026-09-03
 8|10750|Lulu Plantain Variety Pack Chips, 1.4 oz|SAMS CLUB|Food & Beverages|Snacks, Chocolate & Candy|31|0|86|89|86 in 61 days|9.9|22|98|URGENT|21|0.53|0.58|40.0|0.475|0.422|40|21.2|||2026-09-05
-9|395517|Crest Scope Original Mouthwash 250ML|DOLLAR TREE|Oral Care|Mouthwash & Breath|3|48|61|93|61 in 61 days|7.0|51|40|HIGH|63|1.57|1.73|100.0|0.37|0.307|0|0.0|||2026-09-02
+9|395517|Crest Scope Original Mouthwash 250ML|DOLLAR TREE|Oral Care|Mouthwash & Breath|3|48|61|93|61 in 61 days|7.0|51|40|HIGH|63|1.57|1.73|100.0|0.37|0.307|36|56.52|||2026-09-02
 10|10287|Hershey's  Chocolate candy Miniatures Zero Sugar 10gr||Food & Beverages|Snacks, Chocolate & Candy|29|0|54|56|54 in 61 days|6.2|33|52|URGENT|9|0.23|0.25|10.0|0.1|0.01|13|2.99|landed margin 1%: reprice|2025/11|2026-08-31
-11|367736|Arm & Hammer Essentials Deodorant Towelettes, 30 ct|DOLLAR TREE|Body & Bath|Deodorants & Body Sprays|0|0|53|74|53 in 48 active days (sold out 08-25)|7.7|0|101|URGENT|63|1.57|1.73|100.0|0.37|0.307|36|56.52|||2026-08-25
+11|367736|Arm & Hammer Essentials Deodorant Towelettes, 30 ct|DOLLAR TREE|Body & Bath|Deodorants & Body Sprays|0|0|53|74|53 in 48 active days (sold out 08-25)|7.7|0|101|URGENT|63|1.57|1.73|100.0|0.37|0.307|72|113.04|||2026-08-25
 12|10240|COCA-COLA ORIGINAL TASTE 355ML 12 FL.OZ||Food & Beverages|Beverages|0|175|50|57|50 in 20 active days (sold out 07-28)|8.6|142|0|OK|28|0.7|0.77|40.0|0.3|0.23|0|0.0||2025/07|2026-07-28
 13|10245|Poland Spring 100% Natural Spring Water  500ML 16.9 FL OZ|SAMS CLUB|Food & Beverages|Beverages|17|0|50|134|50 in 61 days|5.7|21|58|URGENT|9|0.23|0.25|20.0|0.55|0.505|23|5.29||2026/05|2026-09-02
 14|344227|Brush Buddies Bamboo Charcoal Toothbrush|DOLLAR TREE|Oral Care|Toothbrushes|105|0|49|78|49 in 61 days|5.6|131|0|OK|63|1.57|1.73|100.0|0.37|0.307|0|0.0||2025/11|2026-09-05
 15|293033|Brush Buddies Charcoal Infused Herbal Toothpaste, 3.5-oz. 99gr|DOLLAR TREE|Oral Care|Toothpaste|0|120|46|73|46 in 55 active days (sold out 09-01)|5.9|143|0|OK|63|1.57|1.73|100.0|0.37|0.307|0|0.0||2027/01|2026-09-01
-16|366190|Grin Kiddo Berry Awesome Flossers, 40-ct.|DOLLAR TREE|Oral Care|Floss & Oral Accessories|0|0|44|52|44 in 49 active days (sold out 08-26)|6.3|0|82|URGENT|63|1.57|1.73|100.0|0.37|0.307|36|56.52|||2026-08-26
-17|10685|Wise Chips Variety|SAMS CLUB|Food & Beverages|Snacks, Chocolate & Candy|0|50|44|232|44 in 7 active days (sold out 07-11)|7.6|46|49|HIGH|14|0.35|0.39|20.0|0.3|0.23|0|0.0||2027/07|2026-07-11
-18|878616|Lady Speed Stick Invisible Dry Shower Fresh Deodorant and Antipe|DOLLAR TREE|Body & Bath|Deodorants & Body Sprays|0|60|42|59|42 in 40 active days (sold out 08-17)|7.2|58|34|HIGH|63|1.57|1.73|100.0|0.37|0.307|0|0.0|||2026-08-17
+16|366190|Grin Kiddo Berry Awesome Flossers, 40-ct.|DOLLAR TREE|Oral Care|Floss & Oral Accessories|0|0|44|52|44 in 49 active days (sold out 08-26)|6.3|0|82|URGENT|63|1.57|1.73|100.0|0.37|0.307|72|113.04|||2026-08-26
+17|10685|Wise Chips Variety|SAMS CLUB|Food & Beverages|Snacks, Chocolate & Candy|0|50|44|232|44 in 7 active days (sold out 07-11)|7.6|46|49|HIGH|14|0.35|0.39|20.0|0.3|0.23|31|10.85||2027/07|2026-07-11
+18|878616|Lady Speed Stick Invisible Dry Shower Fresh Deodorant and Antipe|DOLLAR TREE|Body & Bath|Deodorants & Body Sprays|0|60|42|59|42 in 40 active days (sold out 08-17)|7.2|58|34|HIGH|63|1.57|1.73|100.0|0.37|0.307|34|53.38|||2026-08-17
 19|778151|Kirkland, 5% Minoxidil Extra Strength for Men, Topical 6 pk 2 OZ|SAMS CLUB|Hair Care|Shampoo & Conditioner|36|0|41|43|41 in 61 days|4.7|54|26|HIGH|0|||2400.0|||0|0.0|no cost in Loyverse: cannot budget|2026/02|2026-09-04
 20|324586|Colgate Ultra White with Charcoal Toothpaste 2.2 oz. 62Gr|DOLLAR TREE|Oral Care|Toothpaste|5|96|41|46|41 in 61 days|4.7|150|0|OK|63|1.57|1.73|100.0|0.37|0.307|0|0.0||2027/07|2026-09-02
 21|10157|Crest Complete Scope Outlast Ultra Toothpaste 63 oz|SAMS CLUB|Oral Care|Toothpaste|8|0|39|107|39 in 61 days|4.5|13|51|URGENT|116.91|2.92|3.21|150.0|0.221|0.143|9|26.28|landed margin 14%: reprice|2026/01|2026-08-17
@@ -36,14 +36,14 @@ rank60|sku|name|supplier|woo_parent|woo_sub|stock|incoming|u60|uall|rate_basis|w
 35|317200|April Bath and Shower Bath Puff with Wooden Handle|DOLLAR TREE|Body & Bath|Shaving & Bath Accessories|35|0|20|26|20 in 61 days|2.3|107|0|OK|63|1.57|1.73|100.0|0.37|0.307|0|0.0|||2026-08-28
 36|10382|Huggies Baby Wipes Natural Care|SAMS CLUB|Baby & Kids|Diapers & Wipes|6|0|20|50|20 in 61 days|2.3|18|24|URGENT|77|1.93|2.12|100.0|0.23|0.153|10|19.3||2027/02|2026-09-04
 37|10748|Sparkling Ice LIFE SAVERS Variety Pack, 17 fl. oz 502ml|SAMS CLUB|Food & Beverages|Beverages|4|0|20|20|20 in 61 days|2.3|12|26|URGENT|37|0.93|1.02|50.0|0.26|0.186|10|9.3||2026/12|2026-09-02
-38|10349|Disposable Food Gloves, 500 ct.|SAMS CLUB|Home & Household|Kitchen, Paper & Disposables|5|0|19|28|19 in 61 days|2.2|16|24|URGENT|150|3.75|4.12|200.0|0.25|0.175|9|33.75||2026/04|2026-09-02
+38|10349|Disposable Food Gloves, 500 ct.|SAMS CLUB|Home & Household|Kitchen, Paper & Disposables|5|0|19|28|19 in 61 days|2.2|16|24|URGENT|150|3.75|4.12|200.0|0.25|0.175|18|67.5||2026/04|2026-09-02
 39|333751|Swan Spring Mint Antiseptic Mouth Rinse, 16.9-oz. Bottles|DOLLAR TREE|Oral Care|Floss & Oral Accessories|7|120|19|29|19 in 61 days|2.2|408|0|OK|63|1.57|1.73|100.0|0.37|0.307|0|0.0|||2026-09-04
 40|10204|Dove Beauty Bar Soap, Original White, 3.75 oz.|SAMS CLUB|Body & Bath|Soap & Hand Wash|9|0|19|38|19 in 61 days|2.2|29|20|URGENT|58.03|1.45|1.59|70.0|0.171|0.088|5|7.25|landed margin 9%: reprice||2026-09-02
 41|10007|Arizona mucho Mango Juice 591ML 20 FL OZ|SAMS CLUB|Food & Beverages|Beverages|0|0|19|32|19 in 43 active days (sold out 08-20)|3.1|0|41|URGENT|30.63|0.77|0.85|50.0|0.387|0.326|0|0.0|120 AriZona bottles on SELETAR, flavour unknown|2025/10|2026-08-20
 42|10006|DOVE MEN ANTIPERSPIRANT|SAMS CLUB|Body & Bath|Deodorants & Body Sprays|0|0|18|26|18 in 38 active days (sold out 08-15)|3.1|0|41|URGENT|231|5.78|6.36|250.0|0.076|-0.016|0|0.0|landed cost 254 > price 250 MRU: fix cost/price before reorder||2026-08-15
 43|358533|PROSILK ESSENTIAL OIL INFUSED 2N1 ALOE VERA  PROVITAMIN B5 946ML|DOLLAR TREE|Hair Care|Shampoo & Conditioner|29|0|18|18|18 in 61 days|2.1|98|0|OK|63|1.57|1.73|100.0|0.37|0.307|0|0.0||2027/09|2026-09-05
 44|333613|ANTACID CALCIUM CARBONATE 55 CHEW TABLETS 500G|DOLLAR TREE|Health & Pharmacy|Digestive Health|2|0|18|22|18 in 61 days|2.1|7|25|URGENT|63|1.57|1.73|100.0|0.37|0.307|12|18.84||2028/01|2026-09-02
-45|420561|Crest Scope Original Mouthwash 250ML Blue|DOLLAR TREE|Oral Care|Mouthwash & Breath|25|0|18|35|18 in 61 days|2.1|85|2|MEDIUM|63|1.57|1.73|100.0|0.37|0.307|0|0.0||2027/08|2026-09-05
+45|420561|Crest Scope Original Mouthwash 250ML Blue|DOLLAR TREE|Oral Care|Mouthwash & Breath|25|0|18|35|18 in 61 days|2.1|85|2|MEDIUM|63|1.57|1.73|100.0|0.37|0.307|12|18.84||2027/08|2026-09-05
 46|260709|Palmer's Coconut Oil Formula Lip Balm|DOLLAR TREE|Face & Makeup|Face Creams & Cleansers|27|36|16|23|16 in 61 days|1.8|240|0|OK|63|1.57|1.73|100.0|0.37|0.307|0|0.0|||2026-08-29
 47|325981|XtraCare Antibacterial Hand Sanitizer, 8 FL OZ 236 ml1-ct|DOLLAR TREE|Health & Pharmacy|Soap & Hand Wash|34|0|15|26|15 in 61 days|1.7|138|0|OK|63|1.57|1.73|100.0|0.37|0.307|0|0.0||2028/11|2026-09-05
 48|10071|AriZona Fruit Punch Juice 591ML 20 FL OZ|SAMS CLUB|Food & Beverages|Beverages|0|0|15|29|15 in 51 active days (sold out 08-28)|2.1|0|27|URGENT|29.38|0.73|0.8|50.0|0.412|0.354|0|0.0|120 AriZona bottles on SELETAR, flavour unknown|2025/10|2026-08-28
@@ -58,23 +58,23 @@ rank60|sku|name|supplier|woo_parent|woo_sub|stock|incoming|u60|uall|rate_basis|w
 57|10022|Gillette Cool Wave Clear Gel Men's Antiperspirant|SAMS CLUB|Body & Bath|Deodorants & Body Sprays|0|0|13|41|13 in 10 active days (sold out 07-18)|2.2|0|30|URGENT|170|4.25|4.68|200.0|0.15|0.065|5|21.25|landed margin 6%: reprice|2026/12|2026-07-18
 58|319863|Swan 70% Isopropyl Alcohol, 16-oz. 473 ML|DOLLAR TREE|Health & Pharmacy|First Aid & Antiseptics|8|0|13|16|13 in 61 days|1.5|38|12|URGENT|63|1.57|1.73|100.0|0.37|0.307|12|18.84||2028/09|2026-09-05
 59|10141|Olay Ultra Moisture Renewal Blend Body Wash 1.03L 35 floz|SAMS CLUB|Body & Bath|Body Wash & Shower Gel|0|0|12|18|12 in 51 active days (sold out 08-28)|1.6|0|22|URGENT|400|10.0|11.0|500.0|0.2|0.12|4|40.0|landed margin 12%: reprice|2025/12|2026-08-28
-60|10776|Listerine Pocket Paks Breath Strips, Cool Mint, 24-Strip, 2 Pack|AMAZON US|Oral Care|Mouthwash & Breath|6|0|12|12|12 in 61 days|1.4|30|12|URGENT|269|6.72|7.39|400.0|0.328|0.26|6|40.32||2027/09|2026-08-22
+60|10776|Listerine Pocket Paks Breath Strips, Cool Mint, 24-Strip, 2 Pack|AMAZON US|Oral Care|Mouthwash & Breath|6|0|12|12|12 in 61 days|1.4|30|12|URGENT|269|6.72|7.39|400.0|0.328|0.26|12|80.64||2027/09|2026-08-22
 61|10336|Colgate total whitennig 6oz|SAMS CLUB|Oral Care|Toothpaste|0|0|12|31|12 in 9 active days (sold out 07-17)|2.1|0|27|URGENT|160|4.0|4.4|200.0|0.2|0.12|5|20.0|landed margin 12%: reprice||2026-07-17
 62|403981|COLGATE ANTICAVITY TOOTHPASTE FOR SENSITIVE TEETH 170GR|DOLLAR TREE|Oral Care|Toothpaste|12|0|12|12|12 in 61 days|1.4|61|6|HIGH|63|1.57|1.73|100.0|0.37|0.307|12|18.84||2028/03|2026-09-05
 63|358531|PROSILK SHAMPOO SHEA BUTTER AND COCONUT 32FLOZ 946ML|DOLLAR TREE|Hair Care|Shampoo & Conditioner|1|0|12|12|12 in 61 days|1.4|5|17|URGENT|63|1.57|1.73|100.0|0.37|0.307|12|18.84||2027/05|2026-08-04
 64|388718|Delta Home Hand Soap WATER MELON BASIL 16OOZ 473ml|DOLLAR TREE|Body & Bath|Soap & Hand Wash|4|0|12|16|12 in 61 days|1.4|20|14|URGENT|63|1.57|1.73|100.0|0.37|0.307|12|18.84||2027/04|2026-07-29
-65|114901|Advil 200-mg. Ibuprofen Tablets, 6-ct. Boxes|DOLLAR TREE|Health & Pharmacy|First Aid & Antiseptics|11|0|12|14|12 in 61 days|1.4|56|7|HIGH|63|1.57|1.73|100.0|0.37|0.307|0|0.0|||2026-08-27
+65|114901|Advil 200-mg. Ibuprofen Tablets, 6-ct. Boxes|DOLLAR TREE|Health & Pharmacy|First Aid & Antiseptics|11|0|12|14|12 in 61 days|1.4|56|7|HIGH|63|1.57|1.73|100.0|0.37|0.307|12|18.84|||2026-08-27
 66|10263|CARESS  soap DAILY SILK||Body & Bath|Soap & Hand Wash|125|0|12|18|12 in 61 days|1.4|635|0|OK|36|0.9|0.99|50.0|0.28|0.208|0|0.0|||2026-09-01
 67|10778|Equate 3% Hydrogen Peroxide, 32 fl oz 946ml|Walmart|Health & Pharmacy|First Aid & Antiseptics|13|0|11|11|11 in 61 days|1.3|72|4|MEDIUM|50|1.25|1.38|100.0|0.5|0.45|4|5.0|||2026-09-04
 68|10153|Dove Beauty Bar Soap Cool Moisture, 3.75 oz|SAMS CLUB|Body & Bath|Soap & Hand Wash|27|0|11|11|11 in 61 days|1.3|150|0|OK|58|1.45|1.59|70.0|0.171|0.089|0|0.0|landed margin 9%: reprice|2026/01|2026-08-15
 69|937534|Halls Honey-Lemon Menthol Cough & Through Relief Drops, 14-ct.|DOLLAR TREE|Health & Pharmacy|First Aid & Antiseptics|94|0|10|33|10 in 61 days|1.1|573|0|OK|63|1.57|1.73|100.0|0.37|0.307|0|0.0|||2026-09-04
 70|331065|Old Spice Pure Sport High Endurance Anti-Perspirant and Deodoran|DOLLAR TREE|Body & Bath|Deodorants & Body Sprays|4|48|10|18|10 in 61 days|1.1|317|0|OK|63|1.57|1.73|100.0|0.37|0.307|0|0.0|||2026-08-03
 71|10162|Dove Beauty Bar Soap, Sensitive Skin, 3.75 oz||Body & Bath|Soap & Hand Wash|81|0|10|20|10 in 61 days|1.1|494|0|OK|58.63|1.47|1.62|70.0|0.162|0.079|0|0.0|landed margin 8%: reprice|2026/01|2026-08-20
-72|10597|Crest Scope One 4-Pack of Clear Mint Antibacterial Sprays 4X7ML|Burlington|Oral Care|Mouthwash & Breath|0|0|9|17|9 in 8 active days (sold out 07-16)|1.5|0|21|URGENT|300|7.5|8.25|400.0|0.25|0.175|7|52.5||2027/03|2026-07-16
-73|10595|Crest Scope One 4-Pack of PEPPERMint Breath Mist Sprays 4X7ML|Burlington|Oral Care|Mouthwash & Breath|0|0|9|49|9 in 7 active days (sold out 07-14)|1.5|0|21|URGENT|300|7.5|8.25|400.0|0.25|0.175|7|52.5||2027/03|2026-07-14
+72|10597|Crest Scope One 4-Pack of Clear Mint Antibacterial Sprays 4X7ML|Burlington|Oral Care|Mouthwash & Breath|0|0|9|17|9 in 8 active days (sold out 07-16)|1.5|0|21|URGENT|300|7.5|8.25|400.0|0.25|0.175|14|105.0||2027/03|2026-07-16
+73|10595|Crest Scope One 4-Pack of PEPPERMint Breath Mist Sprays 4X7ML|Burlington|Oral Care|Mouthwash & Breath|0|0|9|49|9 in 7 active days (sold out 07-14)|1.5|0|21|URGENT|300|7.5|8.25|400.0|0.25|0.175|14|105.0||2027/03|2026-07-14
 74|166213|Halls IMMUNE SYSTEM Defense Vitamin C Drops, 14-ct. Packs|DOLLAR TREE|Health & Pharmacy|Cold, Cough & Allergy|3|0|9|9|9 in 61 days|1.0|20|11|URGENT|63|1.57|1.73|100.0|0.37|0.307|12|18.84||2027/08|2026-09-03
 75|125260|Coralite Pain Relief Patches, 20-ct. Packs|DOLLAR TREE|Health & Pharmacy|First Aid & Antiseptics|3|48|9|19|9 in 61 days|1.0|346|0|OK|63|1.57|1.73|100.0|0.37|0.307|0|0.0|||2026-08-04
-76|357951|Power Stick Cool Blast Body Spray, 3.5 oz.|DOLLAR TREE|Body & Bath|Deodorants & Body Sprays|10|0|9|12|9 in 61 days|1.0|68|4|HIGH|63|1.57|1.73|100.0|0.37|0.307|0|0.0|||2026-08-26
+76|357951|Power Stick Cool Blast Body Spray, 3.5 oz.|DOLLAR TREE|Body & Bath|Deodorants & Body Sprays|10|0|9|12|9 in 61 days|1.0|68|4|HIGH|63|1.57|1.73|100.0|0.37|0.307|12|18.84|||2026-08-26
 77|10290|MeiJei Pure Hand Cream|AMAZON US|Body & Bath|Body Lotions & Creams|236|0|9|14|9 in 61 days|1.0|1600|0|OK|70|1.75|1.93|100.0|0.3|0.23|0|0.0||2027/02|2026-08-18
 78|10532|Crest Scope One 4-Pack of CINNAMINT Breath Mist Sprays 4X7ML|Burlington|Oral Care|Mouthwash & Breath|0|0|8|19|8 in 8 active days (sold out 07-16)|1.4|0|18|URGENT|300|7.5|8.25|400.0|0.25|0.175|6|45.0||2027/05|2026-07-16
 79|102486|Arm & Hammer Baking Soda,  453 g 1 Pound|DOLLAR TREE|Home & Household|Cooking Essentials & Sweeteners|83|0|8|17|8 in 61 days|0.9|633|0|OK|75|1.88|2.07|150.0|0.5|0.45|0|0.0||2025/12|2026-09-02
@@ -83,7 +83,7 @@ rank60|sku|name|supplier|woo_parent|woo_sub|stock|incoming|u60|uall|rate_basis|w
 82|382593|Luminant Soft-Bristles Toothbrushes for Kids, 3-ct. Pack|DOLLAR TREE|Oral Care|Toothbrushes|115|0|8|24|8 in 61 days|0.9|877|0|OK|63|1.57|1.73|100.0|0.37|0.307|0|0.0||2026/03|2026-09-02
 83|10165|FIREFLY 3 PK TOOTHBRUSHES GARFIELD||Oral Care|Toothbrushes|0|0|8|9|8 in 45 active days (sold out 08-22)|1.2|0|17|URGENT|63|1.57|1.73|100.0|0.37|0.307|5|7.85||2026/01|2026-08-22
 84|10562|Olay body science beauty bar b3+||Body & Bath|Shaving & Bath Accessories|33|0|8|19|8 in 61 days|0.9|252|0|OK|50|1.25|1.38|70.0|0.286|0.214|0|0.0|||2026-08-08
-85|10174|One A Day Men's Multivitamin, Supplement Tablet 200 count||Health & Pharmacy|Vitamins & Supplements|0|0|7|7|7 in 35 active days (sold out 08-17)|1.2|0|16|URGENT|597|14.93|16.42|1000.0|0.403|0.343|5|74.65||2026/04|2026-08-17
+85|10174|One A Day Men's Multivitamin, Supplement Tablet 200 count||Health & Pharmacy|Vitamins & Supplements|0|0|7|7|7 in 35 active days (sold out 08-17)|1.2|0|16|URGENT|597|14.93|16.42|1000.0|0.403|0.343|10|149.3||2026/04|2026-08-17
 86|10439|EQUAL100 ct Calorie Sweetener Tablets, 100 ct|SAMS CLUB|Food & Beverages|Cooking Essentials & Sweeteners|167|0|7|22|7 in 61 days|0.8|1455|0|OK|122|3.05|3.35|150.0|0.187|0.105|0|0.0|landed margin 10%: reprice|2027/05|2026-09-03
 87|937533|Halls Relief Menthol Cherry Cough Drops, 14-ct. Bag|DOLLAR TREE|Health & Pharmacy|First Aid & Antiseptics|5|96|7|23|7 in 61 days|0.8|880|0|OK|63|1.57|1.73|100.0|0.37|0.307|0|0.0|||2026-09-04
 88|357955|Power Stick Soft Floral Body Spray for Her, 3.5 oz.|DOLLAR TREE|Body & Bath|Deodorants & Body Sprays|22|0|7|9|7 in 61 days|0.8|192|0|OK|63|1.57|1.73|100.0|0.37|0.307|0|0.0|||2026-08-22
@@ -97,7 +97,7 @@ rank60|sku|name|supplier|woo_parent|woo_sub|stock|incoming|u60|uall|rate_basis|w
 96|10325|Dove Men Care Body and Face Wash Extra Fresh 887 ML  30 FL|SAMS CLUB|Body & Bath|Body Wash & Shower Gel|4|0|6|6|6 in 61 days|0.7|41|5|URGENT|400|10.0|11.0|600.0|0.333|0.267|3|30.0||2026/03|2026-09-03
 97|10333|Shampoo Shea Moisture Mango & carrot Kids||Baby & Kids|Baby Care|2|0|6|12|6 in 61 days|0.7|20|7|URGENT|0|||300.0|||0|0.0|no cost in Loyverse: cannot budget||2026-08-25
 98|403396|Seven Brands Bath Bamboo Charcoal-Infused Toothbrush 8 pack Set|DOLLAR TREE|Oral Care|Toothbrushes|45|0|6|9|6 in 61 days|0.7|458|0|OK|347.62|8.69|9.56|200.0|-0.738|-0.912|0|0.0|landed cost 382 > price 200 MRU: fix cost/price before reorder|2027/06|2026-08-28
-99|10756|Great Value Creamy Peanut Butter, 454gr 1LB|Walmart|Food & Beverages|Breakfast & Pantry|7|0|6|6|6 in 61 days|0.7|71|2|MEDIUM|99|2.48|2.73|150.0|0.34|0.274|0|0.0||2027/07|2026-09-03
+99|10756|Great Value Creamy Peanut Butter, 454gr 1LB|Walmart|Food & Beverages|Breakfast & Pantry|7|0|6|6|6 in 61 days|0.7|71|2|MEDIUM|99|2.48|2.73|150.0|0.34|0.274|2|4.96||2027/07|2026-09-03
 100|358540|PROSILK CONDITIONER SHEA BUTTER AND COCONUT 32FLOZ 946ML|DOLLAR TREE|Hair Care|Shampoo & Conditioner|0|0|6|6|6 in 23 active days (sold out 08-04)|1.0|0|14|URGENT|63|1.57|1.73|100.0|0.37|0.307|12|18.84||2027/07|2026-08-04
 |10041|Paper Towels150 Sheetsroll|SAMS CLUB|Home & Household|Kitchen, Paper & Disposables|860|0|63|116|63 in 61 days|7.2|833|0|OK|68.19|1.7|1.87|100.0|0.318|0.25|0|0.0||2026/03|2026-09-04
 |10246|Purified Water 500 ML16.9 FL OZ|SAMS CLUB|Food & Beverages|Beverages|3775|0|37|41|37 in 61 days|4.2|6224|0|OK|6|0.15|0.17|15.0|0.6|0.56|0|0.0||2026/05|2026-08-31
@@ -476,7 +476,7 @@ rank60|sku|name|supplier|woo_parent|woo_sub|stock|incoming|u60|uall|rate_basis|w
 |10250|SPANISH GARDEN AVOCADO OIL SHAMPOO & CADITIONER DUO|Burlington|Hair Care|Shampoo & Conditioner|20|0|0|0|0 in 61 days|0.0|9999|0|NONE|650|16.25|17.88|1000.0|0.35|0.285|0|0.0|||
 |10232|Colgate Super Flexi Charcoal Toothbrush, Soft Toothbrush|Burlington|Oral Care|Toothbrushes|0|0|0|0|0 in 61 days|0.0|0|0|NONE|50|1.25|1.38|50.0|0.0|-0.1|0|0.0|landed cost 55 > price 50 MRU: fix cost/price before reorder||
 |10069|Olay Rose Water Beauty Bar Soap, 113g|Burlington|Body & Bath|Soap & Hand Wash|69|0|0|3|0 in 61 days|0.0|9999|0|NONE|50|1.25|1.38|75.0|0.333|0.267|0|0.0|||2026-05-25
-|10060|SUMTHIN' SWEET APPLE FRUIT SLICE POPS|AAA WHOLESALE|Food & Beverages|Snacks, Chocolate & Candy|0|0|0|7|7 May-Jun, sold out 05-25|0.6|0|8|URGENT|7|0.17|0.19|10.0|0.3|0.23|6|1.02|||2026-05-25
+|10060|SUMTHIN' SWEET APPLE FRUIT SLICE POPS|AAA WHOLESALE|Food & Beverages|Snacks, Chocolate & Candy|0|0|0|7|7 May-Jun, sold out 05-25|0.6|0|8|URGENT|7|0.17|0.19|10.0|0.3|0.23|8|1.36|||2026-05-25
 |10025|WRIGLEYS 5 RPM MINT||Food & Beverages|Snacks, Chocolate & Candy|3|0|0|0|0 in 61 days|0.0|9999|0|NONE|75|1.88|2.07|100.0|0.25|0.175|0|0.0|||
 |396927|Eves St. Claire Jasmine Dragon Fruit Bubble Bath, 32 oz., 1 ct.|DOLLAR TREE|Body & Bath|Shaving & Bath Accessories|12|0|0|0|0 in 61 days|0.0|9999|0|NONE|63|1.57|1.73|100.0|0.37|0.307|0|0.0|||
 |367268|Way to Skin Collagen Essence Facial Mask, 1 ct.|DOLLAR TREE|Face & Makeup|Face Creams & Cleansers|12|0|0|0|0 in 61 days|0.0|9999|0|NONE|63|1.57|1.73|100.0|0.37|0.307|0|0.0|||
@@ -716,7 +716,7 @@ rank60|sku|name|supplier|woo_parent|woo_sub|stock|incoming|u60|uall|rate_basis|w
 |10351|St. Ives Exfoliating Body Wash - OATMEAL & SHEA BUTTER||Body & Bath|Body Wash & Shower Gel|0|0|0|0|0 in 61 days|0.0|0|0|NONE|200|5.0|5.5|500.0|0.6|0.56|0|0.0||2026/05|
 |10350|St. Ives Exfoliating Body Wash - Sea Salt & Pacific Kelp Scrub||Body & Bath|Body Wash & Shower Gel|3|0|0|0|0 in 61 days|0.0|9999|0|NONE|200|5.0|5.5|500.0|0.6|0.56|0|0.0||2026/05|
 |10348|Cheez-It Original Baked SnackCrackers 1.5 oz 42g||Food & Beverages|Snacks, Chocolate & Candy|0|0|0|0|0 in 61 days|0.0|0|0|NONE|16|0.4|0.44|25.0|0.36|0.296|0|0.0||2025/11|
-|10347|Crest Scope One 4-Pack of Original Mint Breath Mist Sprays 4X7ML|Burlington|Oral Care|Mouthwash & Breath|0|0|0|36|36 May-Jun, sold out 07-04|3.0|0|39|URGENT|300|7.5|8.25|400.0|0.25|0.175|0|0.0||2026/05|2026-07-04
+|10347|Crest Scope One 4-Pack of Original Mint Breath Mist Sprays 4X7ML|Burlington|Oral Care|Mouthwash & Breath|0|0|0|36|36 May-Jun, sold out 07-04|3.0|0|39|URGENT|300|7.5|8.25|400.0|0.25|0.175|12|90.0||2026/05|2026-07-04
 |10346|Natural Infusion Australia Body Wash NOURISH REVIVE 1 L||Body & Bath|Body Wash & Shower Gel|2|0|0|0|0 in 61 days|0.0|9999|0|NONE|350|8.75|9.62|700.0|0.5|0.45|0|0.0||2026/05|
 |10344|Natural Infusion Australia Body Wash GLOW REFRESH BRIGHTENING 1L||Body & Bath|Body Wash & Shower Gel|0|0|0|0|0 in 61 days|0.0|0|0|NONE|355|8.88|9.77|700.0|0.493|0.442|0|0.0||2026/05|
 |10062|SPRITE LEMON-LIME SODA SOFT DRINK 12 FLOZ 355ML||Food & Beverages|Beverages|0|70|0|0|0 in 61 days|0.0|9999|0|NONE|28|0.7|0.77|40.0|0.3|0.23|0|0.0||2025/07|
@@ -796,7 +796,7 @@ rank60|sku|name|supplier|woo_parent|woo_sub|stock|incoming|u60|uall|rate_basis|w
 |10248|Johnson's BABY oil||Body & Bath|Body Lotions & Creams|0|0|0|0|0 in 61 days|0.0|0|0|NONE|130|3.25|3.58|130.0|0.0|-0.1|0|0.0|landed cost 143 > price 130 MRU: fix cost/price before reorder||
 |10247|Johnson's ALOE VERA OIL||Body & Bath|Body Lotions & Creams|0|0|0|0|0 in 61 days|0.0|0|0|NONE|0|||130.0|||0|0.0|||
 |10238|HEALS SOFTENS COCOA BUTTER FORMULA||Body & Bath|Body Lotions & Creams|0|0|0|0|0 in 61 days|0.0|0|0|NONE|0|||600.0|||0|0.0|||
-|10237|Sinkist orange||Food & Beverages|Beverages|0|0|0|8|8 May-Jun, sold out 06-01|0.7|0|9|URGENT|24|0.6|0.66|40.0|0.4|0.34|6|3.6||2026/01|2026-06-01
+|10237|Sinkist orange||Food & Beverages|Beverages|0|0|0|8|8 May-Jun, sold out 06-01|0.7|0|9|URGENT|24|0.6|0.66|40.0|0.4|0.34|3|1.8||2026/01|2026-06-01
 |10244|Juice Capri Sun 177 ML  6 FL OZ pouch||Food & Beverages|Beverages|0|200|0|0|0 in 61 days|0.0|9999|0|NONE|13|0.33|0.36|20.0|0.35|0.285|0|0.0||2025/10|
 |10242|Snapple kiwi Strawberry|SAMS CLUB|Food & Beverages|Beverages|70|0|0|0|0 in 61 days|0.0|9999|0|NONE|42|1.05|1.16|50.0|0.16|0.076|0|0.0|landed margin 8%: reprice|2025/07|
 |10236|Creme of Nature Break Up Breakage Leave-In Conditioner 236.5ML||Hair Care|Shampoo & Conditioner|0|0|0|0|0 in 61 days|0.0|0|0|NONE|274|6.85|7.54|400.0|0.315|0.246|0|0.0||2026/01|

@@ -3,14 +3,14 @@
  "h_next": 70,
  "h_cover": 91,
  "landed": 1.1,
- "budget": 3000.0,
+ "budget": 4000.0,
  "envelope": 1109.7,
  "env_priority": 694.97,
  "env_pictures": 414.73,
- "existing_budget": 1890.3,
- "existing_spent": 1890.22,
- "lines": 61,
- "units": 991,
- "total": 2999.92,
- "unallocated": 0.08
+ "existing_budget": 2890.3,
+ "existing_spent": 2889.76,
+ "lines": 69,
+ "units": 1536,
+ "total": 3999.46,
+ "unallocated": 0.54
 }

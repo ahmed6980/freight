@@ -9,7 +9,7 @@ H_PITT = 42               # days until this purchase lands: the vessel after PIT
 H_NEXT = 70               # the purchase after this one lands ~16 Nov (4-week purchasing cadence)
 H_COVER = 91              # cover through ~7 Dec: H_NEXT + 21 days safety stock (assumption; owner has not set a figure)
 LANDED = 1.10             # freight + duty = 10 percent of goods value (owner, 7 Sep)
-BUDGET = 3000.0
+BUDGET = 4000.0
 FULL_DAYS = 127           # 4 May - 7 Sep receipts available
 F0 = dt.date(2026, 5, 4)
 MIN_RATE = 6 / H_COVER    # fund an existing line only if it needs >= 6 units over the horizon (or is in the Top 100)

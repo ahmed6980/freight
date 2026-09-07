@@ -6,12 +6,12 @@ All money is shown in Mauritanian ouguiya (MRU) as recorded in Loyverse and in U
 
 ## 1. Decision summary
 
-The PITTSBURGH cut-off has passed for store goods; the owner confirmed on 7 September that this purchase loads on the following vessel, which at the observed two-week cadence lands in Nouakchott about 19 October 2026 (42 days out). The budget is 3,000 USD of goods, with freight and duty of about 10 percent paid on top (about 300 USD). The recommendation is to spend **1,890.22 USD on 61 existing lines (991 units)** whose stock will not last until the purchase after this one lands (about 16 November) plus three weeks of safety, and **1,109.70 USD on the owner's priority list and the picture products** (694.97 USD priority list, 414.73 USD pictures). Total 2,999.92 USD. The purchase is split across Sam's Club (903.88 USD), Dollar Tree (585.36 USD) and Burlington (203.64 USD), with the balance on lines whose supplier is not recorded.
+The PITTSBURGH cut-off has passed for store goods; the owner confirmed on 7 September that this purchase loads on the following vessel, which at the observed two-week cadence lands in Nouakchott about 19 October 2026 (42 days out). The budget is 4,000 USD of goods (raised from 3,000 on 7 September), with freight and duty of about 10 percent paid on top (about 400 USD). The recommendation is to spend **2,889.76 USD on 69 existing lines (1,536 units)** whose stock will not last until the purchase after this one lands (about 16 November) plus three weeks of safety, and **1,109.70 USD on the owner's priority list and the picture products** (694.97 USD priority list, 414.73 USD pictures). Total 3,999.46 USD. The purchase is split across Sam's Club (1,216.29 USD), Dollar Tree (959.02 USD) and Burlington (398.64 USD), with the balance on lines whose supplier is not recorded.
 
 Five decisions matter more than any single line item:
 
 1. **Do not restock Colgate MaxFresh 206 g beyond a half-order.** There are 343 tubes in stock (53 days of cover) and at 150 MRU the line earns 0 percent after the 10 percent landing cost: the number one unit seller is sold at cost. It is funded at 91 units, a two-week slice, on one condition: the retail price moves to 200 MRU before the order is placed. If the price stays at 150 MRU, do not buy it; the 343 tubes last until about 30 October and the following purchase can restock it.
-2. **Colgate Anticavity 226 g is the real priority and will be empty before this purchase lands.** 126 in stock against 28 a week; it runs out around 8 October, eleven days before the vessel arrives. 113 units are funded; the only way to avoid the gap is to buy at Sam's Club immediately and put the cases on PITTSBURGH if the warehouse can still take them, or to accept the eleven days.
+2. **Colgate Anticavity 226 g is the real priority and will be empty before this purchase lands.** 126 in stock against 28 a week; it runs out around 8 October, eleven days before the vessel arrives. 226 units are funded; the only way to avoid the gap is to buy at Sam's Club immediately and put the cases on PITTSBURGH if the warehouse can still take them, or to accept the eleven days.
 3. **The oral care accessories and deodorant gaps are wide.** 44 of the Top 100 will be out of stock before this purchase lands on 19 October even after SELETAR is received, and 25 are out today. Arm & Hammer towelettes, Grin Kiddo flossers, Lady Speed Stick, Brush Buddies toothpaste, the four Crest Scope One sprays, Dove Men and Gillette antiperspirants are all at zero.
 4. **Stop buying into overstock.** 193 lines (2,545 units, about 401,000 MRU at cost) have not sold once since 4 May, and a further 137 lines carry more than 180 days of cover. Section 16 lists them. Nothing on those lists is funded.
 5. **The website mirrors Loyverse exactly, so the website problem is a stock problem.** 430 of 929 products (46 percent) show out of stock. Fixing availability on the lines in section 11 lifts the site more than any redesign would.
@@ -39,7 +39,7 @@ Raw JSON is committed under `data/loyverse/` and `data/woocommerce/`; the joined
 | Landed cost | goods cost × 1.10 | owner: freight and duty are 10 percent of goods value |
 | Urgency | URGENT = stock + SELETAR incoming runs out before 19 Oct; HIGH = before 16 Nov; MEDIUM = before 7 Dec | — |
 | Exchange rate | 40 MRU per USD | Loyverse costs are in MRU |
-| Budget | 3,000 USD of goods; freight and duty are paid separately | confirmed by the owner, 7 September |
+| Budget | 4,000 USD of goods; freight and duty are paid separately | confirmed by the owner, 7 September (raised from 3,000) |
 | Wholesale lines excluded | Equal 1000-ct, Splenda 1000-ct and Stevia 500-ct, purified water (two SKUs), paper towels | bulk stock (3,775 bottles of water, 860 rolls) is not store demand |
 | Generic "Article" line excluded | SKU 10224 | 194 units and 39,500 MRU in 60 days with no product identity |
 | Secret deodorant cost | 135 MRU (June export) | Loyverse now shows 43.5 MRU, which is not a Sam's Club price |
@@ -252,12 +252,12 @@ Categories are the website's nine parent categories; stock and sales are Loyvers
 
 | Category | SKUs | In stock | Availability | Units on hand | SKUs sold 60 d | Units 60 d | Revenue 60 d MRU | Sold-out lines | Lines needing stock | Funded USD |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Oral Care | 75 | 31 | 41% | 1,773 | 36 | 1266 | 173,318 | 12 | 30 | 1,094.46 |
-| Food & Beverages | 144 | 71 | 49% | 6,654 | 45 | 1198 | 152,898 | 9 | 29 | 100.33 |
+| Oral Care | 75 | 31 | 41% | 1,773 | 36 | 1266 | 173,318 | 12 | 30 | 1,810.11 |
+| Food & Beverages | 144 | 71 | 49% | 6,654 | 45 | 1198 | 152,898 | 9 | 29 | 128.24 |
 | Hair Care | 114 | 62 | 54% | 576 | 37 | 168 | 130,440 | 8 | 20 | 94.20 |
-| Body & Bath | 156 | 90 | 57% | 2,400 | 62 | 459 | 75,195 | 13 | 32 | 345.63 |
-| Health & Pharmacy | 181 | 95 | 52% | 3,781 | 60 | 369 | 49,280 | 10 | 28 | 163.65 |
-| Home & Household | 76 | 50 | 65% | 1,687 | 38 | 179 | 32,340 | 5 | 15 | 42.65 |
+| Body & Bath | 156 | 90 | 57% | 2,400 | 62 | 459 | 75,195 | 13 | 32 | 474.37 |
+| Health & Pharmacy | 181 | 95 | 52% | 3,781 | 60 | 369 | 49,280 | 10 | 28 | 257.14 |
+| Home & Household | 76 | 50 | 65% | 1,687 | 38 | 179 | 32,340 | 5 | 15 | 76.40 |
 | Phone & Electronics | 78 | 47 | 60% | 1,334 | 28 | 41 | 22,225 | 12 | 23 | 30.00 |
 | Face & Makeup | 84 | 42 | 50% | 561 | 17 | 54 | 11,090 | 2 | 7 | 0.00 |
 | Baby & Kids | 21 | 11 | 52% | 25 | 3 | 27 | 4,600 | 0 | 2 | 19.30 |
@@ -270,7 +270,7 @@ Categories are the website's nine parent categories; stock and sales are Loyvers
 | (not on website) | (no subcategory) | 16 | 11 | 68% | 2 | 1,700 | 1 | 2 | 0.00 |
 | Baby & Kids | Baby Care | 10 | 4 | 40% | 7 | 2,600 | 0 | 1 | 0.00 |
 | Baby & Kids | Diapers & Wipes | 11 | 7 | 63% | 20 | 2,000 | 0 | 1 | 19.30 |
-| Body & Bath | Deodorants & Body Sprays | 18 | 8 | 44% | 194 | 26,150 | 6 | 10 | 172.02 |
+| Body & Bath | Deodorants & Body Sprays | 18 | 8 | 44% | 194 | 26,150 | 6 | 10 | 300.76 |
 | Body & Bath | Shaving & Bath Accessories | 46 | 21 | 45% | 103 | 22,060 | 4 | 10 | 77.52 |
 | Body & Bath | Body Wash & Shower Gel | 37 | 23 | 62% | 28 | 15,400 | 3 | 6 | 70.00 |
 | Body & Bath | Soap & Hand Wash | 26 | 21 | 80% | 111 | 8,685 | 0 | 4 | 26.09 |
@@ -281,16 +281,16 @@ Categories are the website's nine parent categories; stock and sales are Loyvers
 | Face & Makeup | Face Wipes & Makeup Remover | 15 | 2 | 13% | 4 | 400 | 1 | 1 | 0.00 |
 | Face & Makeup | Soap & Hand Wash | 1 | 1 | 100% | 0 | 0 | 0 | 0 | 0.00 |
 | Food & Beverages | Cooking Essentials & Sweeteners | 21 | 13 | 61% | 120 | 79,690 | 2 | 6 | 23.00 |
-| Food & Beverages | Breakfast & Pantry | 26 | 14 | 53% | 121 | 42,850 | 0 | 5 | 0.00 |
-| Food & Beverages | Beverages | 30 | 17 | 56% | 412 | 19,893 | 5 | 9 | 35.90 |
-| Food & Beverages | Snacks, Chocolate & Candy | 53 | 14 | 26% | 538 | 8,515 | 2 | 8 | 41.43 |
+| Food & Beverages | Breakfast & Pantry | 26 | 14 | 53% | 121 | 42,850 | 0 | 5 | 4.96 |
+| Food & Beverages | Beverages | 30 | 17 | 56% | 412 | 19,893 | 5 | 9 | 34.82 |
+| Food & Beverages | Snacks, Chocolate & Candy | 53 | 14 | 26% | 538 | 8,515 | 2 | 8 | 65.46 |
 | Food & Beverages | Tea, Coffee & Creamers | 14 | 13 | 92% | 7 | 1,950 | 0 | 1 | 0.00 |
 | Hair Care | Shampoo & Conditioner | 61 | 34 | 55% | 147 | 118,540 | 6 | 15 | 94.20 |
 | Hair Care | Shampoo & Conditioner Sets | 22 | 13 | 59% | 7 | 8,400 | 1 | 3 | 0.00 |
 | Hair Care | Hair Oils & Serums | 25 | 13 | 52% | 9 | 2,900 | 0 | 0 | 0.00 |
 | Hair Care | Styling, Curls & Accessories | 6 | 2 | 33% | 5 | 600 | 1 | 2 | 0.00 |
-| Health & Pharmacy | Vitamins & Supplements | 82 | 32 | 39% | 62 | 20,800 | 5 | 11 | 74.65 |
-| Health & Pharmacy | First Aid & Antiseptics | 44 | 30 | 68% | 116 | 12,100 | 3 | 10 | 42.68 |
+| Health & Pharmacy | Vitamins & Supplements | 82 | 32 | 39% | 62 | 20,800 | 5 | 11 | 149.30 |
+| Health & Pharmacy | First Aid & Antiseptics | 44 | 30 | 68% | 116 | 12,100 | 3 | 10 | 61.52 |
 | Health & Pharmacy | Pain & Fever Relief | 27 | 19 | 70% | 132 | 8,780 | 0 | 2 | 0.00 |
 | Health & Pharmacy | Digestive Health | 6 | 2 | 33% | 28 | 4,000 | 1 | 2 | 18.84 |
 | Health & Pharmacy | Soap & Hand Wash | 2 | 1 | 50% | 20 | 2,500 | 1 | 1 | 8.64 |
@@ -298,17 +298,17 @@ Categories are the website's nine parent categories; stock and sales are Loyvers
 | Health & Pharmacy | Collagen & Beauty Supplements | 6 | 1 | 16% | 0 | 0 | 0 | 1 | 0.00 |
 | Health & Pharmacy | Feminine & Personal Health | 2 | 1 | 50% | 0 | 0 | 0 | 0 | 0.00 |
 | Health & Pharmacy | Snacks, Chocolate & Candy | 2 | 0 | 0% | 0 | 0 | 0 | 0 | 0.00 |
-| Home & Household | Kitchen, Paper & Disposables | 15 | 12 | 80% | 113 | 18,090 | 1 | 2 | 33.75 |
+| Home & Household | Kitchen, Paper & Disposables | 15 | 12 | 80% | 113 | 18,090 | 1 | 2 | 67.50 |
 | Home & Household | Cleaning Products | 26 | 17 | 65% | 26 | 7,500 | 2 | 5 | 0.00 |
 | Home & Household | Home & Car Maintenance | 8 | 5 | 62% | 14 | 2,300 | 1 | 1 | 8.90 |
 | Home & Household | Air Fresheners | 8 | 5 | 62% | 13 | 1,950 | 1 | 5 | 0.00 |
 | Home & Household | Cooking Essentials & Sweeteners | 1 | 1 | 100% | 8 | 1,200 | 0 | 0 | 0.00 |
 | Home & Household | Pet Supplies | 13 | 7 | 53% | 4 | 1,100 | 0 | 2 | 0.00 |
 | Home & Household | Laundry | 5 | 3 | 60% | 1 | 200 | 0 | 0 | 0.00 |
-| Oral Care | Toothpaste | 19 | 10 | 52% | 937 | 121,468 | 2 | 8 | 760.65 |
-| Oral Care | Mouthwash & Breath | 16 | 7 | 43% | 134 | 27,600 | 5 | 12 | 209.16 |
+| Oral Care | Toothpaste | 19 | 10 | 52% | 937 | 121,468 | 2 | 8 | 1,109.10 |
+| Oral Care | Mouthwash & Breath | 16 | 7 | 43% | 134 | 27,600 | 5 | 12 | 519.84 |
 | Oral Care | Toothbrushes | 29 | 10 | 34% | 132 | 17,950 | 4 | 7 | 29.13 |
-| Oral Care | Floss & Oral Accessories | 11 | 4 | 36% | 63 | 6,300 | 1 | 3 | 95.52 |
+| Oral Care | Floss & Oral Accessories | 11 | 4 | 36% | 63 | 6,300 | 1 | 3 | 152.04 |
 | Phone & Electronics | Charging Cables | 56 | 32 | 57% | 25 | 11,800 | 8 | 18 | 0.00 |
 | Phone & Electronics | Chargers & Adapters | 13 | 6 | 46% | 13 | 10,125 | 4 | 5 | 30.00 |
 | Phone & Electronics | Batteries & Accessories | 9 | 9 | 100% | 3 | 300 | 0 | 0 | 0.00 |
@@ -383,28 +383,28 @@ Seasonality cannot be measured from four months of receipts. Two effects are vis
 
 ## 11. Top 100 with recommended quantities
 
-Ranked by units sold in the window (store lines only; the six wholesale lines and "Article" are excluded). The Top 100 sold 3,096 of 3,597 store units (86 percent) and 437,743 of 593,953 MRU. "Need" is 91-day demand less stock and SELETAR incoming. "Margin" is the landed margin at the website price after the 10 percent freight and duty. "Buy" is the funded quantity. 41 of the 100 are funded; the rest are either covered, on hold, or blocked by a missing cost.
+Ranked by units sold in the window (store lines only; the six wholesale lines and "Article" are excluded). The Top 100 sold 3,096 of 3,597 store units (86 percent) and 437,743 of 593,953 MRU. "Need" is 91-day demand less stock and SELETAR incoming. "Margin" is the landed margin at the website price after the 10 percent freight and duty. "Buy" is the funded quantity. 48 of the 100 are funded; the rest are either covered, on hold, or blocked by a missing cost.
 
 | # | SKU | Product | Supplier | Subcategory | Stock | SELETAR | Sold 60 d | Per wk | Days cover | Need | Priority | Cost USD | Landed margin | Buy | USD | Note |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | 10043 | Colgate MaxFresh Toothpaste Mini Breath Strips,  | SAMS CLUB | Toothpaste | 343 |  | 396 | 45.4 | 53 | 248 | HIGH | 3.40 | 0% | 91 | 309.40 | sold at cost at 150 MRU; buy ONLY if repriced to 200 MRU bef |
-| 2 | 10005 | COLGATE ANTICAVITY TOOTHPASTE 226 GR | SAMS CLUB | Toothpaste | 126 |  | 245 | 28.1 | 31 | 240 | URGENT | 2.25 | 18% | 113 | 254.25 |  |
-| 3 | 10546 | SOUR PATCH KIDS and SWEDISH FISH CANDY, FUN SIZE | SAMS CLUB | Snacks, Chocolate & Ca | 66 |  | 231 | 26.5 | 17 | 279 | URGENT | 0.12 | 45% | 107 | 12.84 |  |
-| 4 | 203002 | Colgate 2-in-1 Whitening Toothpaste Gel and Mout | DOLLAR TREE | Toothpaste | 9 |  | 107 | 12.3 | 5 | 151 | URGENT | 1.57 | 31% | 60 | 94.20 |  |
-| 5 | 10431 | Kool-Aid Jammers | SAMS CLUB | Beverages | 91 |  | 97 | 11.1 | 57 | 54 | HIGH | 0.08 | 82% | 45 | 3.60 |  |
+| 2 | 10005 | COLGATE ANTICAVITY TOOTHPASTE 226 GR | SAMS CLUB | Toothpaste | 126 |  | 245 | 28.1 | 31 | 240 | URGENT | 2.25 | 18% | 226 | 508.50 |  |
+| 3 | 10546 | SOUR PATCH KIDS and SWEDISH FISH CANDY, FUN SIZE | SAMS CLUB | Snacks, Chocolate & Ca | 66 |  | 231 | 26.5 | 17 | 279 | URGENT | 0.12 | 45% | 214 | 25.68 |  |
+| 4 | 203002 | Colgate 2-in-1 Whitening Toothpaste Gel and Mout | DOLLAR TREE | Toothpaste | 9 |  | 107 | 12.3 | 5 | 151 | URGENT | 1.57 | 31% | 120 | 188.40 |  |
+| 5 | 10431 | Kool-Aid Jammers | SAMS CLUB | Beverages | 91 |  | 97 | 11.1 | 57 | 54 | HIGH | 0.08 | 82% | 54 | 4.32 |  |
 | 6 | 10686 | FLA-VOR-ICE Assorted Fruity Flavors | SAMS CLUB | Snacks, Chocolate & Ca | 784 |  | 95 | 10.9 | 503 |  | OK | 0.07 | 34% |  |  |  |
 | 7 | 10498 | Equal 500 Packets | — | Breakfast & Pantry | 56 |  | 93 | 10.7 | 37 | 83 | URGENT | — | — |  |  | no cost in Loyverse: cannot budget |
 | 8 | 10750 | Lulu Plantain Variety Pack Chips, 1.4 oz | SAMS CLUB | Snacks, Chocolate & Ca | 31 |  | 86 | 9.9 | 22 | 98 | URGENT | 0.53 | 42% | 40 | 21.20 |  |
-| 9 | 395517 | Crest Scope Original Mouthwash 250ML | DOLLAR TREE | Mouthwash & Breath | 3 | 48 | 61 | 7.0 | 51 | 40 | HIGH | 1.57 | 31% |  |  |  |
+| 9 | 395517 | Crest Scope Original Mouthwash 250ML | DOLLAR TREE | Mouthwash & Breath | 3 | 48 | 61 | 7.0 | 51 | 40 | HIGH | 1.57 | 31% | 36 | 56.52 |  |
 | 10 | 10287 | Hershey's  Chocolate candy Miniatures Zero Sugar | — | Snacks, Chocolate & Ca | 29 |  | 54 | 6.2 | 33 | 52 | URGENT | 0.23 | 1% | 13 | 2.99 | landed margin 1%: reprice |
-| 11 | 367736 | Arm & Hammer Essentials Deodorant Towelettes, 30 | DOLLAR TREE | Deodorants & Body Spra | 0 |  | 53 | 7.7 | 0 | 101 | URGENT | 1.57 | 31% | 36 | 56.52 |  |
+| 11 | 367736 | Arm & Hammer Essentials Deodorant Towelettes, 30 | DOLLAR TREE | Deodorants & Body Spra | 0 |  | 53 | 7.7 | 0 | 101 | URGENT | 1.57 | 31% | 72 | 113.04 |  |
 | 12 | 10240 | COCA-COLA ORIGINAL TASTE 355ML 12 FL.OZ | — | Beverages | 0 | 175 | 50 | 8.6 | 142 |  | OK | 0.70 | 23% |  |  |  |
 | 13 | 10245 | Poland Spring 100% Natural Spring Water  500ML 1 | SAMS CLUB | Beverages | 17 |  | 50 | 5.7 | 21 | 58 | URGENT | 0.23 | 50% | 23 | 5.29 |  |
 | 14 | 344227 | Brush Buddies Bamboo Charcoal Toothbrush | DOLLAR TREE | Toothbrushes | 105 |  | 49 | 5.6 | 131 |  | OK | 1.57 | 31% |  |  |  |
 | 15 | 293033 | Brush Buddies Charcoal Infused Herbal Toothpaste | DOLLAR TREE | Toothpaste | 0 | 120 | 46 | 5.9 | 143 |  | OK | 1.57 | 31% |  |  |  |
-| 16 | 366190 | Grin Kiddo Berry Awesome Flossers, 40-ct. | DOLLAR TREE | Floss & Oral Accessori | 0 |  | 44 | 6.3 | 0 | 82 | URGENT | 1.57 | 31% | 36 | 56.52 |  |
-| 17 | 10685 | Wise Chips Variety | SAMS CLUB | Snacks, Chocolate & Ca | 0 | 50 | 44 | 7.6 | 46 | 49 | HIGH | 0.35 | 23% |  |  |  |
-| 18 | 878616 | Lady Speed Stick Invisible Dry Shower Fresh Deod | DOLLAR TREE | Deodorants & Body Spra | 0 | 60 | 42 | 7.2 | 58 | 34 | HIGH | 1.57 | 31% |  |  |  |
+| 16 | 366190 | Grin Kiddo Berry Awesome Flossers, 40-ct. | DOLLAR TREE | Floss & Oral Accessori | 0 |  | 44 | 6.3 | 0 | 82 | URGENT | 1.57 | 31% | 72 | 113.04 |  |
+| 17 | 10685 | Wise Chips Variety | SAMS CLUB | Snacks, Chocolate & Ca | 0 | 50 | 44 | 7.6 | 46 | 49 | HIGH | 0.35 | 23% | 31 | 10.85 |  |
+| 18 | 878616 | Lady Speed Stick Invisible Dry Shower Fresh Deod | DOLLAR TREE | Deodorants & Body Spra | 0 | 60 | 42 | 7.2 | 58 | 34 | HIGH | 1.57 | 31% | 34 | 53.38 |  |
 | 19 | 778151 | Kirkland, 5% Minoxidil Extra Strength for Men, T | SAMS CLUB | Shampoo & Conditioner | 36 |  | 41 | 4.7 | 54 | 26 | HIGH | — | — |  |  | no cost in Loyverse: cannot budget |
 | 20 | 324586 | Colgate Ultra White with Charcoal Toothpaste 2.2 | DOLLAR TREE | Toothpaste | 5 | 96 | 41 | 4.7 | 150 |  | OK | 1.57 | 31% |  |  |  |
 | 21 | 10157 | Crest Complete Scope Outlast Ultra Toothpaste 63 | SAMS CLUB | Toothpaste | 8 |  | 39 | 4.5 | 13 | 51 | URGENT | 2.92 | 14% | 9 | 26.28 | landed margin 14%: reprice |
@@ -424,14 +424,14 @@ Ranked by units sold in the window (store lines only; the six wholesale lines an
 | 35 | 317200 | April Bath and Shower Bath Puff with Wooden Hand | DOLLAR TREE | Shaving & Bath Accesso | 35 |  | 20 | 2.3 | 107 |  | OK | 1.57 | 31% |  |  |  |
 | 36 | 10382 | Huggies Baby Wipes Natural Care | SAMS CLUB | Diapers & Wipes | 6 |  | 20 | 2.3 | 18 | 24 | URGENT | 1.93 | 15% | 10 | 19.30 |  |
 | 37 | 10748 | Sparkling Ice LIFE SAVERS Variety Pack, 17 fl. o | SAMS CLUB | Beverages | 4 |  | 20 | 2.3 | 12 | 26 | URGENT | 0.93 | 19% | 10 | 9.30 |  |
-| 38 | 10349 | Disposable Food Gloves, 500 ct. | SAMS CLUB | Kitchen, Paper & Dispo | 5 |  | 19 | 2.2 | 16 | 24 | URGENT | 3.75 | 18% | 9 | 33.75 |  |
+| 38 | 10349 | Disposable Food Gloves, 500 ct. | SAMS CLUB | Kitchen, Paper & Dispo | 5 |  | 19 | 2.2 | 16 | 24 | URGENT | 3.75 | 18% | 18 | 67.50 |  |
 | 39 | 333751 | Swan Spring Mint Antiseptic Mouth Rinse, 16.9-oz | DOLLAR TREE | Floss & Oral Accessori | 7 | 120 | 19 | 2.2 | 408 |  | OK | 1.57 | 31% |  |  |  |
 | 40 | 10204 | Dove Beauty Bar Soap, Original White, 3.75 oz. | SAMS CLUB | Soap & Hand Wash | 9 |  | 19 | 2.2 | 29 | 20 | URGENT | 1.45 | 9% | 5 | 7.25 | landed margin 9%: reprice |
 | 41 | 10007 | Arizona mucho Mango Juice 591ML 20 FL OZ | SAMS CLUB | Beverages | 0 |  | 19 | 3.1 | 0 | 41 | URGENT | 0.77 | 33% |  |  | 120 AriZona bottles on SELETAR, flavour unknown |
 | 42 | 10006 | DOVE MEN ANTIPERSPIRANT | SAMS CLUB | Deodorants & Body Spra | 0 |  | 18 | 3.1 | 0 | 41 | URGENT | 5.78 | -2% |  |  | landed cost 254 > price 250 MRU: fix cost/price before reord |
 | 43 | 358533 | PROSILK ESSENTIAL OIL INFUSED 2N1 ALOE VERA  PRO | DOLLAR TREE | Shampoo & Conditioner | 29 |  | 18 | 2.1 | 98 |  | OK | 1.57 | 31% |  |  |  |
 | 44 | 333613 | ANTACID CALCIUM CARBONATE 55 CHEW TABLETS 500G | DOLLAR TREE | Digestive Health | 2 |  | 18 | 2.1 | 7 | 25 | URGENT | 1.57 | 31% | 12 | 18.84 |  |
-| 45 | 420561 | Crest Scope Original Mouthwash 250ML Blue | DOLLAR TREE | Mouthwash & Breath | 25 |  | 18 | 2.1 | 85 | 2 | MEDIUM | 1.57 | 31% |  |  |  |
+| 45 | 420561 | Crest Scope Original Mouthwash 250ML Blue | DOLLAR TREE | Mouthwash & Breath | 25 |  | 18 | 2.1 | 85 | 2 | MEDIUM | 1.57 | 31% | 12 | 18.84 |  |
 | 46 | 260709 | Palmer's Coconut Oil Formula Lip Balm | DOLLAR TREE | Face Creams & Cleanser | 27 | 36 | 16 | 1.8 | 240 |  | OK | 1.57 | 31% |  |  |  |
 | 47 | 325981 | XtraCare Antibacterial Hand Sanitizer, 8 FL OZ 2 | DOLLAR TREE | Soap & Hand Wash | 34 |  | 15 | 1.7 | 138 |  | OK | 1.57 | 31% |  |  |  |
 | 48 | 10071 | AriZona Fruit Punch Juice 591ML 20 FL OZ | SAMS CLUB | Beverages | 0 |  | 15 | 2.1 | 0 | 27 | URGENT | 0.73 | 35% |  |  | 120 AriZona bottles on SELETAR, flavour unknown |
@@ -446,23 +446,23 @@ Ranked by units sold in the window (store lines only; the six wholesale lines an
 | 57 | 10022 | Gillette Cool Wave Clear Gel Men's Antiperspiran | SAMS CLUB | Deodorants & Body Spra | 0 |  | 13 | 2.2 | 0 | 30 | URGENT | 4.25 | 6% | 5 | 21.25 | landed margin 6%: reprice |
 | 58 | 319863 | Swan 70% Isopropyl Alcohol, 16-oz. 473 ML | DOLLAR TREE | First Aid & Antiseptic | 8 |  | 13 | 1.5 | 38 | 12 | URGENT | 1.57 | 31% | 12 | 18.84 |  |
 | 59 | 10141 | Olay Ultra Moisture Renewal Blend Body Wash 1.03 | SAMS CLUB | Body Wash & Shower Gel | 0 |  | 12 | 1.6 | 0 | 22 | URGENT | 10.00 | 12% | 4 | 40.00 | landed margin 12%: reprice |
-| 60 | 10776 | Listerine Pocket Paks Breath Strips, Cool Mint,  | AMAZON US | Mouthwash & Breath | 6 |  | 12 | 1.4 | 30 | 12 | URGENT | 6.72 | 26% | 6 | 40.32 |  |
+| 60 | 10776 | Listerine Pocket Paks Breath Strips, Cool Mint,  | AMAZON US | Mouthwash & Breath | 6 |  | 12 | 1.4 | 30 | 12 | URGENT | 6.72 | 26% | 12 | 80.64 |  |
 | 61 | 10336 | Colgate total whitennig 6oz | SAMS CLUB | Toothpaste | 0 |  | 12 | 2.1 | 0 | 27 | URGENT | 4.00 | 12% | 5 | 20.00 | landed margin 12%: reprice |
 | 62 | 403981 | COLGATE ANTICAVITY TOOTHPASTE FOR SENSITIVE TEET | DOLLAR TREE | Toothpaste | 12 |  | 12 | 1.4 | 61 | 6 | HIGH | 1.57 | 31% | 12 | 18.84 |  |
 | 63 | 358531 | PROSILK SHAMPOO SHEA BUTTER AND COCONUT 32FLOZ 9 | DOLLAR TREE | Shampoo & Conditioner | 1 |  | 12 | 1.4 | 5 | 17 | URGENT | 1.57 | 31% | 12 | 18.84 |  |
 | 64 | 388718 | Delta Home Hand Soap WATER MELON BASIL 16OOZ 473 | DOLLAR TREE | Soap & Hand Wash | 4 |  | 12 | 1.4 | 20 | 14 | URGENT | 1.57 | 31% | 12 | 18.84 |  |
-| 65 | 114901 | Advil 200-mg. Ibuprofen Tablets, 6-ct. Boxes | DOLLAR TREE | First Aid & Antiseptic | 11 |  | 12 | 1.4 | 56 | 7 | HIGH | 1.57 | 31% |  |  |  |
+| 65 | 114901 | Advil 200-mg. Ibuprofen Tablets, 6-ct. Boxes | DOLLAR TREE | First Aid & Antiseptic | 11 |  | 12 | 1.4 | 56 | 7 | HIGH | 1.57 | 31% | 12 | 18.84 |  |
 | 66 | 10263 | CARESS  soap DAILY SILK | — | Soap & Hand Wash | 125 |  | 12 | 1.4 | 635 |  | OK | 0.90 | 21% |  |  |  |
 | 67 | 10778 | Equate 3% Hydrogen Peroxide, 32 fl oz 946ml | Walmart | First Aid & Antiseptic | 13 |  | 11 | 1.3 | 72 | 4 | MEDIUM | 1.25 | 45% | 4 | 5.00 |  |
 | 68 | 10153 | Dove Beauty Bar Soap Cool Moisture, 3.75 oz | SAMS CLUB | Soap & Hand Wash | 27 |  | 11 | 1.3 | 150 |  | OK | 1.45 | 9% |  |  | landed margin 9%: reprice |
 | 69 | 937534 | Halls Honey-Lemon Menthol Cough & Through Relief | DOLLAR TREE | First Aid & Antiseptic | 94 |  | 10 | 1.1 | 573 |  | OK | 1.57 | 31% |  |  |  |
 | 70 | 331065 | Old Spice Pure Sport High Endurance Anti-Perspir | DOLLAR TREE | Deodorants & Body Spra | 4 | 48 | 10 | 1.1 | 317 |  | OK | 1.57 | 31% |  |  |  |
 | 71 | 10162 | Dove Beauty Bar Soap, Sensitive Skin, 3.75 oz | — | Soap & Hand Wash | 81 |  | 10 | 1.1 | 494 |  | OK | 1.47 | 8% |  |  | landed margin 8%: reprice |
-| 72 | 10597 | Crest Scope One 4-Pack of Clear Mint Antibacteri | Burlington | Mouthwash & Breath | 0 |  | 9 | 1.5 | 0 | 21 | URGENT | 7.50 | 18% | 7 | 52.50 |  |
-| 73 | 10595 | Crest Scope One 4-Pack of PEPPERMint Breath Mist | Burlington | Mouthwash & Breath | 0 |  | 9 | 1.5 | 0 | 21 | URGENT | 7.50 | 18% | 7 | 52.50 |  |
+| 72 | 10597 | Crest Scope One 4-Pack of Clear Mint Antibacteri | Burlington | Mouthwash & Breath | 0 |  | 9 | 1.5 | 0 | 21 | URGENT | 7.50 | 18% | 14 | 105.00 |  |
+| 73 | 10595 | Crest Scope One 4-Pack of PEPPERMint Breath Mist | Burlington | Mouthwash & Breath | 0 |  | 9 | 1.5 | 0 | 21 | URGENT | 7.50 | 18% | 14 | 105.00 |  |
 | 74 | 166213 | Halls IMMUNE SYSTEM Defense Vitamin C Drops, 14- | DOLLAR TREE | Cold, Cough & Allergy | 3 |  | 9 | 1.0 | 20 | 11 | URGENT | 1.57 | 31% | 12 | 18.84 |  |
 | 75 | 125260 | Coralite Pain Relief Patches, 20-ct. Packs | DOLLAR TREE | First Aid & Antiseptic | 3 | 48 | 9 | 1.0 | 346 |  | OK | 1.57 | 31% |  |  |  |
-| 76 | 357951 | Power Stick Cool Blast Body Spray, 3.5 oz. | DOLLAR TREE | Deodorants & Body Spra | 10 |  | 9 | 1.0 | 68 | 4 | HIGH | 1.57 | 31% |  |  |  |
+| 76 | 357951 | Power Stick Cool Blast Body Spray, 3.5 oz. | DOLLAR TREE | Deodorants & Body Spra | 10 |  | 9 | 1.0 | 68 | 4 | HIGH | 1.57 | 31% | 12 | 18.84 |  |
 | 77 | 10290 | MeiJei Pure Hand Cream | AMAZON US | Body Lotions & Creams | 236 |  | 9 | 1.0 | 1600 |  | OK | 1.75 | 23% |  |  |  |
 | 78 | 10532 | Crest Scope One 4-Pack of CINNAMINT Breath Mist  | Burlington | Mouthwash & Breath | 0 |  | 8 | 1.4 | 0 | 18 | URGENT | 7.50 | 18% | 6 | 45.00 |  |
 | 79 | 102486 | Arm & Hammer Baking Soda,  453 g 1 Pound | DOLLAR TREE | Cooking Essentials & S | 83 |  | 8 | 0.9 | 633 |  | OK | 1.88 | 45% |  |  |  |
@@ -471,7 +471,7 @@ Ranked by units sold in the window (store lines only; the six wholesale lines an
 | 82 | 382593 | Luminant Soft-Bristles Toothbrushes for Kids, 3- | DOLLAR TREE | Toothbrushes | 115 |  | 8 | 0.9 | 877 |  | OK | 1.57 | 31% |  |  |  |
 | 83 | 10165 | FIREFLY 3 PK TOOTHBRUSHES GARFIELD | — | Toothbrushes | 0 |  | 8 | 1.2 | 0 | 17 | URGENT | 1.57 | 31% | 5 | 7.85 |  |
 | 84 | 10562 | Olay body science beauty bar b3+ | — | Shaving & Bath Accesso | 33 |  | 8 | 0.9 | 252 |  | OK | 1.25 | 21% |  |  |  |
-| 85 | 10174 | One A Day Men's Multivitamin, Supplement Tablet  | — | Vitamins & Supplements | 0 |  | 7 | 1.2 | 0 | 16 | URGENT | 14.93 | 34% | 5 | 74.65 |  |
+| 85 | 10174 | One A Day Men's Multivitamin, Supplement Tablet  | — | Vitamins & Supplements | 0 |  | 7 | 1.2 | 0 | 16 | URGENT | 14.93 | 34% | 10 | 149.30 |  |
 | 86 | 10439 | EQUAL100 ct Calorie Sweetener Tablets, 100 ct | SAMS CLUB | Cooking Essentials & S | 167 |  | 7 | 0.8 | 1455 |  | OK | 3.05 | 10% |  |  | landed margin 10%: reprice |
 | 87 | 937533 | Halls Relief Menthol Cherry Cough Drops, 14-ct.  | DOLLAR TREE | First Aid & Antiseptic | 5 | 96 | 7 | 0.8 | 880 |  | OK | 1.57 | 31% |  |  |  |
 | 88 | 357955 | Power Stick Soft Floral Body Spray for Her, 3.5  | DOLLAR TREE | Deodorants & Body Spra | 22 |  | 7 | 0.8 | 192 |  | OK | 1.57 | 31% |  |  |  |
@@ -485,13 +485,14 @@ Ranked by units sold in the window (store lines only; the six wholesale lines an
 | 96 | 10325 | Dove Men Care Body and Face Wash Extra Fresh 887 | SAMS CLUB | Body Wash & Shower Gel | 4 |  | 6 | 0.7 | 41 | 5 | URGENT | 10.00 | 27% | 3 | 30.00 |  |
 | 97 | 10333 | Shampoo Shea Moisture Mango & carrot Kids | — | Baby Care | 2 |  | 6 | 0.7 | 20 | 7 | URGENT | — | — |  |  | no cost in Loyverse: cannot budget |
 | 98 | 403396 | Seven Brands Bath Bamboo Charcoal-Infused Toothb | DOLLAR TREE | Toothbrushes | 45 |  | 6 | 0.7 | 458 |  | OK | 8.69 | -91% |  |  | landed cost 382 > price 200 MRU: fix cost/price before reord |
-| 99 | 10756 | Great Value Creamy Peanut Butter, 454gr 1LB | Walmart | Breakfast & Pantry | 7 |  | 6 | 0.7 | 71 | 2 | MEDIUM | 2.48 | 27% |  |  |  |
+| 99 | 10756 | Great Value Creamy Peanut Butter, 454gr 1LB | Walmart | Breakfast & Pantry | 7 |  | 6 | 0.7 | 71 | 2 | MEDIUM | 2.48 | 27% | 2 | 4.96 |  |
 | 100 | 358540 | PROSILK CONDITIONER SHEA BUTTER AND COCONUT 32FL | DOLLAR TREE | Shampoo & Conditioner | 0 |  | 6 | 1.0 | 0 | 14 | URGENT | 1.57 | 31% | 12 | 18.84 |  |
 
 Lines outside the Top 100 that are funded because they are urgent and sold at a meaningful rate before running out:
 
 | SKU | Product | Supplier | Stock | Sold 60 d | Sold since May | Per wk | Need | Priority | Cost USD | Buy | USD |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 10347 | Crest Scope One 4-Pack of Original Mint Breath M | Burlington | 0 | 0 | 36 | 3.0 | 39 | URGENT | 7.50 | 12 | 90.00 |
 | 240096 | Colgate Baking Soda and Peroxide Whitening Tooth | DOLLAR TREE | 0 | 0 | 37 | 3.1 | 40 | URGENT | 1.57 | 24 | 37.68 |
 | 10614 | GRIFFIN 60W CAR CHARGER WITH DUAL USB-C PORTS | Burlington | 0 | 3 | 4 | 0.5 | 7 | URGENT | 10.00 | 3 | 30.00 |
 | 10212 | Degree for Men Advanced Protection Antiperspiran | SAMS CLUB | 0 | 0 | 17 | 1.4 | 19 | URGENT | 3.75 | 6 | 22.50 |
@@ -508,42 +509,42 @@ Lines outside the Top 100 that are funded because they are urgent and sold at a 
 | 10029 | Commercial Bath Towels, White, 137cmX71cm (28" x | SAMS CLUB | 0 | 4 | 16 | 0.7 | 9 | URGENT | 4.45 | 2 | 8.90 |
 | 10740 | Smart Care Hand Sanitizer Mistletoe 1.35 fl oz 4 | Burlington | 0 | 5 | 14 | 0.6 | 9 | URGENT | 2.88 | 3 | 8.64 |
 | 10167 | FIREFLY 3 PK TOOTHBRUSHES MARVEL AVENGERS | — | 0 | 4 | 4 | 0.7 | 9 | URGENT | 1.57 | 3 | 4.71 |
-| 10237 | Sinkist orange | — | 0 | 0 | 8 | 0.7 | 9 | URGENT | 0.60 | 6 | 3.60 |
 | 10229 | SNICKERS 50g | AAA WHOLESALE | 0 | 0 | 12 | 1.0 | 13 | URGENT | 0.50 | 4 | 2.00 |
+| 10237 | Sinkist orange | — | 0 | 0 | 8 | 0.7 | 9 | URGENT | 0.60 | 3 | 1.80 |
 | 10147 | FIREFLY 3 PK TOOTHBRUSHES MY LITTLE PONY | — | 7 | 5 | 5 | 0.6 | 1 | MEDIUM | 1.57 | 1 | 1.57 |
-| 10060 | SUMTHIN' SWEET APPLE FRUIT SLICE POPS | AAA WHOLESALE | 0 | 0 | 7 | 0.6 | 8 | URGENT | 0.17 | 6 | 1.02 |
+| 10060 | SUMTHIN' SWEET APPLE FRUIT SLICE POPS | AAA WHOLESALE | 0 | 0 | 7 | 0.6 | 8 | URGENT | 0.17 | 8 | 1.36 |
 
 ## 12. Budget allocation
 
 | Block | Lines | Units | USD | Share |
 |---|---|---|---|---|
-| Existing lines (section 11) | 61 | 991 | 1,890.22 | 63% |
-| Owner priority list (section 15) | 22 | 159 | 694.97 | 23% |
-| Picture products not otherwise funded (section 14) | 12 | 77 | 414.73 | 14% |
-| Total |  |  | 2,999.92 | 100% |
+| Existing lines (section 11) | 69 | 1,536 | 2,889.76 | 72% |
+| Owner priority list (section 15) | 22 | 159 | 694.97 | 17% |
+| Picture products not otherwise funded (section 14) | 12 | 77 | 414.73 | 10% |
+| Total |  |  | 3,999.46 | 100% |
 
 By supplier (existing lines):
 
 | Supplier | Lines | Units | USD |
 |---|---|---|---|
-| SAMS CLUB | 20 | 514 | 903.88 |
-| DOLLAR TREE | 21 | 372 | 585.36 |
-| Burlington | 6 | 29 | 203.64 |
-| Unassigned (supplier to be chosen) | 9 | 50 | 147.62 |
-| AMAZON US | 2 | 12 | 41.70 |
-| Walmart | 1 | 4 | 5.00 |
-| AAA WHOLESALE | 2 | 10 | 3.02 |
+| SAMS CLUB | 21 | 783 | 1,216.29 |
+| DOLLAR TREE | 26 | 610 | 959.02 |
+| Burlington | 7 | 55 | 398.64 |
+| Unassigned (supplier to be chosen) | 9 | 52 | 220.47 |
+| AMAZON US | 2 | 18 | 82.02 |
+| Walmart | 2 | 6 | 9.96 |
+| AAA WHOLESALE | 2 | 12 | 3.36 |
 
 By category (existing lines):
 
 | Category | Lines | Units | USD |
 |---|---|---|---|
-| Oral Care | 19 | 424 | 1,094.46 |
-| Body & Bath | 14 | 138 | 345.63 |
-| Health & Pharmacy | 7 | 60 | 163.65 |
-| Food & Beverages | 13 | 285 | 100.33 |
+| Oral Care | 22 | 713 | 1,810.11 |
+| Body & Bath | 16 | 220 | 474.37 |
+| Health & Pharmacy | 8 | 77 | 257.14 |
+| Food & Beverages | 15 | 433 | 128.24 |
 | Hair Care | 4 | 60 | 94.20 |
-| Home & Household | 2 | 11 | 42.65 |
+| Home & Household | 2 | 20 | 76.40 |
 | Phone & Electronics | 1 | 3 | 30.00 |
 | Baby & Kids | 1 | 10 | 19.30 |
 
@@ -551,26 +552,27 @@ By priority (existing lines):
 
 | Priority | Lines | Units | USD |
 |---|---|---|---|
-| URGENT | 56 | 838 | 1,551.81 |
-| HIGH | 3 | 148 | 331.84 |
-| MEDIUM | 2 | 5 | 6.57 |
+| URGENT | 57 | 1,235 | 2,368.40 |
+| HIGH | 8 | 282 | 490.99 |
+| MEDIUM | 4 | 19 | 30.37 |
 
-The allocation is deliberately wide: 61 lines rather than the 35 of the provisional list, because shelf completeness for the website was the stated objective and because the two Colgate lines no longer need 1,260 USD between them. If the budget must be cut, cut from the bottom of section 15 (sports nutrition, perfume, mass gainer, 145 USD) and from the one-slice lines marked "reprice" in section 11 before touching any URGENT Dollar Tree or Burlington line.
+The allocation is deliberately wide: 69 lines rather than the 35 of the provisional list, because shelf completeness for the website was the stated objective and because the two Colgate lines no longer need 1,260 USD between them. If the budget must be cut, cut from the bottom of section 15 (sports nutrition, perfume, mass gainer, 145 USD) and from the one-slice lines marked "reprice" in section 11 before touching any URGENT Dollar Tree or Burlington line.
 
 ## 13. Supplier shopping lists
 
 Each list is in descending order of value. Quantities are units as sold in the store; convert to packs at the shelf (Sam's 5-pack toothpaste, Dollar Tree case of 12 or 24, Burlington single units). Lines from the envelope (sections 14 and 15) are appended to the relevant supplier.
 
-### SAMS CLUB — 20 lines, 514 units, 903.88 USD
+### SAMS CLUB — 21 lines, 783 units, 1,216.29 USD
 
 | SKU | Product | Buy | Unit cost USD | Line USD | Priority | Note |
 |---|---|---|---|---|---|---|
+| 10005 | COLGATE ANTICAVITY TOOTHPASTE 226 GR | 226 | 2.25 | 508.50 | URGENT |  |
 | 10043 | Colgate MaxFresh Toothpaste Mini Breath Strips, Cool Mi | 91 | 3.40 | 309.40 | HIGH | sold at cost at 150 MRU; buy ONLY if repriced to 2 |
-| 10005 | COLGATE ANTICAVITY TOOTHPASTE 226 GR | 113 | 2.25 | 254.25 | URGENT |  |
+| 10349 | Disposable Food Gloves, 500 ct. | 18 | 3.75 | 67.50 | URGENT |  |
 | 10141 | Olay Ultra Moisture Renewal Blend Body Wash 1.03L 35 fl | 4 | 10.00 | 40.00 | URGENT | landed margin 12%: reprice |
-| 10349 | Disposable Food Gloves, 500 ct. | 9 | 3.75 | 33.75 | URGENT |  |
 | 10325 | Dove Men Care Body and Face Wash Extra Fresh 887 ML  30 | 3 | 10.00 | 30.00 | URGENT |  |
 | 10157 | Crest Complete Scope Outlast Ultra Toothpaste 63 oz | 9 | 2.92 | 26.28 | URGENT | landed margin 14%: reprice |
+| 10546 | SOUR PATCH KIDS and SWEDISH FISH CANDY, FUN SIZE | 214 | 0.12 | 25.68 | URGENT |  |
 | 10140 | Secret Invisible Antiperspirant and Deodorant Powder Fr | 7 | 3.38 | 23.66 | URGENT |  |
 | 10212 | Degree for Men Advanced Protection Antiperspirant, | 6 | 3.75 | 22.50 | URGENT |  |
 | 10022 | Gillette Cool Wave Clear Gel Men's Antiperspirant | 5 | 4.25 | 21.25 | URGENT | landed margin 6%: reprice |
@@ -579,12 +581,12 @@ Each list is in descending order of value. Quantities are units as sold in the s
 | 10336 | Colgate total whitennig 6oz | 5 | 4.00 | 20.00 | URGENT | landed margin 12%: reprice |
 | 10382 | Huggies Baby Wipes Natural Care | 10 | 1.93 | 19.30 | URGENT |  |
 | 10568 | BODYARMOR Sports Drink | 17 | 0.83 | 14.11 | URGENT |  |
-| 10546 | SOUR PATCH KIDS and SWEDISH FISH CANDY, FUN SIZE | 107 | 0.12 | 12.84 | URGENT |  |
+| 10685 | Wise Chips Variety | 31 | 0.35 | 10.85 | HIGH |  |
 | 10748 | Sparkling Ice LIFE SAVERS Variety Pack, 17 fl. oz 502ml | 10 | 0.93 | 9.30 | URGENT |  |
 | 10029 | Commercial Bath Towels, White, 137cmX71cm (28" x 54") | 2 | 4.45 | 8.90 | URGENT | landed margin 2%: reprice |
 | 10204 | Dove Beauty Bar Soap, Original White, 3.75 oz. | 5 | 1.45 | 7.25 | URGENT | landed margin 9%: reprice |
 | 10245 | Poland Spring 100% Natural Spring Water  500ML 16.9 FL  | 23 | 0.23 | 5.29 | URGENT |  |
-| 10431 | Kool-Aid Jammers | 45 | 0.08 | 3.60 | HIGH |  |
+| 10431 | Kool-Aid Jammers | 54 | 0.08 | 4.32 | HIGH |  |
 
 From the envelope (sections 14–15), 935.64 USD:
 
@@ -618,13 +620,15 @@ From the envelope (sections 14–15), 935.64 USD:
 | 10534 | Dove Body Wash Refresh (set B image 13) | 4 | 8.43 | 33.72 | Loyverse cost |
 | (new) | Member's Mark Disinfecting Wipes 4-pack (set B image 14 | 2 | 16.00 | 32.00 | estimate: Sam's Club 4 x 312 |
 
-### DOLLAR TREE — 21 lines, 372 units, 585.36 USD
+### DOLLAR TREE — 26 lines, 610 units, 959.02 USD
 
 | SKU | Product | Buy | Unit cost USD | Line USD | Priority | Note |
 |---|---|---|---|---|---|---|
-| 203002 | Colgate 2-in-1 Whitening Toothpaste Gel and Mouthwash,  | 60 | 1.57 | 94.20 | URGENT |  |
-| 367736 | Arm & Hammer Essentials Deodorant Towelettes, 30 ct | 36 | 1.57 | 56.52 | URGENT |  |
-| 366190 | Grin Kiddo Berry Awesome Flossers, 40-ct. | 36 | 1.57 | 56.52 | URGENT |  |
+| 203002 | Colgate 2-in-1 Whitening Toothpaste Gel and Mouthwash,  | 120 | 1.57 | 188.40 | URGENT |  |
+| 367736 | Arm & Hammer Essentials Deodorant Towelettes, 30 ct | 72 | 1.57 | 113.04 | URGENT |  |
+| 366190 | Grin Kiddo Berry Awesome Flossers, 40-ct. | 72 | 1.57 | 113.04 | URGENT |  |
+| 395517 | Crest Scope Original Mouthwash 250ML | 36 | 1.57 | 56.52 | HIGH |  |
+| 878616 | Lady Speed Stick Invisible Dry Shower Fresh Deodorant a | 34 | 1.57 | 53.38 | HIGH |  |
 | 358527 | PROSILK SHAMPOO MOROCCAN COCONUT 32FLOZ 946ML | 24 | 1.57 | 37.68 | URGENT |  |
 | 240096 | Colgate Baking Soda and Peroxide Whitening Toothpaste,  | 24 | 1.57 | 37.68 | URGENT |  |
 | 425723 | SMYL CHARCOAL ECO FLOSSER 50CT | 12 | 1.68 | 20.16 | URGENT |  |
@@ -635,11 +639,14 @@ From the envelope (sections 14–15), 935.64 USD:
 | 358531 | PROSILK SHAMPOO SHEA BUTTER AND COCONUT 32FLOZ 946ML | 12 | 1.57 | 18.84 | URGENT |  |
 | 333613 | ANTACID CALCIUM CARBONATE 55 CHEW TABLETS 500G | 12 | 1.57 | 18.84 | URGENT |  |
 | 388718 | Delta Home Hand Soap WATER MELON BASIL 16OOZ 473ml | 12 | 1.57 | 18.84 | URGENT |  |
+| 420561 | Crest Scope Original Mouthwash 250ML Blue | 12 | 1.57 | 18.84 | MEDIUM |  |
 | 319863 | Swan 70% Isopropyl Alcohol, 16-oz. 473 ML | 12 | 1.57 | 18.84 | URGENT |  |
 | 10586 | Xtracare Antibacterial Hand Sanitizer Lavend Scented, 2 | 12 | 1.57 | 18.84 | URGENT |  |
 | 10435 | Swan MULTI-ACTION Mouthwash, Tasty Mint 16.9-oz. Bottle | 12 | 1.57 | 18.84 | URGENT |  |
 | 379595 | Power Stick Brazilian Mist Body Spray for Her, 3.5 oz. | 12 | 1.57 | 18.84 | URGENT |  |
 | 334185 | April Bath & Shower Coconut Infused Exfoliating Bath Mi | 12 | 1.57 | 18.84 | URGENT |  |
+| 114901 | Advil 200-mg. Ibuprofen Tablets, 6-ct. Boxes | 12 | 1.57 | 18.84 | HIGH |  |
+| 357951 | Power Stick Cool Blast Body Spray, 3.5 oz. | 12 | 1.57 | 18.84 | HIGH |  |
 | 251850 | Assured Disposable 5-Blade Razors, 3-pc Pack | 12 | 1.57 | 18.84 | URGENT |  |
 | 333752 | Swan Ice Mint Antiseptic Mouth Rinse, 16.9-oz. Bottles | 12 | 1.57 | 18.84 | URGENT |  |
 | 207665 | April Bath And Shower Natural Bath Sponges | 12 | 1.57 | 18.84 | URGENT |  |
@@ -653,12 +660,13 @@ From the envelope (sections 14–15), 75.36 USD:
 | 10589 | Brush Buddies floss picks (picture 11) | 12 | 1.57 | 18.84 | Loyverse cost (Dollar Tree item) |
 | 10491 | Bebe tongue scrapers (picture 12) | 12 | 1.57 | 18.84 | estimate: Dollar Tree |
 
-### Burlington — 6 lines, 29 units, 203.64 USD
+### Burlington — 7 lines, 55 units, 398.64 USD
 
 | SKU | Product | Buy | Unit cost USD | Line USD | Priority | Note |
 |---|---|---|---|---|---|---|
-| 10597 | Crest Scope One 4-Pack of Clear Mint Antibacterial Spra | 7 | 7.50 | 52.50 | URGENT |  |
-| 10595 | Crest Scope One 4-Pack of PEPPERMint Breath Mist Sprays | 7 | 7.50 | 52.50 | URGENT |  |
+| 10597 | Crest Scope One 4-Pack of Clear Mint Antibacterial Spra | 14 | 7.50 | 105.00 | URGENT |  |
+| 10595 | Crest Scope One 4-Pack of PEPPERMint Breath Mist Sprays | 14 | 7.50 | 105.00 | URGENT |  |
+| 10347 | Crest Scope One 4-Pack of Original Mint Breath Mist Spr | 12 | 7.50 | 90.00 | URGENT |  |
 | 10532 | Crest Scope One 4-Pack of CINNAMINT Breath Mist Sprays  | 6 | 7.50 | 45.00 | URGENT |  |
 | 10614 | GRIFFIN 60W CAR CHARGER WITH DUAL USB-C PORTS | 3 | 10.00 | 30.00 | URGENT |  |
 | 10598 | Oral-B Cavity Defense 4 pack Tootbruches with Charcoal  | 3 | 5.00 | 15.00 | URGENT |  |
@@ -671,25 +679,25 @@ From the envelope (sections 14–15), 55.00 USD:
 | (new) | Perfume | 1 | 25.00 | 25.00 | estimate (Burlington/Ross) |
 | 10715 | Crest Pro-Health One 3-pack (set B image 16) | 4 | 7.50 | 30.00 | Loyverse cost |
 
-### Unassigned (supplier to be chosen) — 9 lines, 50 units, 147.62 USD
+### Unassigned (supplier to be chosen) — 9 lines, 52 units, 220.47 USD
 
 | SKU | Product | Buy | Unit cost USD | Line USD | Priority | Note |
 |---|---|---|---|---|---|---|
-| 10174 | One A Day Men's Multivitamin, Supplement Tablet 200 cou | 5 | 14.93 | 74.65 | URGENT |  |
+| 10174 | One A Day Men's Multivitamin, Supplement Tablet 200 cou | 10 | 14.93 | 149.30 | URGENT |  |
 | 10158 | Degree Men Dry Protection Antiperspirant Cool Rush 2.7  | 9 | 3.25 | 29.25 | URGENT |  |
 | 10640 | Bragg Organic Raw Unfiltered Apple Cider Vinegar 64 flo | 1 | 12.50 | 12.50 | URGENT | landed margin 8%: reprice |
 | 10011 | EQUAL Original سعرات حرارية، 100 قطعة | 7 | 1.50 | 10.50 | URGENT |  |
 | 10165 | FIREFLY 3 PK TOOTHBRUSHES GARFIELD | 5 | 1.57 | 7.85 | URGENT |  |
 | 10167 | FIREFLY 3 PK TOOTHBRUSHES MARVEL AVENGERS | 3 | 1.57 | 4.71 | URGENT |  |
-| 10237 | Sinkist orange | 6 | 0.60 | 3.60 | URGENT |  |
 | 10287 | Hershey's  Chocolate candy Miniatures Zero Sugar 10gr | 13 | 0.23 | 2.99 | URGENT | landed margin 1%: reprice |
+| 10237 | Sinkist orange | 3 | 0.60 | 1.80 | URGENT |  |
 | 10147 | FIREFLY 3 PK TOOTHBRUSHES MY LITTLE PONY | 1 | 1.57 | 1.57 | MEDIUM |  |
 
-### AMAZON US — 2 lines, 12 units, 41.70 USD
+### AMAZON US — 2 lines, 18 units, 82.02 USD
 
 | SKU | Product | Buy | Unit cost USD | Line USD | Priority | Note |
 |---|---|---|---|---|---|---|
-| 10776 | Listerine Pocket Paks Breath Strips, Cool Mint, 24-Stri | 6 | 6.72 | 40.32 | URGENT |  |
+| 10776 | Listerine Pocket Paks Breath Strips, Cool Mint, 24-Stri | 12 | 6.72 | 80.64 | URGENT |  |
 | 10045 | Hershey's special Dark Chocolate Miniatures Zero Sugar1 | 6 | 0.23 | 1.38 | URGENT | landed margin 1%: reprice |
 
 From the envelope (sections 14–15), 43.70 USD:
@@ -698,18 +706,19 @@ From the envelope (sections 14–15), 43.70 USD:
 |---|---|---|---|---|---|
 | 10293 | One A Day Women's | 2 | 21.85 | 43.70 | Loyverse cost |
 
-### Walmart — 1 lines, 4 units, 5.00 USD
+### Walmart — 2 lines, 6 units, 9.96 USD
 
 | SKU | Product | Buy | Unit cost USD | Line USD | Priority | Note |
 |---|---|---|---|---|---|---|
 | 10778 | Equate 3% Hydrogen Peroxide, 32 fl oz 946ml | 4 | 1.25 | 5.00 | MEDIUM |  |
+| 10756 | Great Value Creamy Peanut Butter, 454gr 1LB | 2 | 2.48 | 4.96 | MEDIUM |  |
 
-### AAA WHOLESALE — 2 lines, 10 units, 3.02 USD
+### AAA WHOLESALE — 2 lines, 12 units, 3.36 USD
 
 | SKU | Product | Buy | Unit cost USD | Line USD | Priority | Note |
 |---|---|---|---|---|---|---|
 | 10229 | SNICKERS 50g | 4 | 0.50 | 2.00 | URGENT |  |
-| 10060 | SUMTHIN' SWEET APPLE FRUIT SLICE POPS | 6 | 0.17 | 1.02 | URGENT |  |
+| 10060 | SUMTHIN' SWEET APPLE FRUIT SLICE POPS | 8 | 0.17 | 1.36 | URGENT |  |
 
 The "Unassigned" block holds lines that sell but have no supplier in Loyverse (Degree Cool Rush, One A Day Men's, Firefly toothbrushes, Equal 100-ct, Sunkist, Hershey's zero sugar). Degree and One A Day are Sam's Club or Walmart lines; Firefly is Dollar Tree; Equal 100-ct is Sam's. Record the supplier at receipt.
 
@@ -941,4 +950,4 @@ After the purchase:
 
 ---
 
-Generated 2026-09-07 08:45 UTC from 1466 receipts, 946 Loyverse items and 929 website products. Model files: `data/americas-stores/forecast.csv` (all lines), `envelope.json` (priority list and pictures), `master.csv` (raw join).
+Generated 2026-09-07 08:56 UTC from 1466 receipts, 946 Loyverse items and 929 website products. Model files: `data/americas-stores/forecast.csv` (all lines), `envelope.json` (priority list and pictures), `master.csv` (raw join).

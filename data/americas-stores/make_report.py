@@ -63,7 +63,7 @@ w("All money is shown in Mauritanian ouguiya (MRU) as recorded in Loyverse and i
 
 # 1
 w("## 1. Decision summary\n")
-w(f"The PITTSBURGH cut-off has passed for store goods; the owner confirmed on 7 September that this purchase loads on the following vessel, which at the observed two-week cadence lands in Nouakchott about 19 October 2026 (42 days out). The budget is 3,000 USD of goods, with freight and duty of about 10 percent paid on top (about 300 USD). The recommendation is to spend **{u(SM['existing_spent'])} USD on {SM['lines']} existing lines ({n(SM['units'])} units)** whose stock will not last until the purchase after this one lands (about 16 November) plus three weeks of safety, and **{u(SM['envelope'])} USD on the owner's priority list and the picture products** ({u(SM['env_priority'])} USD priority list, {u(SM['env_pictures'])} USD pictures). Total {u(SM['total'])} USD. The purchase is split across Sam's Club ({u(sum(x['fund_usd'] for x in sup.get('SAMS CLUB', [])))} USD), Dollar Tree ({u(sum(x['fund_usd'] for x in sup.get('DOLLAR TREE', [])))} USD) and Burlington ({u(sum(x['fund_usd'] for x in sup.get('Burlington', [])))} USD), with the balance on lines whose supplier is not recorded.\n")
+w(f"The PITTSBURGH cut-off has passed for store goods; the owner confirmed on 7 September that this purchase loads on the following vessel, which at the observed two-week cadence lands in Nouakchott about 19 October 2026 (42 days out). The budget is 4,000 USD of goods (raised from 3,000 on 7 September), with freight and duty of about 10 percent paid on top (about 400 USD). The recommendation is to spend **{u(SM['existing_spent'])} USD on {SM['lines']} existing lines ({n(SM['units'])} units)** whose stock will not last until the purchase after this one lands (about 16 November) plus three weeks of safety, and **{u(SM['envelope'])} USD on the owner's priority list and the picture products** ({u(SM['env_priority'])} USD priority list, {u(SM['env_pictures'])} USD pictures). Total {u(SM['total'])} USD. The purchase is split across Sam's Club ({u(sum(x['fund_usd'] for x in sup.get('SAMS CLUB', [])))} USD), Dollar Tree ({u(sum(x['fund_usd'] for x in sup.get('DOLLAR TREE', [])))} USD) and Burlington ({u(sum(x['fund_usd'] for x in sup.get('Burlington', [])))} USD), with the balance on lines whose supplier is not recorded.\n")
 w("Five decisions matter more than any single line item:\n")
 w(f"1. **Do not restock Colgate MaxFresh 206 g beyond a half-order.** There are 343 tubes in stock (53 days of cover) and at 150 MRU the line earns {S['10043']['margin']*100:.0f} percent after the 10 percent landing cost: the number one unit seller is sold at cost. It is funded at {S['10043']['fund_qty']} units, a two-week slice, on one condition: the retail price moves to 200 MRU before the order is placed. If the price stays at 150 MRU, do not buy it; the 343 tubes last until about 30 October and the following purchase can restock it.")
 w(f"2. **Colgate Anticavity 226 g is the real priority and will be empty before this purchase lands.** 126 in stock against 28 a week; it runs out around 8 October, eleven days before the vessel arrives. {S['10005']['fund_qty']} units are funded; the only way to avoid the gap is to buy at Sam's Club immediately and put the cases on PITTSBURGH if the warehouse can still take them, or to accept the eleven days.")
@@ -91,7 +91,7 @@ w(tbl(['Assumption', 'Value', 'Reason'], [
     ['Landed cost', 'goods cost × 1.10', 'owner: freight and duty are 10 percent of goods value'],
     ['Urgency', 'URGENT = stock + SELETAR incoming runs out before 19 Oct; HIGH = before 16 Nov; MEDIUM = before 7 Dec', '—'],
     ['Exchange rate', '40 MRU per USD', 'Loyverse costs are in MRU'],
-    ['Budget', '3,000 USD of goods; freight and duty are paid separately', 'confirmed by the owner, 7 September'],
+    ['Budget', '4,000 USD of goods; freight and duty are paid separately', 'confirmed by the owner, 7 September (raised from 3,000)'],
     ['Wholesale lines excluded', 'Equal 1000-ct, Splenda 1000-ct and Stevia 500-ct, purified water (two SKUs), paper towels', 'bulk stock (3,775 bottles of water, 860 rolls) is not store demand'],
     ['Generic "Article" line excluded', 'SKU 10224', '194 units and 39,500 MRU in 60 days with no product identity'],
     ['Secret deodorant cost', '135 MRU (June export)', 'Loyverse now shows 43.5 MRU, which is not a Sam\'s Club price'],
@@ -183,9 +183,9 @@ w("")
 # 12
 w("## 12. Budget allocation\n")
 w(tbl(['Block', 'Lines', 'Units', 'USD', 'Share'], [
-    ['Existing lines (section 11)', SM['lines'], n(SM['units']), u(SM['existing_spent']), f"{100*SM['existing_spent']/3000:.0f}%"],
-    ['Owner priority list (section 15)', sum(1 for e in env_p if e['usd']), n(sum(e['qty'] for e in env_p if e['usd'])), u(SM['env_priority']), f"{100*SM['env_priority']/3000:.0f}%"],
-    ['Picture products not otherwise funded (section 14)', sum(1 for e in env_x if e['usd']), n(sum(e['qty'] for e in env_x if e['usd'])), u(SM['env_pictures']), f"{100*SM['env_pictures']/3000:.0f}%"],
+    ['Existing lines (section 11)', SM['lines'], n(SM['units']), u(SM['existing_spent']), f"{100*SM['existing_spent']/SM['budget']:.0f}%"],
+    ['Owner priority list (section 15)', sum(1 for e in env_p if e['usd']), n(sum(e['qty'] for e in env_p if e['usd'])), u(SM['env_priority']), f"{100*SM['env_priority']/SM['budget']:.0f}%"],
+    ['Picture products not otherwise funded (section 14)', sum(1 for e in env_x if e['usd']), n(sum(e['qty'] for e in env_x if e['usd'])), u(SM['env_pictures']), f"{100*SM['env_pictures']/SM['budget']:.0f}%"],
     ['Total', '', '', u(SM['total']), '100%'],
 ]))
 w("\nBy supplier (existing lines):\n")
