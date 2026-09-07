@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
-"""Demand forecast, need and budget allocation for the MAERSK PITTSBURGH purchase (7 Sep 2026).
+"""Demand forecast, need and budget allocation for the store purchase loading on the vessel after MAERSK PITTSBURGH (7 Sep 2026).
 Inputs: master.json (Loyverse + WooCommerce join), incoming_seletar.csv. Outputs: forecast.json / forecast.csv / envelope.json."""
 import json, csv, math, os, collections, datetime as dt
 D = os.path.dirname(os.path.abspath(__file__))
 R = json.load(open(f'{D}/master.json'))
 FX = 40.0                 # MRU per USD (assumption)
-H_PITT = 28               # days until PITTSBURGH arrives (5 Oct)
-H_COVER = 77              # cover through ~23 Nov (next purchase lands ~2 Nov + 21 d safety)
+H_PITT = 42               # days until this purchase lands: the vessel after PITTSBURGH, ETA ~19 Oct (owner, 7 Sep)
+H_NEXT = 70               # the purchase after this one lands ~16 Nov (4-week purchasing cadence)
+H_COVER = 91              # cover through ~7 Dec: H_NEXT + 21 days safety stock (assumption; owner has not set a figure)
+LANDED = 1.10             # freight + duty = 10 percent of goods value (owner, 7 Sep)
 BUDGET = 3000.0
 FULL_DAYS = 127           # 4 May - 7 Sep receipts available
 F0 = dt.date(2026, 5, 4)
@@ -44,15 +46,16 @@ for r in R:
     days_cover = round(cover / rate) if rate > 0 else (9999 if cover > 0 else 0)
     if rate == 0: pr = 'NONE'
     elif cover < rate * H_PITT: pr = 'URGENT'
-    elif cover < rate * 56: pr = 'HIGH'
+    elif cover < rate * H_NEXT: pr = 'HIGH'
     elif need > 0: pr = 'MEDIUM'
     else: pr = 'OK'
     cost_mru = COST_OVERRIDE.get(r['sku'], r['cost_mru'])
     cost_usd = round(cost_mru / FX, 2) if cost_mru else None
     price = r['woo_price'] if r['woo_price'] != '' else r['price_mru']     # website price is what the customer sees
-    margin = (price - cost_mru) / price if price and cost_mru else None
+    margin = (price - cost_mru * LANDED) / price if price and cost_mru else None      # landed margin
+    gross = (price - cost_mru) / price if price and cost_mru else None
     rows.append(dict(r, stock=stock, rate=round(rate, 4), rate_basis=basis, weekly=round(rate * 7, 1), incoming=incoming, need=need, days_cover=days_cover,
-                     priority=pr, cost_mru_used=cost_mru, cost_usd=cost_usd, sell_price=price, margin=round(margin, 3) if margin is not None else None,
+                     priority=pr, cost_mru_used=cost_mru, cost_usd=cost_usd, landed_usd=round(cost_usd * LANDED, 2) if cost_usd else None, sell_price=price, margin=round(margin, 3) if margin is not None else None, gross_margin=round(gross, 3) if gross is not None else None,
                      wholesale=r['sku'] in WHOLESALE, fund_qty=0, fund_usd=0.0, note=''))
 
 store = [x for x in rows if not x['wholesale']]
@@ -128,9 +131,9 @@ PICTURES_B = [
     (9, 'Crest + Scope Whitening, Minty Fresh Striped', None, 'SCREENSHOT PRODUCT — MATCH NOT CONFIRMED (no Loyverse SKU)', 'new line: 10 from the envelope (est. 3.40 USD); on the priority list'),
     (10, 'Crest 3D White 93 g', '10044', 'matched by name', 'priority list: 12 from the envelope'),
     (11, 'Vehicle management screen: 2016 Toyota RAV4, VIN JTMRJREVXGD025715, lot 61744836, Savannah GA, Afimex Logistics', None, 'not a store product', 'Afimex Logistics vehicle record; excluded from the purchasing analysis'),
-    (12, 'Dove Men+Care 2-in-1 Shampoo & Conditioner Fresh Clean 1.18 L (600 MRU)', '10058', 'matched by name and size', '0 in stock, 1 sold since May, 8 percent margin at 600: 3 from the envelope; reprice to 700'),
-    (13, 'Dove Body Wash Refresh, cucumber & green tea (400 MRU)', '10534', 'matched by name; duplicate of 10019 "Dove Body Wash Refreshing 905 ml"', '0 in stock, 16 percent margin: 4 from the envelope; merge with 10019'),
-    (14, "Member's Mark Disinfecting Wipes 4 × 312 (600 MRU)", None, 'SCREENSHOT PRODUCT — MATCH NOT CONFIRMED (Loyverse has single 78-ct canisters 10076/10077/10031 at 200 MRU; no 4-pack SKU)', '2 packs from the envelope (est. 16 USD each). At 600 MRU the 4-pack sells below its 640 MRU cost: sell as four singles at 250 or reprice to 900'),
+    (12, 'Dove Men+Care 2-in-1 Shampoo & Conditioner Fresh Clean 1.18 L (600 MRU)', '10058', 'matched by name and size', '0 in stock, 1 sold since May, landed margin below zero at 600: 3 from the envelope; reprice to 750'),
+    (13, 'Dove Body Wash Refresh, cucumber & green tea (400 MRU)', '10534', 'matched by name; duplicate of 10019 "Dove Body Wash Refreshing 905 ml"', '0 in stock, 7 percent landed margin: 4 from the envelope; merge with 10019 and reprice to 500'),
+    (14, "Member's Mark Disinfecting Wipes 4 × 312 (600 MRU)", None, 'SCREENSHOT PRODUCT — MATCH NOT CONFIRMED (Loyverse has single 78-ct canisters 10076/10077/10031 at 200 MRU; no 4-pack SKU)', '2 packs from the envelope (est. 16 USD each). At 600 MRU the 4-pack sells below its 700 MRU landed cost: sell as four singles at 250 or reprice to 900'),
     (15, 'Degree Men Dry Protection Cool Rush 2.7 oz (200 MRU)', '10158', 'matched by name and size', 'main list: 9 funded'),
     (16, 'Crest Scope One 4-pack Peppermint breath mist (400 MRU) and Crest Pro-Health One 3-pack Clean Mint (400 MRU)', '10595', 'both matched by name (10595, 10715)', 'Scope One Peppermint: 7 funded in the main list. Pro-Health One 10715: 0 in stock, 11 sold since May: 4 from the envelope'),
 ]
@@ -152,12 +155,15 @@ for x in store:
     notes = []
     if x['need'] > 0 and not x['cost_usd']: notes.append('no cost in Loyverse: cannot budget')
     if x['sku'] in HOLD: notes.append(HOLD[x['sku']])
-    if x['margin'] is not None and x['margin'] < 0: notes.append(f'cost {x["cost_mru_used"]} > price {x["sell_price"]:.0f} MRU: fix cost/price before reorder')
-    elif x['margin'] is not None and x['margin'] < 0.15: notes.append(f'margin {x["margin"]*100:.0f}%: reprice')
-    if x['need'] > 0 and x['cost_usd'] and x['rate'] < MIN_RATE and 'rank60' not in x: notes.append('slow line (<6 units per 77 d): not funded')
+    if x['margin'] is not None and x['margin'] < 0: notes.append(f'landed cost {x["cost_mru_used"]*LANDED:.0f} > price {x["sell_price"]:.0f} MRU: fix cost/price before reorder')
+    elif x['margin'] is not None and x['margin'] < 0.15: notes.append(f'landed margin {x["margin"]*100:.0f}%: reprice')
+    if x['need'] > 0 and x['cost_usd'] and x['rate'] < MIN_RATE and 'rank60' not in x: notes.append(f'slow line (<6 units per {H_COVER} d): not funded')
     x['note'] = '; '.join(notes)
 cand = [x for x in store if x['need'] > 0 and x['cost_usd'] and x['sku'] not in HOLD and (x['margin'] is None or x['margin'] >= 0) and (x['rate'] >= MIN_RATE or 'rank60' in x)]
-cand.sort(key=lambda x: (order[x['priority']], -x['r60']))
+FLAGSHIP = {'10043'}   # number-one unit seller: funded first, one 14-day slice, conditional on repricing to 200 MRU
+cand.sort(key=lambda x: (0 if x['sku'] in FLAGSHIP else 1, order[x['priority']], -x['r60']))
+for x in cand:
+    if x['sku'] in FLAGSHIP: x['note'] = 'sold at cost at 150 MRU; buy ONLY if repriced to 200 MRU before ordering'
 budget = round(BUDGET - NEW_ENV, 2); spent = 0.0
 for x in cand: x['remaining'] = x['need']
 for tier in range(8):
@@ -170,11 +176,11 @@ for tier in range(8):
         c = sl * x['cost_usd']
         if spent + c > budget: continue
         x['fund_qty'] += sl; x['fund_usd'] = round(x['fund_qty'] * x['cost_usd'], 2); x['remaining'] -= sl; spent += c
-summary = dict(budget=BUDGET, envelope=NEW_ENV, env_priority=env_priority, env_pictures=env_pictures, existing_budget=budget, existing_spent=round(spent, 2),
+summary = dict(h_arrive=H_PITT, h_next=H_NEXT, h_cover=H_COVER, landed=LANDED, budget=BUDGET, envelope=NEW_ENV, env_priority=env_priority, env_pictures=env_pictures, existing_budget=budget, existing_spent=round(spent, 2),
                lines=sum(1 for x in cand if x['fund_qty']), units=sum(x['fund_qty'] for x in cand), total=round(spent + NEW_ENV, 2), unallocated=round(BUDGET - spent - NEW_ENV, 2))
 json.dump(rows, open(f'{D}/forecast.json', 'w'), indent=1, ensure_ascii=False)
 json.dump(summary, open(f'{D}/forecast_summary.json', 'w'), indent=1)
-keys = ['rank60', 'sku', 'name', 'supplier', 'woo_parent', 'woo_sub', 'stock', 'incoming', 'u60', 'uall', 'rate_basis', 'weekly', 'days_cover', 'need', 'priority', 'cost_mru_used', 'cost_usd', 'sell_price', 'margin', 'fund_qty', 'fund_usd', 'note', 'expiry_tag', 'last_sale']
+keys = ['rank60', 'sku', 'name', 'supplier', 'woo_parent', 'woo_sub', 'stock', 'incoming', 'u60', 'uall', 'rate_basis', 'weekly', 'days_cover', 'need', 'priority', 'cost_mru_used', 'cost_usd', 'landed_usd', 'sell_price', 'gross_margin', 'margin', 'fund_qty', 'fund_usd', 'note', 'expiry_tag', 'last_sale']
 with open(f'{D}/forecast.csv', 'w', newline='') as f:
     w = csv.DictWriter(f, fieldnames=keys, delimiter='|', extrasaction='ignore'); w.writeheader()
     for x in sorted(rows, key=lambda x: (x.get('rank60', 999), -x['u60'])): w.writerow({k: x.get(k, '') for k in keys})
