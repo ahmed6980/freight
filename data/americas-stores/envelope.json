@@ -223,16 +223,16 @@
   },
   {
    "label": "Vitamin D",
-   "sku": "843231",
-   "name": "Nature Made Vitamin D3 2000 IU (50 mcg) Bone & Immune Sup 220 CT",
-   "stock": 21,
+   "sku": "10518",
+   "name": "Member's mark Vitamin D3",
+   "stock": 0,
    "u60": 0,
-   "uall": 1,
-   "qty": 0,
+   "uall": 0,
+   "qty": 2,
    "usd_each": 12.5,
-   "usd": 0.0,
+   "usd": 25.0,
    "cost_source": "Loyverse cost",
-   "note": "DO NOT BUY: 21 Nature Made D3 in stock, 1 sold since May; 10 People's Choice D3 also in stock"
+   "note": "owner priority; note 21 Nature Made D3 (843231) and 10 People's Choice D3 in stock with 1 sale since May"
   },
   {
    "label": "Cheez-It / Goldfish",
@@ -275,16 +275,16 @@
   },
   {
    "label": "Vaseline 250 ml",
-   "sku": "10178",
-   "name": "Vaseline BlueSeal Nourishing Skin Jelly 1.7oz (50ml) Jar with Vi",
-   "stock": 58,
-   "u60": 0,
-   "uall": 3,
-   "qty": 0,
-   "usd_each": 1.8,
-   "usd": 0.0,
-   "cost_source": "Loyverse cost",
-   "note": "DO NOT BUY: 191 Vaseline jelly jars (10178/10179) in stock, 0 sold in 60 days"
+   "sku": "(new)",
+   "name": "",
+   "stock": null,
+   "u60": null,
+   "uall": null,
+   "qty": 6,
+   "usd_each": 3.5,
+   "usd": 21.0,
+   "cost_source": "estimate: Sam's/Walmart 250 ml",
+   "note": "owner priority; new size, create SKU; 191 small jars (10178/10179) in stock, 0 sold in 60 days"
   },
   {
    "label": "Perfume",
@@ -473,7 +473,7 @@
    "note": "Colgate Zig Zag toothbrush (picture 15)"
   }
  ],
- "env_priority": 648.97,
+ "env_priority": 694.97,
  "env_pictures": 106.41,
- "env_total": 755.38
+ "env_total": 801.38
 }

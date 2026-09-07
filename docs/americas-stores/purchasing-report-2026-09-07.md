@@ -6,7 +6,7 @@ All money is shown in Mauritanian ouguiya (MRU) as recorded in Loyverse and in U
 
 ## 1. Decision summary
 
-The MAERSK PITTSBURGH 636E (booking 275717176, ETA Nouakchott 5 October 2026) can carry a store purchase of 3,000 USD. The recommendation is to spend **2,244.56 USD on 66 existing lines (1,134 units)** whose stock will not last until the next sailing after PITTSBURGH, and **755.38 USD on the owner's priority list and the picture products** (648.97 USD priority list, 106.41 USD pictures). Total 2,999.94 USD. The purchase is split across Sam's Club (1,124.13 USD), Dollar Tree (676.42 USD) and Burlington (263.64 USD), with the balance on lines whose supplier is not recorded.
+The MAERSK PITTSBURGH 636E (booking 275717176, ETA Nouakchott 5 October 2026) can carry a store purchase of 3,000 USD. The recommendation is to spend **2,198.23 USD on 65 existing lines (1,100 units)** whose stock will not last until the next sailing after PITTSBURGH, and **801.38 USD on the owner's priority list and the picture products** (694.97 USD priority list, 106.41 USD pictures). Total 2,999.61 USD. The purchase is split across Sam's Club (1,086.14 USD), Dollar Tree (657.58 USD) and Burlington (263.64 USD), with the balance on lines whose supplier is not recorded.
 
 Five decisions matter more than any single line item:
 
@@ -49,7 +49,7 @@ The inventory is far cleaner than the June export suggested: only three lines ar
 | # | Finding | Evidence | Consequence |
 |---|---|---|---|
 | 1 | Loyverse categories are used as expiry dates | 52 of 56 categories are dates (2024/11 … 9/2029); 570 items carry one, 302 carry none, and only 74 sit in Health, Home, GROCERY or COSMETICS | Category reporting inside Loyverse is impossible; this report uses the website categories instead |
-| 2 | Expiry tags not maintained | 107 in-stock lines carry a tag of 2026/09 or earlier | Set aside at the owner's instruction (7 September): the tags are treated as unmaintained and are not used anywhere in this report |
+| 2 | Stock tagged with a past expiry month | 107 in-stock lines (8,372 units, 404,754 MRU at cost) carry a tag of 2026/09 or earlier, including Colgate MaxFresh 10043 (343 units, 2026/08), Colgate Anticavity 10005 (126, 2026/06), Brush Buddies toothbrush 344227 (105, 2025/11), Canada Dry (94, 2025/07), Scope Outlast mouthwash (49, 2025/11) | Full list in `expiry-check-2026-09-07.md`. Lines that receive new lots regularly probably carry stale tags; single-lot lines are probably expired. Verify on the shelf; the owner requires expiry tags to be read in every future session |
 | 3 | Generic "Article" sales | 194 units / 39,500 MRU in the 60-day window (5.7 percent of revenue), 481 units since May, at prices from 30 to 2,400 MRU | Those sales belong to real products whose stock is not being decremented; cashiers must scan or search, never ring "Article" |
 | 4 | SKU numbers reused for different products | seven June SKUs now name other products: 10592 (Assured 5-blade razors → Hair Chemist Batana trio); 10657 (Excedrin Extra Strength 4 ct → Great Value decaf black tea); 10607 (Power Stick Intensity → Goya Sazón); 10666 (Thera pain relief cream → Great Value French Vanilla cappuccino); 10662 (E-Circuit AAA batteries → Great Value decaf iced tea); 10196 (Halls → Great Value classic roast instant coffee); 10660 (Quality Plus anti-diarrheal → Great Value cold brew iced tea) | History attached to those SKUs is polluted; the Dollar Tree lines now carry their DT item codes, which is the right fix. Never reuse a SKU |
 | 5 | Missing costs | 185 items have no cost; 81 of them have stock or recent sales, including Kirkland minoxidil (top revenue line, 88,500 MRU in 60 days), Equal 500-ct (35,800 MRU), Dr Pepper, Alkaline water, Pepto Bismol | Margin unknown on the top revenue line; these lines cannot be budgeted |
@@ -250,11 +250,11 @@ Categories are the website's nine parent categories; stock and sales are Loyvers
 | Category | SKUs | In stock | Availability | Units on hand | SKUs sold 60 d | Units 60 d | Revenue 60 d MRU | Sold-out lines | Lines needing stock | Funded USD |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Oral Care | 75 | 31 | 41% | 1,773 | 36 | 1266 | 173,318 | 12 | 28 | 1,284.65 |
-| Food & Beverages | 144 | 71 | 49% | 6,654 | 45 | 1198 | 152,898 | 9 | 27 | 103.78 |
+| Food & Beverages | 144 | 71 | 49% | 6,654 | 45 | 1198 | 152,898 | 9 | 27 | 110.04 |
 | Hair Care | 114 | 62 | 54% | 576 | 37 | 168 | 130,440 | 8 | 20 | 94.20 |
-| Body & Bath | 156 | 90 | 57% | 2,400 | 62 | 459 | 75,195 | 13 | 32 | 487.49 |
+| Body & Bath | 156 | 90 | 57% | 2,400 | 62 | 459 | 75,195 | 13 | 32 | 468.65 |
 | Health & Pharmacy | 181 | 95 | 52% | 3,781 | 60 | 369 | 49,280 | 10 | 27 | 178.74 |
-| Home & Household | 76 | 50 | 65% | 1,687 | 38 | 179 | 32,340 | 5 | 15 | 76.40 |
+| Home & Household | 76 | 50 | 65% | 1,687 | 38 | 179 | 32,340 | 5 | 15 | 42.65 |
 | Phone & Electronics | 78 | 47 | 60% | 1,334 | 28 | 41 | 22,225 | 12 | 23 | 0.00 |
 | Face & Makeup | 84 | 42 | 50% | 561 | 17 | 54 | 11,090 | 2 | 6 | 0.00 |
 | Baby & Kids | 21 | 11 | 52% | 25 | 3 | 27 | 4,600 | 0 | 2 | 19.30 |
@@ -267,7 +267,7 @@ Categories are the website's nine parent categories; stock and sales are Loyvers
 | (not on website) | (no subcategory) | 16 | 11 | 68% | 2 | 1,700 | 1 | 2 | 0.00 |
 | Baby & Kids | Baby Care | 10 | 4 | 40% | 7 | 2,600 | 0 | 1 | 0.00 |
 | Baby & Kids | Diapers & Wipes | 11 | 7 | 63% | 20 | 2,000 | 0 | 1 | 19.30 |
-| Body & Bath | Deodorants & Body Sprays | 18 | 8 | 44% | 194 | 26,150 | 6 | 10 | 279.72 |
+| Body & Bath | Deodorants & Body Sprays | 18 | 8 | 44% | 194 | 26,150 | 6 | 10 | 260.88 |
 | Body & Bath | Shaving & Bath Accessories | 46 | 21 | 45% | 103 | 22,060 | 4 | 10 | 75.88 |
 | Body & Bath | Body Wash & Shower Gel | 37 | 23 | 62% | 28 | 15,400 | 3 | 6 | 100.00 |
 | Body & Bath | Soap & Hand Wash | 26 | 21 | 80% | 111 | 8,685 | 0 | 4 | 31.89 |
@@ -277,10 +277,10 @@ Categories are the website's nine parent categories; stock and sales are Loyvers
 | Face & Makeup | Makeup & Lips | 21 | 7 | 33% | 1 | 700 | 0 | 2 | 0.00 |
 | Face & Makeup | Face Wipes & Makeup Remover | 15 | 2 | 13% | 4 | 400 | 1 | 1 | 0.00 |
 | Face & Makeup | Soap & Hand Wash | 1 | 1 | 100% | 0 | 0 | 0 | 0 | 0.00 |
-| Food & Beverages | Cooking Essentials & Sweeteners | 21 | 13 | 61% | 120 | 79,690 | 2 | 6 | 10.50 |
+| Food & Beverages | Cooking Essentials & Sweeteners | 21 | 13 | 61% | 120 | 79,690 | 2 | 6 | 21.00 |
 | Food & Beverages | Breakfast & Pantry | 26 | 14 | 53% | 121 | 42,850 | 0 | 4 | 2.48 |
-| Food & Beverages | Beverages | 30 | 17 | 56% | 412 | 19,893 | 5 | 9 | 38.35 |
-| Food & Beverages | Snacks, Chocolate & Candy | 53 | 14 | 26% | 538 | 8,515 | 2 | 7 | 52.45 |
+| Food & Beverages | Beverages | 30 | 17 | 56% | 412 | 19,893 | 5 | 9 | 33.06 |
+| Food & Beverages | Snacks, Chocolate & Candy | 53 | 14 | 26% | 538 | 8,515 | 2 | 7 | 53.50 |
 | Food & Beverages | Tea, Coffee & Creamers | 14 | 13 | 92% | 7 | 1,950 | 0 | 1 | 0.00 |
 | Hair Care | Shampoo & Conditioner | 61 | 34 | 55% | 147 | 118,540 | 6 | 15 | 94.20 |
 | Hair Care | Shampoo & Conditioner Sets | 22 | 13 | 59% | 7 | 8,400 | 1 | 3 | 0.00 |
@@ -295,7 +295,7 @@ Categories are the website's nine parent categories; stock and sales are Loyvers
 | Health & Pharmacy | Collagen & Beauty Supplements | 6 | 1 | 16% | 0 | 0 | 0 | 1 | 0.00 |
 | Health & Pharmacy | Feminine & Personal Health | 2 | 1 | 50% | 0 | 0 | 0 | 0 | 0.00 |
 | Health & Pharmacy | Snacks, Chocolate & Candy | 2 | 0 | 0% | 0 | 0 | 0 | 0 | 0.00 |
-| Home & Household | Kitchen, Paper & Disposables | 15 | 12 | 80% | 113 | 18,090 | 1 | 2 | 67.50 |
+| Home & Household | Kitchen, Paper & Disposables | 15 | 12 | 80% | 113 | 18,090 | 1 | 2 | 33.75 |
 | Home & Household | Cleaning Products | 26 | 17 | 65% | 26 | 7,500 | 2 | 5 | 0.00 |
 | Home & Household | Home & Car Maintenance | 8 | 5 | 62% | 14 | 2,300 | 1 | 1 | 8.90 |
 | Home & Household | Air Fresheners | 8 | 5 | 62% | 13 | 1,950 | 1 | 5 | 0.00 |
@@ -380,7 +380,7 @@ Seasonality cannot be measured from four months of receipts. Two effects are vis
 
 ## 11. Top 100 with recommended quantities
 
-Ranked by units sold in the window (store lines only; the six wholesale lines and "Article" are excluded). The Top 100 sold 3,096 of 3,597 store units (86 percent) and 437,743 of 593,953 MRU. "Need" is 77-day demand less stock and SELETAR incoming. "Buy" is the funded quantity. 49 of the 100 are funded; the rest are either covered, on hold, or blocked by a missing cost.
+Ranked by units sold in the window (store lines only; the six wholesale lines and "Article" are excluded). The Top 100 sold 3,096 of 3,597 store units (86 percent) and 437,743 of 593,953 MRU. "Need" is 77-day demand less stock and SELETAR incoming. "Buy" is the funded quantity. 48 of the 100 are funded; the rest are either covered, on hold, or blocked by a missing cost.
 
 | # | SKU | Product | Supplier | Subcategory | Stock | SELETAR | Sold 60 d | Per wk | Days cover | Need | Priority | Cost USD | Margin | Buy | USD | Note |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -396,11 +396,11 @@ Ranked by units sold in the window (store lines only; the six wholesale lines an
 | 10 | 10287 | Hershey's  Chocolate candy Miniatures Zero Sugar | — | Snacks, Chocolate & Ca | 29 |  | 54 | 6.2 | 33 | 40 | HIGH | 0.23 | 10% | 13 | 2.99 | margin 10%: reprice |
 | 11 | 367736 | Arm & Hammer Essentials Deodorant Towelettes, 30 | DOLLAR TREE | Deodorants & Body Spra | 0 |  | 53 | 7.7 | 0 | 86 | URGENT | 1.57 | 37% | 36 | 56.52 |  |
 | 12 | 10240 | COCA-COLA ORIGINAL TASTE 355ML 12 FL.OZ | — | Beverages | 0 | 175 | 50 | 8.6 | 142 |  | OK | 0.70 | 30% |  |  |  |
-| 13 | 10245 | Poland Spring 100% Natural Spring Water  500ML 1 | SAMS CLUB | Beverages | 17 |  | 50 | 5.7 | 21 | 47 | URGENT | 0.23 | 55% | 46 | 10.58 |  |
+| 13 | 10245 | Poland Spring 100% Natural Spring Water  500ML 1 | SAMS CLUB | Beverages | 17 |  | 50 | 5.7 | 21 | 47 | URGENT | 0.23 | 55% | 23 | 5.29 |  |
 | 14 | 344227 | Brush Buddies Bamboo Charcoal Toothbrush | DOLLAR TREE | Toothbrushes | 105 |  | 49 | 5.6 | 131 |  | OK | 1.57 | 37% |  |  |  |
 | 15 | 293033 | Brush Buddies Charcoal Infused Herbal Toothpaste | DOLLAR TREE | Toothpaste | 0 | 120 | 46 | 5.9 | 143 |  | OK | 1.57 | 37% |  |  |  |
 | 16 | 366190 | Grin Kiddo Berry Awesome Flossers, 40-ct. | DOLLAR TREE | Floss & Oral Accessori | 0 |  | 44 | 6.3 | 0 | 70 | URGENT | 1.57 | 37% | 36 | 56.52 |  |
-| 17 | 10685 | Wise Chips Variety | SAMS CLUB | Snacks, Chocolate & Ca | 0 | 50 | 44 | 7.6 | 46 | 34 | HIGH | 0.35 | 30% | 31 | 10.85 |  |
+| 17 | 10685 | Wise Chips Variety | SAMS CLUB | Snacks, Chocolate & Ca | 0 | 50 | 44 | 7.6 | 46 | 34 | HIGH | 0.35 | 30% | 34 | 11.90 |  |
 | 18 | 878616 | Lady Speed Stick Invisible Dry Shower Fresh Deod | DOLLAR TREE | Deodorants & Body Spra | 0 | 60 | 42 | 7.2 | 58 | 20 | MEDIUM | 1.57 | 37% | 20 | 31.40 |  |
 | 19 | 778151 | Kirkland, 5% Minoxidil Extra Strength for Men, T | SAMS CLUB | Shampoo & Conditioner | 36 |  | 41 | 4.7 | 54 | 16 | HIGH | — | — |  |  | no cost in Loyverse: cannot budget |
 | 20 | 324586 | Colgate Ultra White with Charcoal Toothpaste 2.2 | DOLLAR TREE | Toothpaste | 5 | 96 | 41 | 4.7 | 150 |  | OK | 1.57 | 37% |  |  |  |
@@ -421,7 +421,7 @@ Ranked by units sold in the window (store lines only; the six wholesale lines an
 | 35 | 317200 | April Bath and Shower Bath Puff with Wooden Hand | DOLLAR TREE | Shaving & Bath Accesso | 35 |  | 20 | 2.3 | 107 |  | OK | 1.57 | 37% |  |  |  |
 | 36 | 10382 | Huggies Baby Wipes Natural Care | SAMS CLUB | Diapers & Wipes | 6 |  | 20 | 2.3 | 18 | 20 | URGENT | 1.93 | 23% | 10 | 19.30 |  |
 | 37 | 10748 | Sparkling Ice LIFE SAVERS Variety Pack, 17 fl. o | SAMS CLUB | Beverages | 4 |  | 20 | 2.3 | 12 | 22 | URGENT | 0.93 | 26% | 10 | 9.30 |  |
-| 38 | 10349 | Disposable Food Gloves, 500 ct. | SAMS CLUB | Kitchen, Paper & Dispo | 5 |  | 19 | 2.2 | 16 | 19 | URGENT | 3.75 | 25% | 18 | 67.50 |  |
+| 38 | 10349 | Disposable Food Gloves, 500 ct. | SAMS CLUB | Kitchen, Paper & Dispo | 5 |  | 19 | 2.2 | 16 | 19 | URGENT | 3.75 | 25% | 9 | 33.75 |  |
 | 39 | 333751 | Swan Spring Mint Antiseptic Mouth Rinse, 16.9-oz | DOLLAR TREE | Floss & Oral Accessori | 7 | 120 | 19 | 2.2 | 408 |  | OK | 1.57 | 37% |  |  |  |
 | 40 | 10204 | Dove Beauty Bar Soap, Original White, 3.75 oz. | SAMS CLUB | Soap & Hand Wash | 9 |  | 19 | 2.2 | 29 | 15 | HIGH | 1.45 | 17% | 9 | 13.05 |  |
 | 41 | 10007 | Arizona mucho Mango Juice 591ML 20 FL OZ | SAMS CLUB | Beverages | 0 |  | 19 | 3.1 | 0 | 35 | URGENT | 0.77 | 39% |  |  | 120 AriZona bottles on SELETAR, flavour unknown |
@@ -435,7 +435,7 @@ Ranked by units sold in the window (store lines only; the six wholesale lines an
 | 49 | 10042 | Bathtissue Premium 2-Ply Toilet Paper 9 rolls, 2 | SAMS CLUB | Kitchen, Paper & Dispo | 125 |  | 14 | 1.6 | 545 |  | OK | 6.15 | 18% |  |  |  |
 | 50 | 10140 | Secret Invisible Antiperspirant and Deodorant Po | SAMS CLUB | Deodorants & Body Spra | 1 |  | 14 | 1.6 | 4 | 17 | URGENT | 3.38 | 32% | 7 | 23.66 |  |
 | 51 | 333831 | People's Choice Melatonin Dietary Supplement Tab | DOLLAR TREE | Vitamins & Supplements | 24 |  | 14 | 1.6 | 105 |  | OK | 1.57 | 37% |  |  |  |
-| 52 | 10011 | EQUAL Original سعرات حرارية، 100 قطعة | — | Cooking Essentials & S | 0 |  | 14 | 1.7 | 0 | 19 | URGENT | 1.50 | 40% | 7 | 10.50 |  |
+| 52 | 10011 | EQUAL Original سعرات حرارية، 100 قطعة | — | Cooking Essentials & S | 0 |  | 14 | 1.7 | 0 | 19 | URGENT | 1.50 | 40% | 14 | 21.00 |  |
 | 53 | 10233 | Advil Liqui-Gels Pain/Fever Solubilized Ibuprofe | AMAZON US | Pain & Fever Relief | 146 |  | 14 | 1.6 | 636 |  | OK | 0.40 | 20% |  |  |  |
 | 54 | 10021 | Dove BODY WASH DEEP MOISTURE 905 ML | SAMS CLUB | Shaving & Bath Accesso | 15 |  | 13 | 1.5 | 70 | 2 | MEDIUM | 9.68 | 3% | 2 | 19.36 | margin 3%: reprice |
 | 55 | 10051 | Irish Spring Body Wash for Men, Original Clean,  | — | Shaving & Bath Accesso | 39 |  | 13 | 1.5 | 183 |  | OK | 6.85 | 32% |  |  |  |
@@ -459,7 +459,7 @@ Ranked by units sold in the window (store lines only; the six wholesale lines an
 | 73 | 10595 | Crest Scope One 4-Pack of PEPPERMint Breath Mist | Burlington | Mouthwash & Breath | 0 |  | 9 | 1.5 | 0 | 18 | URGENT | 7.50 | 25% | 7 | 52.50 |  |
 | 74 | 166213 | Halls IMMUNE SYSTEM Defense Vitamin C Drops, 14- | DOLLAR TREE | Cold, Cough & Allergy | 3 |  | 9 | 1.0 | 20 | 9 | URGENT | 1.57 | 37% | 12 | 18.84 |  |
 | 75 | 125260 | Coralite Pain Relief Patches, 20-ct. Packs | DOLLAR TREE | First Aid & Antiseptic | 3 | 48 | 9 | 1.0 | 346 |  | OK | 1.57 | 37% |  |  |  |
-| 76 | 357951 | Power Stick Cool Blast Body Spray, 3.5 oz. | DOLLAR TREE | Deodorants & Body Spra | 10 |  | 9 | 1.0 | 68 | 2 | MEDIUM | 1.57 | 37% | 12 | 18.84 |  |
+| 76 | 357951 | Power Stick Cool Blast Body Spray, 3.5 oz. | DOLLAR TREE | Deodorants & Body Spra | 10 |  | 9 | 1.0 | 68 | 2 | MEDIUM | 1.57 | 37% |  |  |  |
 | 77 | 10290 | MeiJei Pure Hand Cream | AMAZON US | Body Lotions & Creams | 236 |  | 9 | 1.0 | 1600 |  | OK | 1.75 | 30% |  |  |  |
 | 78 | 10532 | Crest Scope One 4-Pack of CINNAMINT Breath Mist  | Burlington | Mouthwash & Breath | 0 |  | 8 | 1.4 | 0 | 16 | URGENT | 7.50 | 25% | 6 | 45.00 |  |
 | 79 | 102486 | Arm & Hammer Baking Soda,  453 g 1 Pound | DOLLAR TREE | Cooking Essentials & S | 83 |  | 8 | 0.9 | 633 |  | OK | 1.88 | 50% |  |  |  |
@@ -511,19 +511,19 @@ Lines outside the Top 100 that are funded because they are urgent and sold at a 
 
 | Block | Lines | Units | USD | Share |
 |---|---|---|---|---|
-| Existing lines (section 11) | 66 | 1,134 | 2,244.56 | 75% |
-| Owner priority list (section 15) | 20 | 151 | 648.97 | 22% |
+| Existing lines (section 11) | 65 | 1,100 | 2,198.23 | 73% |
+| Owner priority list (section 15) | 22 | 159 | 694.97 | 23% |
 | Picture products not otherwise funded (section 14) | 5 | 47 | 106.41 | 4% |
-| Total |  |  | 2,999.94 | 100% |
+| Total |  |  | 2,999.61 | 100% |
 
 By supplier (existing lines):
 
 | Supplier | Lines | Units | USD |
 |---|---|---|---|
-| SAMS CLUB | 23 | 596 | 1,124.13 |
-| DOLLAR TREE | 24 | 430 | 676.42 |
+| SAMS CLUB | 23 | 567 | 1,086.14 |
+| DOLLAR TREE | 23 | 418 | 657.58 |
 | Burlington | 6 | 38 | 263.64 |
-| Unassigned (supplier to be chosen) | 7 | 45 | 131.75 |
+| Unassigned (supplier to be chosen) | 7 | 52 | 142.25 |
 | AMAZON US | 2 | 12 | 41.70 |
 | Walmart | 2 | 2 | 3.73 |
 | AAA WHOLESALE | 2 | 11 | 3.19 |
@@ -533,40 +533,40 @@ By category (existing lines):
 | Category | Lines | Units | USD |
 |---|---|---|---|
 | Oral Care | 20 | 464 | 1,284.65 |
-| Body & Bath | 17 | 187 | 487.49 |
+| Body & Bath | 16 | 175 | 468.65 |
 | Health & Pharmacy | 8 | 69 | 178.74 |
-| Food & Beverages | 14 | 324 | 103.78 |
+| Food & Beverages | 14 | 311 | 110.04 |
 | Hair Care | 4 | 60 | 94.20 |
-| Home & Household | 2 | 20 | 76.40 |
+| Home & Household | 2 | 11 | 42.65 |
 | Baby & Kids | 1 | 10 | 19.30 |
 
 By priority (existing lines):
 
 | Priority | Lines | Units | USD |
 |---|---|---|---|
-| URGENT | 49 | 738 | 1,410.47 |
-| HIGH | 10 | 316 | 739.36 |
-| MEDIUM | 7 | 80 | 94.73 |
+| URGENT | 49 | 713 | 1,381.93 |
+| HIGH | 10 | 319 | 740.41 |
+| MEDIUM | 6 | 68 | 75.89 |
 
-The allocation is deliberately wide: 66 lines rather than the 35 of the provisional list, because shelf completeness for the website was the stated objective and because the two Colgate lines no longer need 1,260 USD between them. If the budget must be cut, cut from the bottom of section 15 (sports nutrition, perfume, mass gainer, 145 USD) and from the one-slice lines marked "reprice" in section 11 before touching any URGENT Dollar Tree or Burlington line.
+The allocation is deliberately wide: 65 lines rather than the 35 of the provisional list, because shelf completeness for the website was the stated objective and because the two Colgate lines no longer need 1,260 USD between them. If the budget must be cut, cut from the bottom of section 15 (sports nutrition, perfume, mass gainer, 145 USD) and from the one-slice lines marked "reprice" in section 11 before touching any URGENT Dollar Tree or Burlington line.
 
 ## 13. Supplier shopping lists
 
 Each list is in descending order of value. Quantities are units as sold in the store; convert to packs at the shelf (Sam's 5-pack toothpaste, Dollar Tree case of 12 or 24, Burlington single units). Lines from the envelope (sections 14 and 15) are appended to the relevant supplier.
 
-### SAMS CLUB — 23 lines, 596 units, 1,124.13 USD
+### SAMS CLUB — 23 lines, 567 units, 1,086.14 USD
 
 | SKU | Product | Buy | Unit cost USD | Line USD | Priority | Note |
 |---|---|---|---|---|---|---|
 | 10043 | Colgate MaxFresh Toothpaste Mini Breath Strips, Cool Mi | 91 | 3.40 | 309.40 | HIGH | margin 9%: reprice |
 | 10005 | COLGATE ANTICAVITY TOOTHPASTE 226 GR | 113 | 2.25 | 254.25 | HIGH |  |
 | 10141 | Olay Ultra Moisture Renewal Blend Body Wash 1.03L 35 fl | 7 | 10.00 | 70.00 | URGENT |  |
-| 10349 | Disposable Food Gloves, 500 ct. | 18 | 3.75 | 67.50 | URGENT |  |
 | 10157 | Crest Complete Scope Outlast Ultra Toothpaste 63 oz | 18 | 2.92 | 52.56 | URGENT |  |
 | 10006 | DOVE MEN ANTIPERSPIRANT | 7 | 5.78 | 40.46 | URGENT | margin 8%: reprice |
 | 10022 | Gillette Cool Wave Clear Gel Men's Antiperspirant | 9 | 4.25 | 38.25 | URGENT |  |
 | 10059 | COLGATE Optic White 360 8 PACK PLATINUM TOUTHBRUSHES | 2 | 18.75 | 37.50 | URGENT | margin 6%: reprice |
 | 10336 | Colgate total whitennig 6oz | 9 | 4.00 | 36.00 | URGENT |  |
+| 10349 | Disposable Food Gloves, 500 ct. | 9 | 3.75 | 33.75 | URGENT |  |
 | 10325 | Dove Men Care Body and Face Wash Extra Fresh 887 ML  30 | 3 | 10.00 | 30.00 | HIGH |  |
 | 10140 | Secret Invisible Antiperspirant and Deodorant Powder Fr | 7 | 3.38 | 23.66 | URGENT |  |
 | 10212 | Degree for Men Advanced Protection Antiperspirant, | 6 | 3.75 | 22.50 | URGENT |  |
@@ -576,13 +576,13 @@ Each list is in descending order of value. Quantities are units as sold in the s
 | 10568 | BODYARMOR Sports Drink | 17 | 0.83 | 14.11 | URGENT |  |
 | 10204 | Dove Beauty Bar Soap, Original White, 3.75 oz. | 9 | 1.45 | 13.05 | HIGH |  |
 | 10546 | SOUR PATCH KIDS and SWEDISH FISH CANDY, FUN SIZE | 107 | 0.12 | 12.84 | URGENT |  |
-| 10685 | Wise Chips Variety | 31 | 0.35 | 10.85 | HIGH |  |
-| 10245 | Poland Spring 100% Natural Spring Water  500ML 16.9 FL  | 46 | 0.23 | 10.58 | URGENT |  |
+| 10685 | Wise Chips Variety | 34 | 0.35 | 11.90 | HIGH |  |
 | 10748 | Sparkling Ice LIFE SAVERS Variety Pack, 17 fl. oz 502ml | 10 | 0.93 | 9.30 | URGENT |  |
 | 10029 | Commercial Bath Towels, White, 137cmX71cm (28" x 54") | 2 | 4.45 | 8.90 | URGENT | margin 11%: reprice |
+| 10245 | Poland Spring 100% Natural Spring Water  500ML 16.9 FL  | 23 | 0.23 | 5.29 | URGENT |  |
 | 10431 | Kool-Aid Jammers | 32 | 0.08 | 2.56 | MEDIUM |  |
 
-From the envelope (sections 14–15), 611.32 USD:
+From the envelope (sections 14–15), 657.32 USD:
 
 | SKU | Product | Buy | Unit cost USD | Line USD | Cost basis |
 |---|---|---|---|---|---|
@@ -598,15 +598,17 @@ From the envelope (sections 14–15), 611.32 USD:
 | 10003 | TRESemmé | 2 | 14.65 | 29.30 | Loyverse cost |
 | 10143 | Dove shampoo | 2 | 12.47 | 24.94 | Loyverse cost |
 | (new) | Whey protein | 1 | 30.00 | 30.00 | estimate: 2 lb tub |
+| 10518 | Vitamin D | 2 | 12.50 | 25.00 | Loyverse cost |
 | 10348 | Cheez-It / Goldfish | 36 | 0.40 | 14.40 | estimate: Sam's 45-ct variety |
 | (new) | Trident | 28 | 0.86 | 24.08 | estimate: Sam's 14-pack ~12 USD |
 | (new) | Toilet odor eliminator | 2 | 15.00 | 30.00 | estimate: Poo-Pourri 2-pack |
+| (new) | Vaseline 250 ml | 6 | 3.50 | 21.00 | estimate: Sam's/Walmart 250 ml |
 | (new) | Dymatize Super Mass Gainer | 1 | 45.00 | 45.00 | estimate: 6 lb |
 | (new) | Colgate Optic White Stain Fighter (picture 3) | 10 | 3.50 | 35.00 | estimate |
 | 10131 | Omega-3 + D3 200 ct (picture 4) | 1 | 18.73 | 18.73 | Loyverse cost |
 | 10463 | Colgate Zig Zag toothbrush (picture 15) | 12 | 1.25 | 15.00 | estimate |
 
-### DOLLAR TREE — 24 lines, 430 units, 676.42 USD
+### DOLLAR TREE — 23 lines, 418 units, 657.58 USD
 
 | SKU | Product | Buy | Unit cost USD | Line USD | Priority | Note |
 |---|---|---|---|---|---|---|
@@ -630,7 +632,6 @@ From the envelope (sections 14–15), 611.32 USD:
 | 379595 | Power Stick Brazilian Mist Body Spray for Her, 3.5 oz. | 12 | 1.57 | 18.84 | URGENT |  |
 | 334185 | April Bath & Shower Coconut Infused Exfoliating Bath Mi | 12 | 1.57 | 18.84 | URGENT |  |
 | 114901 | Advil 200-mg. Ibuprofen Tablets, 6-ct. Boxes | 12 | 1.57 | 18.84 | HIGH |  |
-| 357951 | Power Stick Cool Blast Body Spray, 3.5 oz. | 12 | 1.57 | 18.84 | MEDIUM |  |
 | 251850 | Assured Disposable 5-Blade Razors, 3-pc Pack | 12 | 1.57 | 18.84 | URGENT |  |
 | 333752 | Swan Ice Mint Antiseptic Mouth Rinse, 16.9-oz. Bottles | 12 | 1.57 | 18.84 | URGENT |  |
 | 207665 | April Bath And Shower Natural Bath Sponges | 12 | 1.57 | 18.84 | URGENT |  |
@@ -661,13 +662,13 @@ From the envelope (sections 14–15), 25.00 USD:
 |---|---|---|---|---|---|
 | (new) | Perfume | 1 | 25.00 | 25.00 | estimate (Burlington/Ross) |
 
-### Unassigned (supplier to be chosen) — 7 lines, 45 units, 131.75 USD
+### Unassigned (supplier to be chosen) — 7 lines, 52 units, 142.25 USD
 
 | SKU | Product | Buy | Unit cost USD | Line USD | Priority | Note |
 |---|---|---|---|---|---|---|
 | 10174 | One A Day Men's Multivitamin, Supplement Tablet 200 cou | 5 | 14.93 | 74.65 | URGENT |  |
 | 10158 | Degree Men Dry Protection Antiperspirant Cool Rush 2.7  | 9 | 3.25 | 29.25 | URGENT |  |
-| 10011 | EQUAL Original سعرات حرارية، 100 قطعة | 7 | 1.50 | 10.50 | URGENT |  |
+| 10011 | EQUAL Original سعرات حرارية، 100 قطعة | 14 | 1.50 | 21.00 | URGENT |  |
 | 10165 | FIREFLY 3 PK TOOTHBRUSHES GARFIELD | 5 | 1.57 | 7.85 | URGENT |  |
 | 10167 | FIREFLY 3 PK TOOTHBRUSHES MARVEL AVENGERS | 3 | 1.57 | 4.71 | URGENT |  |
 | 10287 | Hershey's  Chocolate candy Miniatures Zero Sugar 10gr | 13 | 0.23 | 2.99 | HIGH | margin 10%: reprice |
@@ -737,7 +738,7 @@ The red marks on the pictures were treated as carrying no meaning, per the owner
 
 ## 15. Owner priority list
 
-The list is taken in the order given. Where a Loyverse SKU exists its cost was used; estimates are marked and must be replaced with the shelf price at purchase. Total 648.97 USD for 151 units on 20 lines; Secret and Colgate Total are funded in the main list at no charge to the envelope.
+The list is taken in the order given. Where a Loyverse SKU exists its cost was used; estimates are marked and must be replaced with the shelf price at purchase. Total 694.97 USD for 159 units on 22 lines; Secret and Colgate Total are funded in the main list at no charge to the envelope.
 
 | Priority item | Loyverse SKU | Stock | Sold 60 d | Sold since May | Buy | Unit USD | Line USD | Cost basis | Note |
 |---|---|---|---|---|---|---|---|---|---|
@@ -758,15 +759,15 @@ The list is taken in the order given. Where a Loyverse SKU exists its cost was u
 | Zinc | (new) | — | — | — | 12 | 1.57 | 18.84 | estimate: Dollar Tree People's Choice zinc | Member's Mark C+zinc (10517) at 21 USD is too dear for the 100 MRU shelf |
 | Dove shampoo | 10143 | 0 | 0 | 0 | 2 | 12.47 | 24.94 | Loyverse cost | 0 sales since May |
 | Whey protein | (new) | — | — | — | 1 | 30.00 | 30.00 | estimate: 2 lb tub | no history; test with one unit |
-| Vitamin D | 843231 | 21 | 0 | 1 | — | 12.50 | — | Loyverse cost | DO NOT BUY: 21 Nature Made D3 in stock, 1 sold since May; 10 People's Choice D3 also in st |
+| Vitamin D | 10518 | 0 | 0 | 0 | 2 | 12.50 | 25.00 | Loyverse cost | owner priority; note 21 Nature Made D3 (843231) and 10 People's Choice D3 in stock with 1  |
 | Cheez-It / Goldfish | 10348 | 0 | 0 | 0 | 36 | 0.40 | 14.40 | estimate: Sam's 45-ct variety | Goldfish 36 ct already on SELETAR |
 | Trident | (new) | — | — | — | 28 | 0.86 | 24.08 | estimate: Sam's 14-pack ~12 USD | 7 Trident SKUs exist with no cost and 0 stock |
 | Toilet odor eliminator | (new) | — | — | — | 2 | 15.00 | 30.00 | estimate: Poo-Pourri 2-pack | new line |
-| Vaseline 250 ml | 10178 | 58 | 0 | 3 | — | 1.80 | — | Loyverse cost | DO NOT BUY: 191 Vaseline jelly jars (10178/10179) in stock, 0 sold in 60 days |
+| Vaseline 250 ml | (new) | — | — | — | 6 | 3.50 | 21.00 | estimate: Sam's/Walmart 250 ml | owner priority; new size, create SKU; 191 small jars (10178/10179) in stock, 0 sold in 60  |
 | Perfume | (new) | — | — | — | 1 | 25.00 | 25.00 | estimate (Burlington/Ross) | new category with no data; one unit to test, choose a known brand |
 | Dymatize Super Mass Gainer | (new) | — | — | — | 1 | 45.00 | 45.00 | estimate: 6 lb | no history; one unit |
 
-Three items on the list should not be bought: vitamin D (21 Nature Made D3 and 10 People's Choice D3 in stock, one sold since May), Vaseline 250 ml (191 jars of Vaseline jelly in stock across two SKUs, none sold in 60 days) and, in practice, Goldfish (36-count already on SELETAR). Eight of the existing SKUs on the list have zero sales since May because they have been out of stock the whole time (Quaker, Crest Pro-Health Advanced, magnesium, creatine, One A Day Women's, TRESemmé, Dove shampoo, Cheez-It), and Head & Shoulders 2-in-1 and Crest 3D White sold one and two; the quantities are therefore starter quantities, not forecasts. The 1,000-to-2,500 MRU price band (protein, creatine, mass gainer, One A Day, magnesium) has sold 9 units across all supplements in 60 days; that is why sports nutrition is funded at one unit each.
+Every item on the list is funded, as the owner confirmed on 7 September. Two of them are funded against stock that has not moved: vitamin D (21 Nature Made D3 and 10 People's Choice D3 in stock, one sold since May) and Vaseline (191 jars of the 50 ml jelly in stock across two SKUs, none sold in 60 days); both get token quantities so that the new size or brand can be tested without adding to the pile. Goldfish is covered by the 36-count already on SELETAR, so the Cheez-It line carries that entry. Eight of the existing SKUs on the list have zero sales since May because they have been out of stock the whole time (Quaker, Crest Pro-Health Advanced, magnesium, creatine, One A Day Women's, TRESemmé, Dove shampoo, Cheez-It), and Head & Shoulders 2-in-1 and Crest 3D White sold one and two; the quantities are therefore starter quantities, not forecasts. The 1,000-to-2,500 MRU price band (protein, creatine, mass gainer, One A Day, magnesium) has sold 9 units across all supplements in 60 days; that is why sports nutrition is funded at one unit each.
 
 ## 16. Products to stop buying, and lines to review before the next order
 
@@ -881,17 +882,18 @@ The site carries 929 products in 9 categories and 41 subcategories, every one wi
 Before the purchase is placed:
 
 1. Confirm the PITTSBURGH cargo cut-off (the Box folder suggests 8 September) and whether the 3,000 USD excludes freight and duty. If cut-off is 8 September, the Sam's Club and Dollar Tree lists in section 13 are the same-day purchase; Burlington and the envelope can follow on the next sailing.
-2. Confirm the AriZona flavours in the 5 Sam's cases on SELETAR; if none is Mucho Mango, add 35 Mucho Mango (about 27 USD) to the Sam's list.
-3. Enter costs for minoxidil, Equal 500-ct, Dr Pepper, Alkaline water, Pepto Bismol, the Trident SKUs and the creatine; correct the per-case costs in section 3 item 6; correct the Secret cost to the Sam's price.
-4. Create Loyverse SKUs for the SELETAR beverages (Pepsi, Poppi, Dr Pepper 35-pack, Goldfish, Dole, Takis, Skittles) and for the four new envelope lines (Crest + Scope, Optic White Stain Fighter, medium toothbrush multipack, odor eliminator) so nothing is received or sold as "Article".
-5. Photograph the Burlington and Amazon lots on SELETAR against a list before they are unpacked, and receive them in Loyverse by purchase order.
+2. Walk the expiry list (`expiry-check-2026-09-07.md`, 107 lines). Pull the single-lot lines tagged 2025 (Snapple, Canada Dry, Scope Outlast mouthwash, Snickers Chunky, KitKat, Wrigley's) and check the two Colgate tubes and the Brush Buddies toothbrushes; if the Colgate tags are real, MaxFresh rises from 91 to about 500 and Anticavity from 113 to about 300.
+3. Confirm the AriZona flavours in the 5 Sam's cases on SELETAR; if none is Mucho Mango, add 35 Mucho Mango (about 27 USD) to the Sam's list.
+4. Enter costs for minoxidil, Equal 500-ct, Dr Pepper, Alkaline water, Pepto Bismol, the Trident SKUs and the creatine; correct the per-case costs in section 3 item 6; correct the Secret cost to the Sam's price.
+5. Create Loyverse SKUs for the SELETAR beverages (Pepsi, Poppi, Dr Pepper 35-pack, Goldfish, Dole, Takis, Skittles) and for the four new envelope lines (Crest + Scope, Optic White Stain Fighter, medium toothbrush multipack, odor eliminator) so nothing is received or sold as "Article".
+6. Photograph the Burlington and Amazon lots on SELETAR against a list before they are unpacked, and receive them in Loyverse by purchase order.
 
 After the purchase:
 
-6. Reprice MaxFresh to 200 MRU, Anticavity to 150 MRU, Dove Men antiperspirant to 300 MRU, Dove body wash to 500 MRU, Hershey's miniatures to 15 MRU, and fix the 57 website price mismatches.
-7. Retire the "Article" button on the register; require a search or scan.
-8. Re-run `build_master.py`, `forecast.py` and `make_report.py` in the first week of October with receipts from 7 September, to size the purchase that lands on the sailing after PITTSBURGH. The scripts take a read-only Loyverse token from the environment and write nothing to Loyverse or WooCommerce.
+7. Reprice MaxFresh to 200 MRU, Anticavity to 150 MRU, Dove Men antiperspirant to 300 MRU, Dove body wash to 500 MRU, Hershey's miniatures to 15 MRU, and fix the 57 website price mismatches.
+8. Retire the "Article" button on the register; require a search or scan.
+9. Re-run `build_master.py`, `forecast.py` and `make_report.py` in the first week of October with receipts from 7 September, to size the purchase that lands on the sailing after PITTSBURGH. The scripts take a read-only Loyverse token from the environment and write nothing to Loyverse or WooCommerce.
 
 ---
 
-Generated 2026-09-07 08:27 UTC from 1466 receipts, 946 Loyverse items and 929 website products. Model files: `data/americas-stores/forecast.csv` (all lines), `envelope.json` (priority list and pictures), `master.csv` (raw join).
+Generated 2026-09-07 08:33 UTC from 1466 receipts, 946 Loyverse items and 929 website products. Model files: `data/americas-stores/forecast.csv` (all lines), `envelope.json` (priority list and pictures), `master.csv` (raw join).

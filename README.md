@@ -159,3 +159,13 @@ is above the hard ceiling and **only** after every older vehicle is already gone
 - WordPress with WP-CLI on `PATH`
 - bash 4+, GNU coreutils (`du -b`, `find -printf`), `flock`, `curl`
 - A user that can read the WordPress install and reach the database
+
+## America's Stores purchasing analysis
+
+`docs/americas-stores/` holds the purchasing reports for the Nouakchott store and
+`data/americas-stores/` the read-only pull and model scripts (Loyverse token from
+the `LOYVERSE_TOKEN` environment variable only; never commit it). Standing rules
+from the owner for every future session: Loyverse categories are expiry months and
+must be read as such (see `docs/americas-stores/expiry-check-2026-09-07.md`);
+incoming shipments are never counted as on-hand; the owner's priority list is funded
+before replenishment lines.

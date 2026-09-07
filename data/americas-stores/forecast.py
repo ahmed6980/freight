@@ -84,11 +84,11 @@ PRIORITY = [
     ('Zinc', est(None, 12, 1.57, 'estimate: Dollar Tree People\'s Choice zinc', 'Member\'s Mark C+zinc (10517) at 21 USD is too dear for the 100 MRU shelf')),
     ('Dove shampoo', est('10143', 2, note='0 sales since May')),
     ('Whey protein', est(None, 1, 30.00, 'estimate: 2 lb tub', 'no history; test with one unit')),
-    ('Vitamin D', est('843231', 0, note='DO NOT BUY: 21 Nature Made D3 in stock, 1 sold since May; 10 People\'s Choice D3 also in stock')),
+    ('Vitamin D', est('10518', 2, note='owner priority; note 21 Nature Made D3 (843231) and 10 People\'s Choice D3 in stock with 1 sale since May')),
     ('Cheez-It / Goldfish', est('10348', 36, 0.40, 'estimate: Sam\'s 45-ct variety', 'Goldfish 36 ct already on SELETAR')),
     ('Trident', est(None, 28, 0.86, 'estimate: Sam\'s 14-pack ~12 USD', '7 Trident SKUs exist with no cost and 0 stock')),
     ('Toilet odor eliminator', est(None, 2, 15.00, 'estimate: Poo-Pourri 2-pack', 'new line')),
-    ('Vaseline 250 ml', est('10178', 0, note='DO NOT BUY: 191 Vaseline jelly jars (10178/10179) in stock, 0 sold in 60 days')),
+    ('Vaseline 250 ml', est(None, 6, 3.50, 'estimate: Sam\'s/Walmart 250 ml', 'owner priority; new size, create SKU; 191 small jars (10178/10179) in stock, 0 sold in 60 days')),
     ('Perfume', est(None, 1, 25.00, 'estimate (Burlington/Ross)', 'new category with no data; one unit to test, choose a known brand')),
     ('Dymatize Super Mass Gainer', est(None, 1, 45.00, 'estimate: 6 lb', 'no history; one unit')),
 ]

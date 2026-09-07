@@ -11311,11 +11311,11 @@
   "sell_price": 20.0,
   "margin": 0.3,
   "wholesale": false,
-  "fund_qty": 31,
-  "fund_usd": 10.85,
+  "fund_qty": 34,
+  "fund_usd": 11.9,
   "note": "",
   "rank60": 17,
-  "remaining": 3
+  "remaining": 0
  },
  {
   "sku": "10684",
@@ -22758,11 +22758,11 @@
   "sell_price": 100.0,
   "margin": 0.37,
   "wholesale": false,
-  "fund_qty": 12,
-  "fund_usd": 18.84,
+  "fund_qty": 0,
+  "fund_usd": 0.0,
   "note": "",
   "rank60": 76,
-  "remaining": -10
+  "remaining": 2
  },
  {
   "sku": "878602",
@@ -33071,11 +33071,11 @@
   "sell_price": 100.0,
   "margin": 0.4,
   "wholesale": false,
-  "fund_qty": 7,
-  "fund_usd": 10.5,
+  "fund_qty": 14,
+  "fund_usd": 21.0,
   "note": "",
   "rank60": 52,
-  "remaining": 12
+  "remaining": 5
  },
  {
   "sku": "10430",
@@ -38532,11 +38532,11 @@
   "sell_price": 200.0,
   "margin": 0.25,
   "wholesale": false,
-  "fund_qty": 18,
-  "fund_usd": 67.5,
+  "fund_qty": 9,
+  "fund_usd": 33.75,
   "note": "",
   "rank60": 38,
-  "remaining": 1
+  "remaining": 10
  },
  {
   "sku": "10348",
@@ -45685,11 +45685,11 @@
   "sell_price": 20.0,
   "margin": 0.55,
   "wholesale": false,
-  "fund_qty": 46,
-  "fund_usd": 10.58,
+  "fund_qty": 23,
+  "fund_usd": 5.29,
   "note": "",
   "rank60": 13,
-  "remaining": 1
+  "remaining": 24
  },
  {
   "sku": "10244",
