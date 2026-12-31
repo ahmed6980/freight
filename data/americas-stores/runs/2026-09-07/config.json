@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "run_date": "2026-09-07",
+ "kind": "full",
+ "frozen": true,
+ "note": "Legacy run. Inputs and outputs stay at the paths used on 7 September 2026 so the committed report, model files and PDFs regenerate unchanged (storectl.py verify --date 2026-09-07).",
+ "history_start": "2026-05-01",
+ "model": {
+  "window_days": 61,
+  "rate_cap": 1.5,
+  "min_active_days": 7,
+  "min_pre_window_days": 30,
+  "top_n": 100,
+  "cover_rule": "legacy_combined"
+ },
+ "labels": {
+  "pre_window": "May-Jun"
+ },
+ "sources": {
+  "loyverse_dir": "data/loyverse",
+  "loyverse_receipts": "data/loyverse/receipts_since_2026-05-01.json",
+  "woocommerce_dir": "data/woocommerce"
+ },
+ "outputs": {
+  "model_dir": "data/americas-stores",
+  "report": "docs/americas-stores/purchasing-report-2026-09-07.md",
+  "report_generator": "legacy_2026_09_07",
+  "report_generated_utc": "2026-09-07 08:56 UTC",
+  "expiry": "docs/americas-stores/expiry-check-2026-09-07.md",
+  "pdf_dir": "docs/americas-stores/orders",
+  "pdf_name": "purchase-list-{slug}-2026-09-07.pdf"
+ }
+}

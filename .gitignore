@@ -1,3 +1,5 @@
 config/maintenance.conf
 var/
 *.log
+__pycache__/
+*.pyc

@@ -1,0 +1,9 @@
+# Keep pipeline files byte-stable across Windows, Mac and Linux checkouts.
+*.json text eol=lf
+*.md   text eol=lf
+*.py   text eol=lf
+*.sh   text eol=lf
+# Model CSVs are written by Python's csv module with CRLF rows; store them exactly as written.
+*.csv  -text
+*.pdf  binary
+*.png  binary
