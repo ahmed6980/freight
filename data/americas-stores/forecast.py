@@ -15,7 +15,7 @@ import datetime as dt
 import math
 import sys
 
-from storelib import StoreError, read_json, write_csv, write_json
+from storelib import StoreError, first_empty_day, fmt_day, parse_date, read_json, shelf_gaps, write_csv, write_json
 
 CSV_KEYS = ['rank60', 'sku', 'name', 'supplier', 'woo_parent', 'woo_sub', 'stock', 'incoming', 'u60', 'uall', 'rate_basis', 'weekly',
             'days_cover', 'need', 'priority', 'cost_mru_used', 'cost_usd', 'landed_usd', 'sell_price', 'gross_margin', 'margin', 'fund_qty',
@@ -24,13 +24,14 @@ ORDER = {'URGENT': 0, 'HIGH': 1, 'MEDIUM': 2, 'OK': 3, 'NONE': 4}
 
 
 def load_incoming(run):
-    """In-transit lots -> ({sku: units}, {sku: hold note}, [lot summaries]).
+    """In-transit lots -> ({sku: units}, {sku: hold note}, [lot summaries], {sku: [(eta_day, units)]}).
 
     Each lot names a pipe-delimited file (sku|...|units|...), optional aliases (lot key -> Loyverse SKU),
     unit overrides (sku -> units, replaces the file's figure) and unmatched keys whose units are held
     against a list of SKUs instead of netted (e.g. AriZona cases of unknown flavour).
     """
     inc = collections.defaultdict(int)
+    by_sku = collections.defaultdict(list)
     holds, lots = {}, []
     for lot in run.inputs.get('incoming') or []:
         li = collections.defaultdict(int)
@@ -46,10 +47,15 @@ def load_incoming(run):
             note = um['note'].format(units=units)
             for s in um['hold_skus']:
                 holds[s] = note
+        eta = lot.get('eta')
+        # a lot with no ETA cannot be relied on before this purchase lands
+        eta_day = (parse_date(eta) - run.date).days if eta else run.derived.get('h_arrive', 0)
         for s, units in li.items():
             inc[s] += units
+            if units:
+                by_sku[s].append((max(eta_day, 0), units))
         lots.append(dict(lot=lot.get('lot', ''), eta=lot.get('eta'), skus=sum(1 for u in li.values() if u), units=sum(li.values())))
-    return inc, holds, lots
+    return inc, holds, lots, by_sku
 
 
 def est(S, spec):
@@ -96,7 +102,8 @@ def forecast(run, master=None):
     TIERS = int(fund.get('tiers', 8))
     CASES = fund.get('case_multiple') or {}
 
-    inc, HOLD, _lots = load_incoming(run)
+    inc, HOLD, _lots, LOTS = load_incoming(run)
+    GAP_AWARE = m.get('cover_rule', 'legacy_combined') == 'gap_aware'
     EXCLUDE = set(inp.get('exclude') or [])
     WHOLESALE = set(inp.get('wholesale') or [])
     COST_OVERRIDE = {}
@@ -126,7 +133,30 @@ def forecast(run, master=None):
         cover = stock + incoming
         need = max(math.ceil(rate * H_COVER - cover), 0) if rate > 0 else 0
         days_cover = round(cover / rate) if rate > 0 else (9999 if cover > 0 else 0)
-        if rate == 0:
+        extra = {}
+        if GAP_AWARE:
+            # stock in transit counts only from its ETA: a line can be empty before its lot lands (a shelf gap)
+            lots = LOTS.get(r['sku'], [])
+            fe = first_empty_day(stock, rate, lots, H_COVER)
+            gaps = shelf_gaps(stock, rate, lots, H_COVER)
+            if rate == 0:
+                pr = 'NONE'
+            elif fe is not None and fe < H_ARRIVE:
+                pr = 'URGENT'
+            elif fe is not None and fe < H_NEXT:
+                pr = 'HIGH'
+            elif need > 0:
+                pr = 'MEDIUM'
+            else:
+                pr = 'OK'
+            D0 = run.date
+            gap_txt = ''
+            if gaps:
+                a, b = gaps[0]
+                gap_txt = f"empty {fmt_day(D0 + dt.timedelta(days=int(a)), 'short')} to {fmt_day(D0 + dt.timedelta(days=int(b)), 'short')}"
+            extra = dict(lots=[[e, q] for e, q in lots], days_cover_on_hand=round(stock / rate) if rate > 0 else (9999 if stock > 0 else 0),
+                         first_empty_day=round(fe, 1) if fe is not None else None, shelf_gap=gap_txt)
+        elif rate == 0:
             pr = 'NONE'
         elif cover < rate * H_ARRIVE:
             pr = 'URGENT'
@@ -150,7 +180,7 @@ def forecast(run, master=None):
                          landed_usd=round(cost_usd * LANDED, 2) if cost_usd else None, sell_price=price,
                          margin=round(margin, 3) if margin is not None else None,
                          gross_margin=round(gross, 3) if gross is not None else None,
-                         wholesale=r['sku'] in WHOLESALE, fund_qty=0, fund_usd=0.0, note=''))
+                         wholesale=r['sku'] in WHOLESALE, fund_qty=0, fund_usd=0.0, note='', **extra))
 
     store = [x for x in rows if not x['wholesale']]
     top100 = sorted(store, key=lambda x: (-x['u60'], -x['r60']))[:int(m.get('top_n', 100))]

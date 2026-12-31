@@ -241,6 +241,59 @@ class Run:
         return self.path(o.get('pdf_dir') or f'docs/americas-stores/orders/{self.date.isoformat()}') / name
 
 
+# ----------------------------------------------------------------------------- shelf simulation
+# Owner rule: stock in transit is never stock on hand. A lot counts only from the day it lands.
+# `lots` are (eta_day, units) with eta_day counted from the run date; the shelf never goes below zero.
+
+def project(stock, rate, lots, day):
+    """Units on the shelf `day` days after the run date, with no new purchase."""
+    level, t = max(stock, 0), 0.0
+    for eta, units in sorted(lots):
+        eta = max(eta, 0)
+        if eta > day:
+            break
+        level = max(level - rate * (eta - t), 0) + units
+        t = eta
+    return max(level - rate * (day - t), 0)
+
+
+def first_empty_day(stock, rate, lots, horizon):
+    """First day (float) before `horizon` on which the shelf is empty, or None."""
+    if rate <= 0:
+        return None
+    level, t = max(stock, 0), 0.0
+    for eta, units in sorted(lots):
+        eta = max(eta, 0)
+        if eta >= horizon:
+            break
+        empty_at = t + level / rate
+        if empty_at < eta:
+            return empty_at
+        level = level - rate * (eta - t) + units
+        t = eta
+    empty_at = t + level / rate
+    return empty_at if empty_at < horizon else None
+
+
+def shelf_gaps(stock, rate, lots, horizon):
+    """[(start_day, end_day)] when the shelf is empty before an incoming lot refills it."""
+    gaps, level, t = [], max(stock, 0), 0.0
+    for eta, units in sorted(lots):
+        eta = max(eta, 0)
+        if eta >= horizon:
+            break
+        if rate > 0:
+            empty_at = t + level / rate
+            if empty_at < eta:
+                gaps.append((empty_at, eta))
+                level = 0
+            else:
+                level -= rate * (eta - t)
+        level += units
+        t = eta
+    return gaps
+
+
 def first_receipt_day(receipts):
     days = [r['receipt_date'][:10] for r in receipts]
     return dt.date.fromisoformat(min(days)) if days else None

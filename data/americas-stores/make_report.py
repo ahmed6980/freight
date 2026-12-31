@@ -252,7 +252,7 @@ def render(run):
     lots = run.inputs.get('incoming') or []
     if lots:
         import forecast as fc
-        _, holds, lot_rows = fc.load_incoming(run)
+        _, holds, lot_rows, _lots = fc.load_incoming(run)
         w(tbl(['Lot', 'ETA', 'SKUs', 'Units'], [[x['lot'], x['eta'] or '—', x['skus'], n(x['units'])] for x in lot_rows]))
         w('')
         inc = sorted([x for x in F if x['incoming']], key=lambda x: -x['incoming'])
