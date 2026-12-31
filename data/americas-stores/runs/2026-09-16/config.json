@@ -1,0 +1,20 @@
+{
+ "schema": 1,
+ "run_date": "2026-09-16",
+ "kind": "web",
+ "frozen": true,
+ "note": "Web-only snapshot pulled on 16 September 2026 (website-delta-2026-09-16.md was written by hand from it). Loyverse was not refreshed; its 7 September files are used.",
+ "history_start": "2026-05-01",
+ "model": {
+  "window_days": 61
+ },
+ "sources": {
+  "loyverse_dir": "data/loyverse",
+  "loyverse_receipts": "data/loyverse/receipts_since_2026-05-01.json",
+  "woocommerce_products": "data/woocommerce/products-2026-09-16.json",
+  "woocommerce_categories": "data/woocommerce/categories-2026-09-16.json"
+ },
+ "outputs": {
+  "delta": "data/americas-stores/website-delta-2026-09-16.md"
+ }
+}
