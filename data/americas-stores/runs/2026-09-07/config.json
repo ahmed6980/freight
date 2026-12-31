@@ -28,6 +28,20 @@
   "report_generated_utc": "2026-09-07 08:56 UTC",
   "expiry": "docs/americas-stores/expiry-check-2026-09-07.md",
   "pdf_dir": "docs/americas-stores/orders",
-  "pdf_name": "purchase-list-{slug}-2026-09-07.pdf"
- }
+  "pdf_name": "purchase-list-{slug}-2026-09-07.pdf",
+  "pdf_text": {
+   "intro": "Prepared 7 September 2026 for the sailing after MAERSK PITTSBURGH (ETA Nouakchott about 19 October 2026). Total budget 4,000 USD of goods across all providers; this list: <b>{lines} lines, {units} units, {total} USD</b>. Freight and duty (about 10 percent) are paid separately.",
+   "guide": {
+    "SAMS CLUB": "Quantities are store units. Toothpaste comes in 5-packs, so 226 Colgate Anticavity = 46 packs (230 tubes) and 91 MaxFresh = 19 packs (95 tubes); buy the pack count and let the count round up.",
+    "DOLLAR TREE": "Quantities are units; Dollar Tree ships in cases of 12, 24 or 36. Order whole cases that reach the quantity shown. Every line carries the 63 MRU (1.57 USD) cost recorded in Loyverse; check the shelf price, which has risen at some Dollar Tree stores.",
+    "Burlington": "Single units. Stock varies by store; if a Crest Scope One flavour is missing, put its quantity on the other flavours.",
+    "Unassigned": "These lines have no supplier recorded in Loyverse. One A Day and Degree are Sam's Club or Walmart, Firefly toothbrushes are Dollar Tree, Equal 100-ct is Sam's. Record the supplier when the goods are received."
+   },
+   "footer": "* estimated cost: replace with the shelf price at purchase. Shaded rows are the owner's priority list and the screenshot products; white rows are replenishment of existing lines. URGENT = the line is empty before the goods land on 19 October. Create Loyverse SKUs for lines marked (new) before receipt. Prices and quantities come from Loyverse and WooCommerce data pulled on 7 September 2026; read-only, nothing was changed in either system.",
+   "conditions": {
+    "SAMS CLUB": "<b>Conditions:</b> Colgate MaxFresh 206 g is bought only if the retail price moves to 200 MRU first (at 150 MRU it sells at landed cost). Colgate Anticavity runs out about 8 October; if the PITTSBURGH warehouse still accepts cartons, send it on PITTSBURGH. Confirm the AriZona flavours on SELETAR before buying any AriZona."
+   }
+  }
+ },
+ "pulled_on": "2026-09-07"
 }

@@ -24,7 +24,7 @@ if str(HERE) not in sys.path:
 
 import storelib as L  # noqa: E402
 
-STAGES = ['build', 'forecast']
+STAGES = ['build', 'forecast', 'report', 'pdfs']
 MODEL_FILES = ['master.json', 'master.csv', 'envelope.json', 'forecast.json', 'forecast_summary.json', 'forecast.csv']
 
 
@@ -55,6 +55,33 @@ def run_stages(run, only=None, quiet=False):
         result['forecast'] = summary
         if not quiet:
             out('forecast: ' + fc.describe(rows, summary).replace('\n', '\n  '))
+    if 'report' in wanted:
+        gen = run.cfg.get('outputs', {}).get('report_generator', 'v2')
+        if gen == 'legacy_2026_09_07':
+            from legacy import make_report_2026_09_07 as legacy_report
+            text = legacy_report.render(run)
+        else:
+            raise L.StoreError(f'report generator {gen!r} is not available', 1)
+        path = run.doc_path('report', f'docs/americas-stores/purchasing-report-{run.date.isoformat()}.md')
+        L.write_text(path, text)
+        result['report'] = L.rel(path)
+        if not quiet:
+            out(f'report: {L.rel(path)}')
+    if 'pdfs' in wanted:
+        import make_order_pdfs
+        try:
+            written = make_order_pdfs.make_pdfs(run)
+        except L.StoreError as e:
+            if e.code != 6:
+                raise
+            result['pdfs_skipped'] = str(e)
+            out(f'pdfs: SKIPPED - {e}')
+        else:
+            result['pdfs'] = [L.rel(p) for p, *_ in written]
+            if not quiet:
+                for p, n, units, total in written:
+                    out(f'pdf: {L.rel(p)}  {n} lines, {units} units, {total:,.2f} USD')
+                out(f"pdfs: {len(written)} suppliers, {sum(t for *_, t in written):,.2f} USD")
     return result
 
 
@@ -85,6 +112,12 @@ def cmd_verify(a):
             same = ref.is_file() and new.is_file() and filecmp.cmp(ref, new, shallow=False)
             bad += not same
             out(f"{'ok  ' if same else 'DIFF'} {L.rel(ref)}")
+        rep_ref = run_committed.doc_path('report', '')
+        rep_new = run.doc_path('report', '')
+        same = rep_ref.is_file() and rep_new.is_file() and filecmp.cmp(rep_ref, rep_new, shallow=False)
+        bad += not same
+        out(f"{'ok  ' if same else 'DIFF'} {L.rel(rep_ref)}")
+        bad += _verify_pdfs(run_committed, tmp)
         out('verify: all outputs identical' if not bad else f'verify: {bad} file(s) differ')
         return 0 if not bad else 1
     finally:
@@ -92,6 +125,30 @@ def cmd_verify(a):
             out(f'kept {tmp}')
         else:
             shutil.rmtree(tmp, ignore_errors=True)
+
+
+def _verify_pdfs(run_committed, tmp):
+    """PDFs embed creation data, so compare their extracted text; needs pypdf, otherwise skipped."""
+    try:
+        from pypdf import PdfReader
+    except ImportError:
+        out('skip PDFs (pypdf not installed; text comparison not possible)')
+        return 0
+    bad = 0
+    new_files = sorted((tmp / 'orders').glob('*.pdf')) if (tmp / 'orders').is_dir() else []
+    ref_names = {p.name for p in run_committed.pdf_path('x').parent.glob(run_committed.cfg['outputs']['pdf_name'].replace('{slug}', '*'))}
+    if {p.name for p in new_files} != ref_names:
+        out(f'DIFF PDF set: committed {sorted(ref_names)} vs rebuilt {sorted(p.name for p in new_files)}')
+        bad += 1
+    for p in new_files:
+        ref = run_committed.pdf_path('x').parent / p.name
+        if not ref.is_file():
+            continue
+        txt = lambda f: ''.join(pg.extract_text() for pg in PdfReader(str(f)).pages)
+        same = txt(ref) == txt(p)
+        bad += not same
+        out(f"{'ok  ' if same else 'DIFF'} {L.rel(ref)} (text)")
+    return bad
 
 
 # ----------------------------------------------------------------------------- status

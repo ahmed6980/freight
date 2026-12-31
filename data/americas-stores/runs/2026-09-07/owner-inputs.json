@@ -634,5 +634,33 @@
     }
    ]
   }
- ]
+ ],
+ "rename": {
+  "10011": "Equal Original 100 packets",
+  "10026": "Equal Original 1000 packets",
+  "10032": "Splenda Stevia 100 packets"
+ },
+ "pack_sizes": {
+  "10005": {
+   "size": 5,
+   "unit": "tubes",
+   "short": "Colgate Anticavity"
+  },
+  "10043": {
+   "size": 5,
+   "unit": "tubes",
+   "short": "MaxFresh"
+  }
+ },
+ "supplier_notes": {
+  "DOLLAR TREE": {
+   "guide": "Quantities are units; Dollar Tree ships in cases of 12, 24 or 36. Order whole cases that reach the quantity shown. Check the shelf price against the cost recorded in Loyverse."
+  },
+  "Burlington": {
+   "guide": "Single units. Stock varies by store; if a flavour or size is missing, put its quantity on the nearest alternative."
+  },
+  "Unassigned": {
+   "guide": "These lines have no supplier recorded in Loyverse. Buy each where it was last bought and record the supplier when the goods are received."
+  }
+ }
 }
