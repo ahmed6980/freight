@@ -1,47 +1,69 @@
 #!/usr/bin/env python3
-"""Read-only WooCommerce Store API pull (public, no auth)."""
-import json, os, sys, time, urllib.request, urllib.parse
+"""Read-only WooCommerce Store API pull (public, no auth) into data/woocommerce/<date>/.
 
-BASE = "https://americasstores.com/wp-json/wc/store/v1"
-OUT = os.path.join(os.path.dirname(__file__), "..", "woocommerce")
-os.makedirs(OUT, exist_ok=True)
+Usage: python3 storectl.py fetch --date YYYY-MM-DD --source woocommerce
+"""
+from __future__ import annotations
 
-def get(path, params=None):
-    url = BASE + path + ("?" + urllib.parse.urlencode(params) if params else "")
-    req = urllib.request.Request(url, headers={"Accept": "application/json", "User-Agent": "americas-stores-audit/1.0"})
-    for attempt in range(6):
-        try:
-            with urllib.request.urlopen(req, timeout=60) as r:
-                return json.load(r), dict(r.headers)
-        except urllib.error.HTTPError as e:
-            if e.code in (429, 500, 502, 503, 504):
-                time.sleep(2 ** attempt); continue
-            raise
-    raise RuntimeError(url)
+import datetime as dt
+import hashlib
+import json
+import sys
 
-def save(name, obj):
-    with open(os.path.join(OUT, name), "w") as f:
-        json.dump(obj, f, ensure_ascii=False, indent=1)
-    print(f"wrote {name}", file=sys.stderr)
+from storelib import ROOT, UTC, rel, write_json
+from storenet import ReadOnlyClient, Snapshot
 
-products, page = [], 1
-while True:
-    rows, hdr = get("/products", {"per_page": 100, "page": page})
-    products.extend(rows)
-    total_pages = int(hdr.get("X-WP-TotalPages", hdr.get("x-wp-totalpages", 1)))
-    print(f"  products page {page}/{total_pages}: {len(products)}", file=sys.stderr)
-    if page >= total_pages or not rows:
-        break
-    page += 1
-save("products.json", products)
+BASE = 'https://americasstores.com/wp-json/wc/store/v1'
+HEADERS = {'Accept': 'application/json', 'User-Agent': 'americas-stores-audit/1.0'}
 
-cats, _ = get("/products/categories", {"per_page": 100})
-save("categories.json", cats)
 
-variations = []
-for p in products:
-    for vid in p.get("variations") or []:
-        v, _ = get(f"/products/{vid['id'] if isinstance(vid, dict) else vid}")
-        variations.append(v)
-print(f"  variations: {len(variations)}", file=sys.stderr)
-save("variations.json", variations)
+def _pages(client, path, log=None, label='items'):
+    rows, page = [], 1
+    while True:
+        batch, hdr = client.get(path, {'per_page': 100, 'page': page})
+        rows.extend(batch)
+        total = int(hdr.get('X-WP-TotalPages', hdr.get('x-wp-totalpages', 1)) or 1)
+        if log:
+            log(f'  {label} page {page}/{total}: {len(rows)}')
+        if page >= total or not batch:
+            return rows
+        page += 1
+
+
+def _digest(obj):
+    b = json.dumps(obj, ensure_ascii=False, indent=1).encode('utf-8')
+    return hashlib.sha256(b).hexdigest(), len(b)
+
+
+def fetch(date, *, out_dir=None, opener=None, sleep=None, log=print):
+    date = dt.date.fromisoformat(str(date))
+    kw = {'opener': opener} if opener else {}
+    if sleep:
+        kw['sleep'] = sleep
+    client = ReadOnlyClient(BASE, HEADERS, **kw)
+    final = out_dir or (ROOT / 'data' / 'woocommerce' / date.isoformat())
+    started = dt.datetime.now(UTC)
+    files = {}
+    with Snapshot(final) as snap:
+        products = _pages(client, '/products', log, 'products')
+        cats = _pages(client, '/products/categories', log, 'categories')
+        variations = []
+        for p in products:
+            for vid in p.get('variations') or []:
+                variations.append(client.get(f"/products/{int(vid['id'] if isinstance(vid, dict) else vid)}")[0])
+        for name, obj in (('products', products), ('categories', cats), ('variations', variations)):
+            write_json(snap.path(f'{name}.json'), obj)
+            sha, size = _digest(obj)
+            files[f'{name}.json'] = dict(rows=len(obj), sha256=sha, bytes=size)
+        manifest = dict(system='woocommerce', base=BASE, run_date=date.isoformat(), pulled_utc=started.strftime('%Y-%m-%dT%H:%M:%SZ'),
+                        requests=client.requests, read_only='GET only', in_stock=sum(1 for p in products if p.get('is_in_stock')),
+                        files=files)
+        write_json(snap.path('manifest.json'), manifest)
+    if log:
+        log(f"woocommerce: {len(products)} products ({manifest['in_stock']} in stock), {len(cats)} categories -> {rel(final)}/")
+    return manifest
+
+
+if __name__ == '__main__':
+    import storectl
+    sys.exit(storectl.main(['fetch', *sys.argv[1:], '--source', 'woocommerce']))

@@ -3,3 +3,9 @@ var/
 *.log
 __pycache__/
 *.pyc
+# storectl: run lock and interrupted snapshots
+data/americas-stores/.storectl.lock
+data/loyverse/.*.partial/
+data/loyverse/.*.old/
+data/woocommerce/.*.partial/
+data/woocommerce/.*.old/

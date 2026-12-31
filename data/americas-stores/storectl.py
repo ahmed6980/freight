@@ -12,8 +12,12 @@ Read-only towards Loyverse and WooCommerce: only GET requests are ever sent.
 from __future__ import annotations
 
 import argparse
+import datetime as dt
 import filecmp
+import os
+import re
 import shutil
+import subprocess
 import sys
 import tempfile
 from pathlib import Path
@@ -94,6 +98,76 @@ def cmd_run(a):
     with L.RunLock():
         run_stages(run, only)
     return 0
+
+
+# ----------------------------------------------------------------------------- fetch
+
+def cmd_fetch(a):
+    """Pull raw data into dated folders. Loyverse needs a token (env var locally, proxy credential in the cloud)."""
+    date = L.parse_date(a.date or L.today_utc().isoformat())
+    since = a.since
+    if not since:
+        cfg_p = L.run_dir(date) / 'config.json'
+        since = L.read_json(cfg_p).get('history_start') if cfg_p.is_file() else None
+        since = since or (date - dt.timedelta(days=182)).isoformat()
+    sources = ['woocommerce', 'loyverse'] if a.source == 'all' else [a.source]
+    with L.RunLock():
+        for src in sources:   # WooCommerce first: it needs no token, so a token problem still leaves fresh website data
+            if src == 'woocommerce':
+                import fetch_woocommerce
+                fetch_woocommerce.fetch(date, log=None if a.quiet else out)
+            else:
+                import fetch_loyverse
+                fetch_loyverse.fetch(date, since, auth=a.auth, log=None if a.quiet else out)
+    return 0
+
+
+# ----------------------------------------------------------------------------- check-secrets
+
+SECRET_PATTERNS = [
+    re.compile(r'(?i)\bbearer\s+(?!proxy-injected\b)([A-Za-z0-9._~+/=-]{16,})'),
+    re.compile(r'(?i)(?:token|api[_-]?key|authorization|secret)["\']?\s*[:=]\s*["\']?([0-9a-f]{32})\b'),
+]
+
+
+def find_secrets(text, extra=()):
+    hits = []
+    for i, line in enumerate(text.splitlines(), 1):
+        for rx in SECRET_PATTERNS:
+            for m in rx.finditer(line):
+                hits.append((i, m.group(1)))
+        for lit in extra:
+            if lit and lit in line:
+                hits.append((i, lit))
+    return hits
+
+
+def cmd_check_secrets(a):
+    """Fail if a token-like value is about to be committed (or is in the given files)."""
+    extra = [t for t in [os.environ.get('LOYVERSE_TOKEN', '').strip()] if len(t) >= 8]
+    found = []
+    if a.paths:
+        for p in a.paths:
+            p = Path(p)
+            files = [f for f in p.rglob('*') if f.is_file()] if p.is_dir() else [p]
+            for f in files:
+                try:
+                    text = f.read_text(encoding='utf-8')
+                except (UnicodeDecodeError, OSError):
+                    continue
+                found += [(L.rel(f), i, v) for i, v in find_secrets(text, extra)]
+    else:
+        diff = subprocess.run(['git', 'diff', '--cached', '-U0', '--no-color', '--text'], cwd=L.ROOT, capture_output=True, text=True, encoding='utf-8', errors='replace').stdout
+        current = None
+        for line in diff.splitlines():
+            if line.startswith('+++ '):
+                current = line[6:] if line.startswith('+++ b/') else line[4:]
+            elif line.startswith('+') and not line.startswith('+++'):
+                found += [(current, 0, v) for _, v in find_secrets(line[1:], extra)]
+    for f, i, v in found:
+        out(f"SECRET? {f}{':' + str(i) if i else ''}: {v[:4]}... ({len(v)} chars)")
+    out('check-secrets: nothing token-like found' if not found else f'check-secrets: {len(found)} suspicious value(s); do not commit')
+    return 0 if not found else 1
 
 
 # ----------------------------------------------------------------------------- verify
@@ -181,6 +255,16 @@ def parser():
     r.add_argument('--set', action='append', metavar='KEY=VALUE', help='override config (model.x=...) or inputs (inputs.x=...)')
     r.add_argument('--force', action='store_true', help='allow rewriting a frozen run in place')
     r.set_defaults(fn=cmd_run)
+    f = sub.add_parser('fetch', help='read-only pull of Loyverse and/or WooCommerce into dated folders')
+    f.add_argument('--date', help='run date (default: today, UTC)')
+    f.add_argument('--source', choices=['all', 'loyverse', 'woocommerce'], default='all')
+    f.add_argument('--auth', choices=['auto', 'env', 'proxy'], default='auto', help='Loyverse token: env var, cloud proxy credential, or auto')
+    f.add_argument('--since', help='first receipt day (default: the run history_start, else 6 months back)')
+    f.add_argument('--quiet', action='store_true')
+    f.set_defaults(fn=cmd_fetch)
+    c = sub.add_parser('check-secrets', help='scan staged changes (default) or paths for token-like values')
+    c.add_argument('paths', nargs='*')
+    c.set_defaults(fn=cmd_check_secrets)
     v = sub.add_parser('verify', help='rebuild a frozen run in a temp folder and compare bytes')
     v.add_argument('--date', default='2026-09-07')
     v.add_argument('--keep', action='store_true')
