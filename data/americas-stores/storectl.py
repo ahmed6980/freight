@@ -221,9 +221,11 @@ def cmd_init(a):
     prev_inputs = L.read_json(L.run_dir(src) / 'owner-inputs.json') if src and (L.run_dir(src) / 'owner-inputs.json').is_file() else None
     dump_json(rd / 'config.json', new_config(D, a.kind, prev_full))
     ip = rd / 'owner-inputs.json'
-    if a.kind == 'full' and (not ip.exists() or a.force):
+    if a.kind == 'full' and (not ip.exists() or a.reset_inputs):
         dump_json(ip, carry_forward(prev_inputs, D, src))
-    out(f'init: {a.kind} run {D} created in {L.rel(rd)}' + (f'; standing rules carried from {src}' if src else ''))
+        out(f'init: {a.kind} run {D} created in {L.rel(rd)}' + (f'; standing rules carried from {src}' if src else ''))
+    else:
+        out(f'init: {a.kind} run {D} config written in {L.rel(rd)}' + ('; existing owner answers kept' if ip.exists() else ''))
     return 0
 
 
@@ -494,7 +496,8 @@ def parser():
     i.add_argument('--date', help='run date (default: today, UTC)')
     i.add_argument('--kind', choices=['full', 'web'], default='full')
     i.add_argument('--from', dest='from_run', help='copy standing rules from this run (default: latest full run)')
-    i.add_argument('--force', action='store_true', help='overwrite an existing run config and owner inputs')
+    i.add_argument('--force', action='store_true', help='rewrite an existing run config (owner answers are kept)')
+    i.add_argument('--reset-inputs', action='store_true', help='also replace owner-inputs.json with a fresh carry-forward (discards answers)')
     i.set_defaults(fn=cmd_init)
     v = sub.add_parser('validate', help='list missing or stale owner inputs as questions (exit 5 if any)')
     v.add_argument('--date')

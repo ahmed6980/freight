@@ -162,10 +162,42 @@ is above the hard ceiling and **only** after every older vehicle is already gone
 
 ## America's Stores purchasing analysis
 
-`docs/americas-stores/` holds the purchasing reports for the Nouakchott store and
-`data/americas-stores/` the read-only pull and model scripts (Loyverse token from
-the `LOYVERSE_TOKEN` environment variable only; never commit it). Standing rules
-from the owner for every future session: Loyverse categories are expiry months and
-must be read as such (see `docs/americas-stores/expiry-check-2026-09-07.md`);
-incoming shipments are never counted as on-hand; the owner's priority list is funded
-before replenishment lines.
+`docs/americas-stores/` holds the purchasing reports, expiry lists, refresh notes and
+supplier PDFs for the Nouakchott store; `data/americas-stores/` holds the read-only
+pull, the model and one folder per run (`runs/<date>/`: config, owner inputs, model
+files, narrative).
+
+**From Claude:** type `/store-control` (refresh), `/store-control status`,
+`/store-control rebuild` or `/store-control setup` (Remote Control for this folder).
+The skill lives in `.claude/skills/store-control/`.
+
+**By hand:**
+
+```bash
+python3 data/americas-stores/storectl.py status
+python3 data/americas-stores/storectl.py init --date 2027-01-15      # new run, standing rules carried forward
+python3 data/americas-stores/storectl.py validate --date 2027-01-15  # owner questions still open (exit 5)
+python3 data/americas-stores/storectl.py fetch --date 2027-01-15     # read-only WooCommerce + Loyverse pull
+python3 data/americas-stores/storectl.py run --date 2027-01-15       # model, expiry, delta, facts, report, PDFs
+python3 data/americas-stores/storectl.py verify --date 2026-09-07    # the 7 Sep run still regenerates
+python3 -m unittest discover -s data/americas-stores/tests
+```
+
+Standard-library Python 3.9+; `reportlab` for the PDFs. The Loyverse token comes from
+the `LOYVERSE_TOKEN` environment variable on the owner's computer, or from a
+credential saved on the cloud environment for `api.loyverse.com`; it is never written
+to a file, printed or committed (`storectl.py check-secrets` checks the staged diff).
+
+Standing rules from the owner for every session:
+
+- Loyverse and WooCommerce are read-only: only GET requests are ever sent.
+- Loyverse categories are expiry months and must be read on every run (expiry list per
+  run; the tags on Colgate MaxFresh 10043 and Colgate Anticavity 10005 were confirmed
+  not real on 7 September 2026).
+- Stock in transit is never stock on hand: each lot counts only from its ETA.
+- The owner's priority list and screenshot products are funded before replenishment;
+  red marks on screenshots carry no meaning.
+- The budget is goods only; freight and duty (10 percent of goods value) are paid
+  separately, so every margin is a landed margin.
+- Missing owner inputs are asked, never assumed silently; a report with open
+  questions stays PROVISIONAL.

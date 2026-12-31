@@ -9,3 +9,7 @@ data/loyverse/.*.partial/
 data/loyverse/.*.old/
 data/woocommerce/.*.partial/
 data/woocommerce/.*.old/
+# secrets never belong in the repository
+.env
+*.token
+.claude/settings.local.json
